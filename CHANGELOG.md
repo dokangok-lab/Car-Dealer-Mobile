@@ -1,0 +1,567 @@
+# Changelog – Autohändler
+
+## 0.29.45
+- Alle Fahrzeug- und Felgenbilder stecken jetzt in einer einzigen Datei `bilder.js` (293 Bilder, ca. 12 MB) – die Ordner `autos/` und `felgen/` werden nicht mehr gebraucht. Hochladen auf GitHub: nur noch index.html, bilder.js, sw.js, manifest.webmanifest, README.md, CHANGELOG.md und der Ordner icons/
+- Bei reinen Code-Updates muss nur index.html ersetzt werden; bilder.js nur, wenn neue Fotos dazukommen
+
+## 0.29.44
+- Neues Modell: VW ID. Polo (MEB+, ab 2026) mit Trend, Life, Style und GTI – echte Preise laut VW (Trend 24.995 €, Life ab 27.995 €, Style ab 32.395 €, GTI 39.995 €)
+- Antriebe: 37 kWh mit 85 kW (116 PS) und 99 kW (135 PS), 52 kWh mit 155 kW (211 PS), GTI 52 kWh mit 166 kW (226 PS) – Akku und Reichweite je Antrieb (334 / 331 / 454 / 431 km)
+- 7 Farben mit Original-Fotos (Candy-Weiß, Tornadorot, Celestial Blue, Grenadillschwarz, Magnetic Grey, Oyster Silver, Pythongelb ohne Aufpreis); GTI ohne Pythongelb, Candy-Weiß dort ohne Aufpreis; Fremdfarben/Folierung über eigene pixelgenaue Lackmaske
+- Felgen mit Originalbildern in echter Größe: Stahl 17" (Serie Trend/Life), Edinburgh 17" (650 €, Serie Style), Linz 18" (1.015 € / mit Ganzjahresreifen 1.245 €), Martorell 19" (1.480 € / Sport 1.980 €), Cape Town 19" (Serie GTI), Wörthersee 19" (600 €, GTI)
+- Sonder- und Serienausstattung je Linie laut VW (u. a. Innovision Pro, IQ.DRIVE / IQ.DRIVE Pro, IQ.LIGHT, Keyless Access, Winterpaket, PowerSocket, Easy Charging, Wärmepumpe, Anhängevorrichtung nur GTI); IQ.LIGHT und getönte Scheiben sind auf dem Bild sichtbar
+- Eigenes Original Zubehör für den ID. Polo – Teile, die schon Serie sind (Pedale, GTI-Einstiegsleisten, Radsicherungen), sind gesperrt; Fahrradträger für die Anhängevorrichtung nur mit AHV
+- Werkstatt: Winterpaket (545 €), ACC (380 €) und Navigation (750 €) beim ID. Polo als reine Freischaltung nachrüstbar
+
+## 0.29.43
+- Polo GTI (AE1): gebraucht und als Lagerfahrzeug bis Baujahr 2026 möglich – individuell bestellbar nicht mehr (Nachfolger ID. Polo GTI)
+
+## 0.29.42
+- Polo R-Line: Crystal Ice Blue Schwarz (mit Black Roof) nicht mehr wählbar – Crystal Ice Blue nur noch normal
+
+## 0.29.41
+- Polo R-Line: Mariposagrün (normal und Schwarz) nicht mehr wählbar – wie bei VW
+
+## 0.29.40
+- Polo R-Line: „Travel & Comfort“-Paket und „ArtVelours“ entfernt (laut VW beim R-Line nicht wählbar)
+
+## 0.29.39
+- Polo AE1: GTI nicht mehr als Neuwagen im Konfigurator (wie bei VW) – gebrauchte GTI (bis Baujahr 2025) gibt es weiterhin
+
+## 0.29.38
+- Polo R-Line: echte Serienausstattung laut VW im Info-Bereich (u. a. R-Styling, Dekor „Grey Anodized Matt“, Einstiegsleisten R-Line, Edelstahlpedale, Radsicherungen, Coventry 16")
+
+## 0.29.37
+- Polo R-Line Sonderausstattung laut VW: Digital Cockpit Pro optional (340 €, Serie: Digital Cockpit), Dachhimmel schwarz Serie, Empfehlungen IQ.DRIVE, Discover Pro, Licht-und-Sicht
+
+## 0.29.36
+- Polo R-Line Räder/Reifen laut VW: Ganzjahresreifen 195/55 R 16 (230 €), Reserverad platzsparend 15" (125 €), Winterräder „Merano“ 16" (1.065 €)
+
+## 0.29.35
+- Polo R-Line: Serienfelge „Coventry“ 16" Schwarz glanzgedreht; Sonderfelgen „York“ 17" (365 €) und „York“ 17" mit Sportreifen (865 €) mit Originalbildern
+- Polo R-Line: Aktionspaket „Sportpaket“ 855 € (York 17", schwarze Spiegel, XDS, Fahrprofilauswahl, abgedunkelte Scheiben, Sportfahrwerk) – schließt „Black Roof“ aus; bei Deep Black ohne schwarze Spiegel
+
+## 0.29.34
+- Polo R-Line: eigene Original-Fotos (8 Farben normal, 6 mit Black Roof) mit Hochglanz-Schwarz-Akzenten und großem Dachspoiler; Farben, Pakete, Sonder- und Serienausstattung wie Style; Serienfelge 17" Schwarz glanzgedreht
+
+## 0.29.33
+- Polo R-Line: echte Preise und Motoren laut VW (1.0 TSI 95 PS Schalter 28.725 €, 95 PS DSG 30.635 €, 116 PS DSG 32.155 €)
+
+## 0.29.32
+- Fahrzeugbilder nach Hersteller / Modell / Generation sortiert (z. B. autos/vw/polo/ae/, autos/vw/golf/7/, autos/vw/passat/b8/)
+
+## 0.29.31
+- Folierung Polo: Maske nachgeschnitten – keine hellen Ränder mehr an Fensterrahmen der hinteren Tür, Dreiecksfenster und Außenspiegel
+
+## 0.29.30
+- Folierung Polo (alle Linien): neue pixelgenaue Lackmaske aus allen Original-Farbfotos – keine hellen Ränder mehr bei Fremdfarben
+- Folierung wählbar: Komplett (inkl. Dach & Spiegel), Nur Karosserie (schwarzes Dach/Spiegel bleiben, z. B. Black Roof) oder Nur Dach & Spiegel (Kontrastfolie, günstiger)
+- Werkstatt: Original-Nachrüstungen (IQ.LIGHT, Rückfahrkamera, Rückleuchten) werden nicht angeboten, wenn das Auto sie schon ab Werk hat
+
+## 0.29.29
+- Konfigurator: Farben als runde Farbfelder (Farbe aus den echten Fahrzeugfotos); Zweifarb-Lacke mit schwarzem oberen Drittel
+
+## 0.29.28
+- Konfigurator: Bei Zweifarb-Lack erscheint erst „Es wird Folgendes hinzugefügt: Design-Paket ‚Black Roof‘“ – Bestätigung durch nochmaliges Tippen; ebenso beim direkten Wählen von „Black Roof“ (Farbwechsel / Tönung)
+
+## 0.29.27
+- Konfigurator: Farben nach Lackart gruppiert – Uni, Uni Schwarz, Metallic, Metallic Schwarz, Perleffekt; Zweifarb-Lacke (Style) direkt wählbar, „Black Roof“ wird dabei automatisch hinzugefügt bzw. entfernt
+
+## 0.29.26
+- Polo Style: Original-Foto in Deep Black Perleffekt (ohne getönte Scheiben); Tönung 300 € wählbar, „Black Roof“ für Deep Black gesperrt
+
+## 0.29.25
+- Konfigurator: Ausstattungen, die in einem gewählten Paket stecken, werden als „Im Paket enthalten“ angezeigt und nicht doppelt berechnet
+- Konfigurator: Wählt man ein Paket oder eine Option, die bereits Gewähltes ersetzt, erscheint der Hinweis „Bei Auswahl wird entfernt: …“ – erst nochmaliges Tippen bestätigt
+
+## 0.29.24
+- Polo Style: getönte Scheiben (300 €) werden mit „Black Roof“ nicht doppelt berechnet – sie sind dort schon enthalten
+
+## 0.29.23
+- Polo Style: echte Serienausstattung laut VW im Info-Bereich (u. a. Sport-Komfortsitze, Dynamic Light Assist, beleuchtete Leiste, Nebelscheinwerfer, Ronda-Felgen)
+
+## 0.29.22
+- Polo Style: komplette Sonderausstattung laut VW – Design-Paket „Black Roof“ (inkl. abgedunkelter Scheiben), „Travel & Comfort“-Paket 2.175 €, IQ.DRIVE 405 €, ArtVelours 640 €, Sportfahrwerk 485 €, Licht-und-Sicht 150 € u. a.; Sitzheizung, App-Connect, Digital Cockpit Pro und IQ.LIGHT Serie
+- Style-Bilder: ohne „Black Roof“ bzw. ohne Scheibentönung sind die hinteren Scheiben jetzt hell (pixelgenau aus den Trend-Fotos)
+
+## 0.29.21
+- Felgen werden auf dem Polo-Bild jetzt in echter Größe gezeigt: 16" und 17" sind größer, der Reifen-Querschnitt entsprechend schmaler (gleicher Außendurchmesser)
+- Polo Style Räder/Reifen: zusätzlich „Reserverad gewichts- und platzsparend, 15 Zoll“ (125 €) – nur ein Reserverad wählbar
+
+## 0.29.20
+- Polo Style: Serienfelge „Ronda“ 5,5 J x 15 Leichtmetall; Sonderfelgen Palermo 16" (365 €), Tortosa 17" (730 €) und Tortosa 17" mit Sportreifen (1.230 €) – mit Originalbildern
+- Felgen-Nachrüstung: Kauf im Handel jetzt wahlweise neu (bis 2× Konfigurator-Preis, je nach Größe) oder gebraucht (≈ 1,5×)
+
+## 0.29.19
+- Werkstatt: Nachrüstung IQ.LIGHT LED-Rückleuchten für den Polo AE1 (geschätzter Teilepreis 590 €) – Kundenauftrag inkl. Einbau und Codierung 780–960 €
+
+## 0.29.18
+- Polo Style: IQ.LIGHT LED-Matrix-Scheinwerfer serienmäßig (auch auf dem Bild bei Deep Black)
+
+## 0.29.17
+- Polo Style: alle normalen Farben wählbar (wie Trend, inkl. Deep Black); erst mit dem Paket „Black Roof“ (335 €, Sonderausstattung) erscheinen die Zweifarb-Lackierungen mit schwarzem Dach
+- Style-Bilder ohne Black Roof: Dach und Spiegel in Wagenfarbe (pixelgenau aus den Original-Fotos)
+
+## 0.29.16
+- Polo heißt jetzt korrekt „Polo VI (AE1)“
+- Polo Style: echte Zweifarb-Lackierungen laut VW (alle mit Dach Schwarz) + Pflichtpaket „Black Roof“ 335 € – Pure White Schwarz 665 €, Kings Red Schwarz 1.085 €, übrige 935 €, Ascotgrau Schwarz 245 €
+- Getönte Scheiben (Trend/Fun/Life): jetzt pixelgenau aus den Original-Style-Fotos übernommen statt nachgedunkelt
+- Werkstatt: Nachrüstung IQ.LIGHT LED-Matrix (Teil 4.499 €) und Rückfahrkamera „Rear View“ (Teil 559 €) für den Polo AE1 – eigene Autos nur Teilekosten; Kundenaufträge inkl. Einbau und Codierung
+
+## 0.29.15
+- Polo Style: eigene Original-Fotos in 8 Farben (inkl. Ascotgrau / Schwarz mit Black Roof) – echte Style-Felgen, -Front und getönte Scheiben; nachgemaltes Dach entfernt
+
+## 0.29.14
+- Polo Style Ascotgrau / Schwarz: Dachdarstellung nach echtem VW-Foto korrigiert – nur der schmale Dachstreifen oben ist dunkel, Dachkante über den Fenstern, A-Säule und Spoiler bleiben in Wagenfarbe; Spiegel schwarz
+
+## 0.29.13
+- Polo Style: Lackierung „Ascotgrau / Schwarz“ (245 €) mit Paket „Black Roof“ (335 €) – schwarzes Dach und schwarze Außenspiegel auch auf dem Bild sichtbar
+
+## 0.29.12
+- Polo Fun: echte Serienausstattung laut VW im Info-Bereich (u. a. Sitzheizung, Ambientebeleuchtung, Light Assist, Regensensor, Edelstahlpedale); Serienfelge heißt jetzt „Toulouse“ (15" Schwarz glanzgedreht)
+
+## 0.29.11
+- Polo Style: echte Preise und Motoren laut VW (1.0 TSI 95 PS Schalter 27.530 €, 95 PS DSG 29.440 €, 116 PS DSG 30.965 €)
+
+## 0.29.10
+- IQ.LIGHT: eigene Ausschnitte aus den Original-Fotos für Kings Red und Deep Black (noch echtere Kanten bei Rot und Schwarz)
+
+## 0.29.9
+- IQ.LIGHT LED-Matrix-Scheinwerfer jetzt auf dem Fahrzeugbild sichtbar (Polo, alle Farben; aus dem Original-Foto pixelgenau ausgeschnitten)
+
+## 0.29.8
+- Polo Life: echte Serienausstattung laut VW im Info-Bereich (u. a. Lederlenkrad, App-Connect Wireless, kabelloses Laden, Mittelarmlehne, elektrisch anklappbare Spiegel)
+
+## 0.29.7
+- Polo Life: eigene Sonderausstattung laut VW (Professional-Paket, Ready 2 Discover, Discover Media/Pro, Park & Comfort, Lendenwirbelstützen, IQ.LIGHT LED-Matrix, Climatronic, Panoramadach, Keyless Access, Diebstahlwarnanlage u. a.) – Einparkhilfe Serie
+
+## 0.29.6
+- Polo Fun: Sonderausstattung mit VW abgeglichen – Anhängevorrichtung als Empfehlung markiert, Plus-Paket-Beschreibung vervollständigt
+
+## 0.29.5
+- Fehler behoben: Über die Einkaufsfinanzierung gekaufte Autos konnten als Privatwagen in den Fuhrpark – sie gehören bis zur Ablösung der Bank
+- Neu: Finanzierung in der Fahrzeugkarte jederzeit ablösen („Jetzt ablösen“), danach ist das Auto frei
+
+## 0.29.4
+- Fehler behoben: Kredit aufnehmen und sofort zurückzahlen gab Bonität +2. Jetzt gibt es das Plus nur, wenn mindestens 3 Raten (bzw. ein Drittel der Laufzeit) bezahlt wurden; vorher kostet die Ablösung 1 % Vorfälligkeitsentschädigung (mind. 50 €)
+- Einkaufsfinanzierung erst ab 2.500 € Kaufpreis, mit 99 € Bearbeitungsgebühr
+- Finanzierungszinsen werden centgenau berechnet (vorher auf ganze Euro gerundet, kleine Beträge ergaben 0 €/Tag)
+
+## 0.29.3
+- Polo: Maske der abgedunkelten Scheiben pixelgenau an der Fensterkante (kein Lack mehr mitgetönt, Ecke hinten sauber)
+
+## 0.29.2
+- Polo Trend/Fun/Life: abgedunkelte Scheiben hinten sind jetzt auf dem Foto sichtbar (Serie, Sonderausstattung, Folie oder Privacy-Glas nachgerüstet)
+
+## 0.29.1
+- Polo Life: Felgen Essex 15" (650 €) und Torsby 16" (1.015 €)
+- Räder / Reifen für Trend, Life und Fun: Ganzjahresreifen 230 €, Reserverad 200 €, Winterräder „Merano“ 16" Leichtmetall 1.065 €, Winterräder Stahl 15" 595 € (nur ein Winterradsatz wählbar)
+
+## 0.29.0
+- Polo Life mit Originalpreisen: 1.0 MPI 80 PS Schalter 22.755 €, 1.0 TSI 95 PS Schalter 24.790 €, 1.0 TSI 95 PS DSG 26.695 €, 1.0 TSI 116 PS DSG 28.220 €
+- Life: eigenes Serienrad (Stahl mit Radvollblende) auf dem Foto, Polo-Fotos in Originalfarben
+- Startfelge und Essex nur noch beim Trend
+
+## 0.28.5
+- Polo Trend: neuer Sonderausstattungs-Bereich „Räder / Reifen“ – Ganzjahresreifen 185/65 R 15 (230 €), Reserverad in Fahrbereifung (200 €), Winterräder zusätzlich 4 × Stahl 5,5 J x 15 mit Winterreifen (595 €)
+
+## 0.28.4
+- Polo Trend/Fun: Anhängerkupplung ist auf dem Foto sichtbar (aus dem Original-Foto übernommen) – ab Werk und auch nach dem Nachrüsten
+
+## 0.28.3
+- Polo Trend: fehlende Option „Vorbereitung Funktionssteuergerät für Sonderumbauten“ (20 €) ergänzt
+- Polo Fun: eigene Sonderausstattung laut VW mit Originalpreisen – „Plus“-Paket (1.070 €, inkl. Torsby-Felgen, Park Assist, Side Assist u. a.), Clever Cargo, Rückfahrkamera, Park & Comfort, Digital Cockpit Pro, Discover Media/Pro, Soundsystem, Komfort und Schutz, Panoramadach, Anhängevorrichtung, Keyless Access, Raucherausführung, Nebelscheinwerfer, Diebstahlwarnanlage, Vorbereitung Funktionssteuergerät
+- Fun-Serie: Einparkhilfe, Tempomat, Climatronic 2-Zonen und abgedunkelte Scheiben; ohne Aufpreis auf Wärmeschutzverglasung grün umstellbar
+- Pakete: enthaltene Ausstattung wird einzeln eingetragen; Plus-Paket und Park & Comfort bzw. Discover Media und Pro schließen sich gegenseitig aus
+
+## 0.28.2
+- Polo Fun: Serienrad genauer ausgeschnitten und zentriert (kein dunkler Rand mehr, füllt das Rad richtig aus)
+
+## 0.28.1
+- Polo Fun: eigenes Serienrad (Radvollblende Schwarz/Silber) auf dem Foto, optional 16" Torsby 6,5 J x 16 Schwarz für 365 €; Fun nutzt jetzt die Polo-Fotos in Originalfarben
+- Startfelge und Essex gibt es nicht für den Fun
+
+## 0.28.0
+- Polo: Sondermodell „Fun“ (ab 2024) mit 4 Motor-/Getriebevarianten und Originalpreisen – 1.0 MPI 80 PS Schalter 24.585 €, 1.0 TSI 95 PS Schalter 26.740 €, 1.0 TSI 95 PS DSG 28.645 €, 1.0 TSI 116 PS DSG 30.170 €
+- Motoren können jetzt ein festes Getriebe haben (wird im Konfigurator angezeigt)
+
+## 0.27.5
+- Polo Trend: echte Serienausstattung laut VW (über 40 Punkte) in der Fahrzeugkarte unter Info → Ausstattung
+
+## 0.27.4
+- Polo Trend: Serienausstattung in der Sonderausstattung sichtbar (als „Serie“): Digital Cockpit, Klimaanlage mit Aktiv-Kombifilter, LED-Scheinwerfer mit LED-Tagfahrlicht
+
+## 0.27.3
+- Polo Trend: Pure White kostet jetzt 420 € Aufpreis (Unilack)
+
+## 0.27.2
+- Grundträger und Dachbox nach Referenzfoto neu proportioniert: höhere Füße, Box ca. 42 % der Autolänge, hoch und hinten rund, vorne flache Nase
+- Neu im Lager: Zubehörhandel „Qualitätsmarke“ (keine echten Markennamen) – Grundträger schwarz 189 €, Dachbox 420 l Silber 549 €, Fahrradhalter 129 €
+- Dachaufbauten passen auf beide Grundträger (VW Original oder Qualitätsmarke)
+
+## 0.27.1
+- Grundträger neu gezeichnet im Stil des VW-Originals: schwarze, schräge Füße und silberne Aero-Strebe mit schwarzer Endkappe
+- Dachbox „Comfort“ neu: Schwarz Hochglanz, hohe runde Rückseite, flach auslaufende Nase, Glanzkante und „Volkswagen“-Schriftzug
+- 460 Liter und 340 Liter unterscheiden sich in Länge und Höhe; das Bild bekommt dafür oben etwas Platz, damit die Box nicht abgeschnitten wird
+
+## 0.27.0
+- Polo Trend: Original Zubehör Teil 2 – Sport und Design (Spiegelkappen Schwarz, Heckschutzleiste, Ladekantenschutz, Pedalkappen) und Transport (Grundträger, Dachboxen, Fahrrad-/Ski-Halter, AHV-Träger, Heckbox)
+- Abhängigkeiten: Dachaufbauten fügen den Grundträger automatisch hinzu; AHV-Teile nur mit Anhängerkupplung; Pedalkappen passend zum Getriebe
+- Sichtbar am Auto: schwarze Außenspiegelkappen (aus dem Deep-Black-Foto übernommen, pixelgenau ausgerichtet), Grundträger und Dachbox
+- Neu: Lager (Unternehmen → Lager) – Original Zubehör zum Händlerpreis (−20 %) einkaufen, lagern, wieder verkaufen (40 %)
+- Zubehör in der Fahrzeugkarte (Service → Zubehör) aus dem Lager montieren oder abbauen; Ausgebautes kommt ins Lager
+- Spiegelkappen tauschen: die Originalkappen in Wagenfarbe kommen ins Lager; ohne sie muss man beim Rückbau Ersatz kaufen (89 €)
+- Zubehör steigert den Wert leicht (sichtbares Zubehör mehr)
+
+## 0.26.3
+- Polo Trend: echtes Original Zubehör laut VW-Konfigurator (Teil 1, 20 Artikel) mit Originalpreisen auf den Cent
+- Zubehör in aufklappbaren Bereichen: Komfort und Schutz, Räder und Reifen, Kommunikation
+- Bei Varianten (Fußmatten, Einstiegsleisten, Gepäckraumeinlagen) ist nur eine wählbar
+
+## 0.26.2
+- Polo Trend: echte Sonderausstattung laut VW-Konfigurator mit Originalpreisen (12 Optionen in 6 Bereichen: Ausstattung Interieur, Assistenzsysteme, Infotainment, Komfort und Nutzen, Licht und Sicht, Sicherheit und Technik)
+- Scheiben hinten abgedunkelt jetzt 300 € (Originalpreis); VW-Empfehlungen markiert
+- Bereiche heißen wie bei VW; Preise rutschen bei langen Namen nicht mehr aus dem Bild
+
+## 0.26.1
+- Hersteller-Portal neu sortiert: Ausstattungslinie → Motor → Farbe → Felgen → Sonderausstattung → Zubehör
+- Sonderausstattung mit aufklappbaren Bereichen: Komfort & Nutzen (u. a. Scheiben hinten abgedunkelt), Licht & Sicht, Infotainment, Assistenzsysteme – was die Ausstattungslinie schon hat, steht als „Serie“
+- Zubehör (Fußmatten, Gepäckraumwanne, Dachträger, Winterräder)
+- Gewählte Sonderausstattung landet in der Ausstattung des Autos und erhöht den Wert
+
+## 0.26.0
+- Neu: Privacy-Verglasung (abgedunkelte Scheiben hinten)
+- Konfigurator: Option „Privacy-Verglasung“ ab Werk für +250 €
+- Selbst nachrüsten (Fahrzeugkarte → Service → Scheiben hinten): Tönungsfolie 290 € (mit Folierungs-Erfahrung günstiger) oder echte Privacy-Scheiben 1.490 €
+- Leicht höherer Wiederverkaufswert (Folie +0,6 %, Glas/Werk +1,2 %)
+- Vorbereitet: abgedunkelte Scheiben auf dem Fahrzeugfoto (sobald die Scheibenmaske da ist)
+
+## 0.25.4
+- Polo Trend: Reef Blue Metallic, Reflexsilber Metallic und Deep Black Perleffekt (je +690 €) mit neuen Fotos – Palette damit komplett (9 Farben)
+
+## 0.25.3
+- Polo Trend: neue Farbe Rauchgrau Metallic (+690 €) mit eigenem Foto
+- Neue allgemeine Farbe Dunkelgrau für Gebrauchtwagen
+
+## 0.25.2
+- Polo Trend: neue Farbe Mariposagrün Metallic (+690 €) mit eigenem Foto
+
+## 0.25.1
+- Konfigurator Polo: nur noch die echten Herstellerfarben (Pure White, Ascotgrau, Crystal Ice Blue, Kings Red, Blau, Schwarz) – Standardfarben entfernt
+
+## 0.25.0
+- E-Autos in Inseraten: Händler legen oft ein Akku-Zertifikat bei, Privatverkäufer nennen manchmal einen Software-Wert („laut Verkäufer“) – oder gar nichts
+- Auch Verkäufer können einen Nachbau-Akku verbaut haben und „99 %“ angeben; erst dein eigenes Zertifikat deckt das auf
+- Falschangabe beim Einkauf: Schadensersatz vom Verkäufer fordern – Händler zahlen fast immer, Privatleute oft nicht; dann Anwalt (450 €, 80 % Erfolg)
+- Nachbau-Akku verkauft: Der Käufer kann ihn Tage später entdecken und reklamiert – du wählst Rücknahme & Rückzahlung oder Original-Akku bezahlen, plus in jedem Fall Schadensersatz wegen Falschangabe und Rufschaden
+- Frist 3 Tage – wer nicht reagiert, wird verklagt (Schadensersatz ×1,5, doppelter Rufschaden)
+
+## 0.24.1
+- Werkstatt arbeitet jetzt nach verfügbarem Personal: Du + deine Mechaniker = Arbeitsplätze; wer an einem Kundenauftrag sitzt, fehlt für eigene Autos
+- Sind alle beschäftigt, wartet das Auto („⏳ Wartet auf freien Mitarbeiter“) und startet automatisch, sobald jemand frei wird
+- Gilt für Reparaturen, Tuning durch Mechaniker und Akkutausch in der eigenen Werkstatt (externe Tuner, TÜV und Fachwerkstatt laufen unabhängig)
+- Bei Burnout oder freiem Tag fällst du selbst als Arbeitskraft aus
+- Neue Werkstatt-Übersicht in „Deine Fahrzeuge“: belegt / frei / wartend
+
+## 0.24.0
+- Neu: E-Auto-Akku – jedes E-Auto hat eine Akku-Gesundheit (SoH), abhängig von Alter und Laufleistung
+- Akku prüfen: Software-Test (49 €, 1 h, ±4 %) oder zertifizierter Batterie-Check (249 €, 8 Arbeitsstunden, exakt, +3 % Wert)
+- Reichweite für Kunden: aus WLTP und Akku-Gesundheit wird die Alltags-Reichweite geschätzt
+- Schwacher Akku = weniger Interessenten und niedrigerer Preis; ungeprüfter Akku −8 % Wert; starker Akku (90 %+) lockt mehr Käufer
+- Akku tauschen: Original-Herstellerakku, Markenakku (Zubehör) oder Billig-Nachbau – der Nachbau zeigt per Software 100 %, fliegt beim Zertifikat auf und kann beim Verkauf entdeckt werden (Rufschaden)
+- Mit eigener Werkstatt ist der Akkutausch günstiger und schneller
+
+## 0.23.5
+- Verhandeln: Ist ein Unfallschaden im Unfallregister bestätigt, kannst du ihn einmal ansprechen – hat der Verkäufer „unfallfrei“ angegeben, geht er deutlich runter (10–18 %), sonst etwas (3–7 %); eitle Verkäufer reagieren gereizt
+
+## 0.23.4
+- Autos mit Foto zeigen beim Laden sofort das echte Foto statt der gezeichneten Platzhalter-Grafik; die eingefärbte Version wird danach eingeblendet
+- Beim Start werden die Bilder aller eigenen Autos und Inserate im Hintergrund vorbereitet
+
+## 0.23.3
+- Fotos laden deutlich schneller: Bilder, Masken und Felgen kommen nach dem ersten Laden direkt aus dem Speicher des Geräts
+- Fertig eingefärbte Fahrzeugbilder werden auf dem Gerät gespeichert – beim nächsten Öffnen sind sie sofort da
+- Bilder werden als kleine Datei-Verweise statt als riesiger Text eingebunden – flüssigeres Scrollen
+- Fehler behoben: Wenn zwei Autos desselben Modells gleichzeitig eingefärbt wurden, konnte eins das falsche Bild bekommen
+
+## 0.23.2
+- Menü-Knopf (☰) sitzt jetzt oben neben dem Kontostand – er war am Ende der Info-Leiste aus dem Bild gerutscht
+
+## 0.23.1
+- Hersteller-Portal: „VW Nutzfahrzeuge“ als eigene Marke (Transporter, Multivan, Crafter, Caddy, Amarok, ID. Buzz) – getrennt von VW, auch mit eigener Kooperation
+
+## 0.23.0
+- Neu: Getriebe für jedes Auto – Schaltgetriebe, DSG (VW-Konzern), Automatik, PDK (Porsche), E-Autos 1-Gang-Automatik; steht in Inserat, Börse und Fahrzeugkarte
+- Automatik/DSG steigert den Wert (+4,5 %, bei SUV/Van/Limousine +7 %); DSG-Autos können eine defekte Mechatronik haben
+- Neu im Tuning: Tuning-Scheinwerfer (LED-Look), Voll-LED mit dynamischem Blinker, getönte LED-Rückleuchten
+- Neu im Tuning: Bodykit-Einzelteile (Frontspoilerlippe, Schweller-Ansätze, Heckspoiler, Diffusor), Komplett-Bodykit ersetzt die Einzelteile, Widebody-Kit als Liebhaberstück
+- Tuning-Liste nach Bereichen sortiert: Leistung, Fahrwerk & Bremsen, Licht, Bodykit & Optik – jeweils mit eigenem Schrauber-Minispiel
+
+## 0.22.0
+- Neu: 3 Speicherplätze (Menü → Spielstände) – spielen, neu anfangen oder löschen; jeder Platz speichert automatisch
+- Neu: Start-Assistent mit 6 Schritten – Schwierigkeit zeigt, was sie bewirkt, am Ende eine Zusammenfassung; gespeicherte Spielstände lassen sich direkt laden
+- Schwierigkeit wirkt jetzt im Spiel: Kaufinteressenten, Reparaturkosten, Stress und Dispo-Rahmen (Leicht / Normal / Schwer / Sandbox)
+- Neu: Stress & Energie oben in der Leiste; Kaffeepause (1 h) und freier Tag (Laden zu, Energie voll) zum Erholen; Warnhinweise bei hohem Stress / wenig Energie
+- Neu: Eigene Werkstatt (Unternehmen → Geschäfte): Werkstatt-Ecke 6.500 € + 150 €/Monat, Profi-Werkstatt 18.000 € + 420 €/Monat (Nachrüsten 15 % günstiger und schneller)
+- Nachrüsten (Scheinwerfer, Infotainment, Ambiente, Anhängerkupplung) nur noch mit eigener Werkstatt; Felgen weiterhin ohne
+- Fahrzeugkarte: Nachrüsten direkt im Reiter Service
+
+## 0.21.0
+- Neu: TÜV-Prüfstellen zur Auswahl – Prüfstelle am Stadtrand (105 €, Termin in 2–6 Tagen), TÜV-Station (140 €, morgen), Express (195 €, sofort)
+- Neu: Eingangscheck als Checkliste (Karosserie, Innenraum, Reifen & Bremsen, Motor, Elektrik, Papiere) mit Befund und angepasstem Marktwert
+- Neu: Fotos machen (1 h) ist Pflicht fürs Online-Inserat; alternativ „Nur für Laufkundschaft auf den Hof stellen“ (ohne Fotos, nur zu Öffnungszeiten, seltener)
+- Neu: Fahrzeugkarte mit Reitern Service / Verkauf / Info
+- Neu: Unternehmen → Finanzen – Einnahmen und Ausgaben je Monat nach Kategorie, laufende Kosten, Gesamtbilanz
+- Neu: Einkaufsfinanzierung beim Kauf – die Bank zahlt das Auto, Zinsen laufen täglich bis zum Verkauf, dann wird der Kredit aus dem Erlös abgelöst
+
+## 0.20.1
+- Neu: Darstellung im Menü – Helligkeit „System“ (folgt dem Hell-/Dunkelmodus des Geräts), „Hell“ oder „Dunkel“
+- Neu: Bildschirm-Auswahl IPS/LCD oder OLED – bei OLED echtes Schwarz im Dunkelmodus (spart Akku)
+- Einstellung gilt pro Gerät und wird sofort beim Start angewendet
+
+## 0.20.0
+- Neu: Preis-Ampel beim Inserieren – Gewinnrechnung (Einkauf, Abholung/Werkstatt, Gewinn), Marktwertbereich und Nachfrage-Balken (günstig / fair / etwas hoch / überteuert)
+- Neu: Werkstatt-Vorschau – jede Reparatur, Aufbereitung und der TÜV zeigen vorher, wie viel Zustand und Wert sie bringen
+- Neu: Zeitsprung-Zusammenfassung – nach +1 Stunde / Tag / Woche: angekommene Autos, Verkäufe, Kontostand und Ereignisse
+- Neu: Ausstattung nach Kategorien (Komfort, Sicherheit & Assistenz, Multimedia, Licht & Extras) inkl. Serienausstattung je Baujahr, im Inserat zusammen mit den bekannten Mängeln
+- Kaufübersicht zeigt zusätzlich die Dauer bis zum Hof
+
+## 0.19.2
+- Neue Ordnerstruktur für GitHub: `autos/` (Fahrzeugfotos und Masken), `felgen/`, `icons/`; Spiel, Cache und App-Manifest nutzen die neuen Pfade
+- README: Anleitung zum Hochladen mit Ordnern (PC und iPhone)
+
+## 0.19.1
+- Selbstprüfung der 24 Konfigurator-Fotos: ID.7 Tourer schwarzes Dach/Säulen bleiben schwarz, Ladefläche der Pritsche bleibt Alu, Passat/Sharan Schweller ohne Pixelreste, gleichmäßigere Umlackierung (T5 nicht mehr zweifarbig)
+
+## 0.19.0
+- 21 neue VW-Modelle mit Foto: Passat Variant B5.5/B6/B7/B9, Passat Limousine B7/B8, CC, Arteon Shooting Brake, Jetta VI, Touran I, Sharan II, T-Cross, Multivan T5/T6.1/T7, Transporter T6.1 Kastenwagen und Pritsche, Crafter, ID.4, ID.7 Tourer, ID. Buzz
+- Fotos jetzt auch für Passat Variant B8, Touran II und Multivan T6
+- Scheinwerfer werden bei allen neuen Fotos nicht mitlackiert; Innenraum hinter den Scheiben bleibt original
+- Bauzeiten bis 2027: Taigo, Tayron, T-Roc II, Golf VIII, Golf Variant VIII; Touareg III bis 2026
+
+## 0.18.10
+- Polo: Rot heißt „Kings Red“ (Metallic, +840 €); transparenter Spieler-Zuschnitt übernommen
+
+## 0.18.9
+- Polo Trend: Listenpreis wie bei VW ab 20.380 € (Einzelbestellung ohne Rundung)
+
+## 0.18.8
+- Polo Pure White und Ascotgrau: transparente Spieler-Zuschnitte übernommen (auch Basis für alle umlackierten Farben)
+
+## 0.18.7
+- Polo: Hellblau heißt „Crystal Ice Blue“ (Metallic, +690 € im Hersteller-Portal); transparenter Spieler-Zuschnitt übernommen
+- Neu: Lackaufpreise im Konfigurator möglich
+
+## 0.18.6
+- Polo Hellblau: Foto vom Spieler-Zuschnitt übernommen
+
+## 0.18.5
+- Polo: Grau heißt „Ascotgrau“; Foto vom Spieler-Zuschnitt (Canva) übernommen
+
+## 0.18.4
+- Polo: Weiß heißt jetzt wie bei VW „Pure White“ (Konfigurator, Anzeigen, Fahrzeugdetails)
+
+## 0.18.3
+- Polo Trend: Freistellung vom Spieler-Zuschnitt übernommen (für alle 6 Originalfarben)
+
+## 0.18.2
+- Neu: Felgen direkt im Hersteller-Portal wählbar (Polo: Serie, Startfelge +180 €, Essex +650 €)
+- Fix: Polo-Trend-Fotos neu freigestellt – Unterkante, Front- und Heckstoßfänger exakt entlang der Linien, kein Bodenschatten mehr
+
+## 0.18.1
+- Neu: Polo Trend mit echten Werksfotos in Weiß, Grau, Hellblau, Rot, Blau und Schwarz (keine Umlackierung); andere Farben werden umlackiert
+- Neue Lackfarbe Hellblau
+- Neu: Polo-Felgen im Nachrüsten-Menü – 15" Startfelge (Radkappe) und 15" Essex (Leichtmetall); im Foto wird die echte Felge gezeigt
+- Bildquellen in Info ergänzt (VW-Konfigurator)
+
+## 0.18.0
+- Neu: Hersteller-Portal – erst Ausstattungslinie wählen, dann Motor. Es werden nur passende Motoren angeboten; gibt es nur einen, wird er automatisch gesetzt
+- Neu: Sportversionen (GTI, R, GTX …) sind eigene Ausstattungslinien mit ihren Motoren
+- Polo VI Facelift: Basislinie heißt jetzt „Trend“ und hat nur den 1.0 MPI mit 80 PS; Life & Co. mit 95/110 PS
+- Gebrauchtwagen bekommen nur noch Ausstattungen, die zum Motor passen
+
+## 0.17.12
+- Fix: Polo VI Facelift wird bis 2027 gebaut und ist im Hersteller-Portal wieder als Neuwagen bestellbar
+
+## 0.17.11
+- Neu: ID.3 Neo (2026/2027, 125/140/170 kW, Trend/Life/Style) mit Foto
+- Neu: Tiguan EDITION 20 (2026/2027, 3 Motoren), Tiguan III jetzt bis 2027 erhältlich; Foto auch für Tiguan R-Line
+- Neue Fotos: T-Roc II R-Line (schwarze Felgen/Dach), Golf GTI Edition 50 in Grün mit Seitendekor (für alle Farben außer Rot/Orange)
+- Fix: ID. Cross Scheinwerfer, Rückleuchte und Spiegel exakt entlang der Linien vom Lack getrennt
+- Fix: T-Roc Windschutzscheibe/A-Säule und Heckspoiler nicht mehr angeschnitten
+
+## 0.17.10
+- Fix: ID. Cross detailliert neu freigestellt (feine Kanten ohne Himmel-/Bergsaum, gerade Unterkante, Lack bis an den Rand inkl. Stoßfänger vorn/hinten, Spiegel und Innenraum nicht mehr mitlackiert)
+
+## 0.17.9
+- Fix: ID.3 GTX FIRE+ICE komplett neu freigestellt (Hintergrund zeilenweise herausgerechnet, gerade Unterkante, weiche Kanten ohne Farbsaum, Lackmaske über Farbsättigung statt Handzuschnitt)
+
+## 0.17.8
+- Fix: Freistellung/Maskierung Golf GTI Edition 50 und ID.3 GTX FIRE+ICE komplett überarbeitet (Front nicht mehr abgeschnitten, saubere Scheiben, Lack an Radläufen/Schweller, kein Farbrand)
+
+## v0.17.7 – 01.12.2026
+- Neu: VW ID.3 GTX FIRE+ICE (2025, limitiert auf 1.990 Stück) mit eigenem Foto, als GTX (286 PS) und GTX Performance (326 PS); meist in der neuen Farbe Violett
+- ID.3 auch als GTX (ab 2023) und GTX Performance (ab 2024); Bauzeit bis 2025. GTX zählt wie GTI als eigene Ausstattungslinie.
+
+## v0.17.6 – 01.12.2026
+- Menü: neuer Bereich „Info & Bildinformationen“ mit Herkunft der Fotos (Volkswagen Newsroom), Bearbeitung, Verwendung der Bilder und Hinweis zum Fan-Projekt; README entsprechend ergänzt
+
+## v0.17.6 – 01.12.2026
+- Bildnachweis unter Einstellungen und in der README: Fahrzeugfotos © Volkswagen AG (Volkswagen Newsroom), Hinweis auf privates Fan-Projekt
+
+## v0.17.5 – 01.12.2026
+- Neu: VW ID. Cross (Elektro-SUV, ab 2026) mit eigenem Foto. 2026 mit 52 kWh / 211 PS, ab 2027 auch 37 kWh mit 116 oder 135 PS; Linien Trend (ab 2027), Life, Style, R-Line. Neu im Hersteller-Portal ab 2026, gebraucht ab Spieljahr 2027.
+
+## v0.17.4 – 01.12.2026
+- Neu: Golf GTI Edition 50 („1976“-Jubiläumsmodell, 2026) mit 325 PS und eigenem Foto, als Motorvariante des Golf VIII. Neu im Hersteller-Portal ab 2026, gebraucht in den Börsen ab Spieljahr 2027.
+
+## v0.17.3 – 01.12.2026
+- Fix: Sportversionen (GTI, R, R32, Cupra, S3, ST, N, RS, John Cooper Works …) sind selbst die Ausstattungslinie. Im Hersteller-Portal und bei Flotten lässt sich keine zusätzliche Linie wie Highline oder R-Line mehr dazu wählen; alte Spielstände werden korrigiert.
+
+## v0.17.2 – 01.12.2026
+- TÜV dauert jetzt wirklich 2 Stunden: Das Auto ist „Beim TÜV“ und das Ergebnis kommt als Meldung, statt sofort. Außerhalb der Öffnungszeiten ruht der Termin.
+
+## v0.17.1 – 01.12.2026
+- Fix: Zustand wird überall als ganze Prozentzahl angezeigt (vorher z. B. 99,2500000000000004 % bei Vorführwagen)
+
+## v0.17.0 – 01.12.2026
+- Vorbesitzer: Jedes Auto zeigt Neuwagen, Tageszulassung oder 1./2./3. … Hand. Ab der 3. Hand sinkt der Wert etwas.
+- Neuwagen vom Hersteller sind nicht zugelassen: kein TÜV nötig (TÜV ab Zulassung, 36 Monate), Wert = Listenpreis. Einzeln gekauft also kein direkter Gewinn – nur mit Flottenrabatt.
+- Wird ein Neuwagen zugelassen (Vorführwagen, YouShare, Flexi, Leasing, Privatwagen, Straßenrennen), wird er zur Tageszulassung: 1. Hand, 36 Monate TÜV, rund 15 % Wertverlust.
+
+## v0.16.1 – 30.11.2026
+- „Bester Deal“ und „Ø Gewinn“ zeigen jetzt klar den Gewinn mit Vorzeichen (grün +, rot −), dazu Auto sowie Einkauf → Verkaufspreis
+
+## v0.16.0 – 30.11.2026
+- Arbeitszeiten zählen: Werkstatt-, Pflege-, Folierungs- und Tuningarbeiten deiner Mitarbeiter und Auftragsarbeiten ruhen außerhalb der Öffnungszeiten. Die angezeigte Fertigzeit berücksichtigt das. Ausnahmen: was du selbst machst und Transporte.
+- Neue Mitarbeiter: Einkäufer. Durchsuchen während der Öffnungszeiten die gewählten Börsen (einzeln, mehrere oder alle, optional mit Höchstpreis) und legen gute Deals oben in der Börse vor. Je erfahrener, desto bessere Funde, seltener übersehene Mängel und öfter exklusive Insider-Tipps.
+
+## v0.15.3 – 29.11.2026
+- Mechaniker haben einen Schwerpunkt: Allrounder (Bonus in Werkstatt und Tuning), Autopflege, Tuning & Software oder Tönung & Folierung. Passt der Auftrag zum Schwerpunkt, arbeiten sie besser und schneller (⭐ am Knopf). Pflege- und Folierungs-Spezialisten können auch diese Aufträge übernehmen.
+
+## v0.15.2 – 29.11.2026
+- Golf VII und Golf VII Variant: Das Bodykit-Tuning zeigt im Foto die R-Front- und Heckschürze, die LED-Scheinwerfer-Nachrüstung die R-Scheinwerfer und R-Rückleuchten (beides auch kombiniert)
+
+## v0.15.1 – 29.11.2026
+- Gezeichnete Felgen entfernt (sahen den echten nicht ähnlich). Bis echte Felgenfotos da sind, bleibt im Foto die Originalfelge und nur die Farbe passt sich an (Silber, Grau, Schwarz, glanzgedreht). Teilenummern, Preise und Wertsteigerung bleiben.
+
+## v0.15.0 – 29.11.2026
+- Original-Felgen für Golf VII und Golf VII Variant (inkl. GTI, GTD, R): 19 Sätze von 17 bis 19 Zoll mit echter Teilenummer, z. B. Austin (GTI), Cadiz und Pretoria (R)
+- Montage unter Geschäfte → Nachrüsten; passt die Felge zur Ausstattung, steigt der Wert zusätzlich
+- Die gewählte Felge wird im Foto gezeichnet (Speichenzahl, Design, Farbe, Zollgröße); beim GTI mit rotem Bremssattel
+
+## v0.14.1 – 28.11.2026
+- Fix: Nicht eingetragenes Tuning lässt den TÜV durchfallen. Sichtbare Teile (Fahrwerk, Auspuff, Bremsen, Bodykit, Spurverbreiterung, Stage 2/3) fallen immer bzw. fast immer auf, reine Software (Stage 1) und Sportluftfilter nur manchmal.
+
+## v0.14.0 – 28.11.2026 · Großes Geschäfts-Update
+- Verhandeln neu: Verkäufer und Käufer haben Persönlichkeiten (entspannt, fair, stur, egozentrisch, hat es eilig) und eine Stimmung von 0 % (entspannt) bis 100 % (gereizt). Bei 100 % bricht das Gegenüber beleidigt ab.
+- Neuer Skill „Menschenkenntnis“ (Einkauf): zeigt Stimmung, Persönlichkeit und die Schmerzgrenze (grob/genau)
+- Mit Marktwert argumentieren: nach einer Recherche kannst du dein Angebot mit dem Marktwert begründen
+- Realistischere Preise: Verkäufer mit Mondpreisen gehen bis in die Nähe des echten Werts runter
+- Unternehmen → Geschäfte: Zusatz-Stellplätze (jeder weitere teurer), Vorführwagen, Probefahrt-Tage, Rennen (Rennstrecke legal oder Straßenrennen illegal mit Polizei- und Unfallrisiko)
+- Nachrüsten: Scheinwerfer, Infotainment (Nachbau / gebraucht / neu) und Ambientebeleuchtung (einfach / erweitert / originalgetreu)
+- Hersteller-Portal: Neuwagen konfigurieren; ab 150.000 € Vermögen Hersteller-Kooperation mit Flotten (konfiguriert −10 bis −15 %, vorkonfiguriert −20 bis −30 %)
+- Tochterfirmen: YouShare (Carsharing, ab 250.000 €) und Flexi (Fahrdienst, ab 300.000 €) mit Prüfterminen alle 30 Tage; Leasing mit Bank-Kooperation (ab 400.000 €)
+- Zierleisten passen sich der Ausstattungslinie an: Kunststoff, Chrom oder Hochglanzschwarz
+
+## v0.13.3 – 27.11.2026
+- Eigene Fotos für Sportversionen: Golf VII GTI, Golf VIII GTI, Golf VI R, Golf VII R (erscheinen automatisch bei GTI bzw. R)
+- Golf VII: GTI, GTI Performance, GTI TCR, R (300/310 PS) · Golf VIII: GTI (245/265 PS), GTI Clubsport, R (320/333 PS) · Golf VI: R (270 PS)
+- Sportversionen sind seltener in den Börsen (ca. jedes 8. Auto des Modells)
+
+## v0.13.2 – 27.11.2026
+- 11 neue VW-Modelle mit Foto: Golf IV, Golf V, Golf Plus, Golf Sportsvan, Taigo, T-Roc II, Tayron, Touareg I, II und III, e-up! (up! nutzt vorläufig das e-up!-Foto) – jetzt 77 Modelle, 30 mit Foto
+
+## v0.13.1 – 27.11.2026
+- Neue Fotos: VW Golf VIII, Golf VIII Variant (neu im Spiel), Golf VI – jetzt 66 Modelle, 18 mit Foto
+- Golf VIII und Golf VIII Variant bis 2025 inkl. Facelift-Motoren (1.5 TSI 116 PS, 2.0 TDI 116 PS); Variant auch als Alltrack 200 PS
+
+## v0.13.0 – 27.11.2026
+- Fahrtenbuch für Privatwagen (Unternehmen → Fuhrpark → 📒 Fahrtenbuch): jede Fahrt mit Datum, Strecke, Anlass, Kilometerstand von/bis und Spritkosten
+- Geschäftlich (Anhänger-Abholungen) und privat (wöchentliche Alltagsfahrten) getrennt, mit Anteil in Prozent
+- Inspektionen, Reparaturen, Anhängerkupplung und Pannen stehen ebenfalls drin; Filter Alle / Fahrten / Werkstatt
+- Inspektionsdatum im Fuhrpark jetzt mit Jahr
+
+## v0.12.2 – 27.11.2026
+- Startbildschirm: statt des gelben Symbol-Sportwagens steht jetzt ein echter VW Golf VII in Gelb
+
+## v0.12.1 – 27.11.2026
+- Paket ohne Unterordner: alle Dateien direkt neben index.html (Hochladen vom Handy funktioniert, App-Icon und Fotos werden gefunden)
+
+## v0.12.0 – 27.11.2026
+- 10 neue VW-Modelle mit Foto: Polo IV (9N), Bora (1J), Arteon, Tiguan Allspace, Tiguan III, Amarok, Caddy III Facelift, Caddy IV (Kombi/Alltrack und Kastenwagen), Caddy Cargo V; Polo V (6R) bekommt sein eigenes Foto – jetzt 65 Modelle, 14 Fotos
+- Fotos liegen als eigene Dateien im Ordner `cars/` (Spieldatei viel kleiner)
+- Ältere Autos (Youngtimer bis ca. 24 Jahre) in den Börsen
+- Marktwert im Inserat: Grund der Änderung (z. B. Unfallschaden bestätigt) und „Neu recherchieren“
+
+## v0.11.0 – 27.11.2026
+- Realistische Abholung: Bahnfahrt mit Umstiegen + Rückfahrt nach Kilometern, Ticket + Sprit; nur fahrbereite Autos selbst fahren
+- Fuhrpark: bis zu 2 Privatwagen mit echten Richtwerten (Leergewicht, Anhängelast, Verbrauch, Zuverlässigkeit), Anhängerkupplung nachrüsten
+- Autotransport-Anhänger (2,0/2,7/3,5 t), Tempo-100-Zulassung, Führerschein B96 und BE (mit Prüfung)
+- Gespann-Abholung: nur Sprit, schneller als Bahn, auch für nicht fahrbereite Autos
+- Kilometer, Inspektion/Ölwechsel alle 15.000 km oder jährlich, Pannen je nach Modell-Zuverlässigkeit, Versicherung & Steuer
+
+## v0.10.0 – 27.11.2026
+- Neue Seite **darkweb.de** (dunkel/rot) mit Warnhinweis beim ersten Betreten
+- Fast neue Autos für 20–40 % ihres Werts – gestohlen, mit gefälschten Papieren oder versteckte Polizei-Lockangebote
+- Nur Barzahlung und Übergabe vor Ort (selbst oder Fahrer), Unfallregister erkennt gestohlene Autos
+- Beschlagnahme-Risiko steigt mit jedem Tag, den das Auto bei dir steht; Inserieren, TÜV und Eintragungen erhöhen es; Wiederholungstäter werden schneller erwischt
+- Strafen: Auto weg, hohe Geldstrafe, Ruf −8, Bonität −6; Lockangebot: Geld weg + Strafe; Weiterverkauf kann ein Hehlerei-Verfahren auslösen
+
+## v0.9.0 – 27.11.2026
+- Neue Seite **Worldwide Cars** (blau): Auktionsportal für Unfall-, Versicherungs- und Leasingfahrzeuge, auch aus dem Ausland (NL, BE, FR, AT, CH, CZ, PL, DK, IT, LU)
+- Nur mit Abo: Monatsabo 49 € oder Jahresabo 490 €, automatische Verlängerung, kündbar
+- Rund 18 Auktionen gleichzeitig mit Schadensbericht (Unfall, Hagel, Motor, Getriebe, Wasser, Diebstahl, Brand), Endzeit und Maximalgebot gegen andere Bieter
+- Käufergebühr 8 % (mind. 150 €), Transport aus dem Ausland teurer und länger; nicht bezahlte Auktion: 250 € Strafe und Bonität −3
+
+## v0.8.0 – 27.11.2026
+- Browser mit drei Marktplätzen, jeder mit eigenem Design: **fahrzeugbörse.de** (gelb, gemischt), **mobilkauf.de** (orange, vor allem Händler, teurer, ehrlichere Angaben, weniger versteckte Mängel), **eBuy** (türkis, nur privat, VB-Preise, günstiger und verhandelbarer, aber häufiger verschwiegene Mängel und Unfälle)
+- Inserat zeigt, von welcher Seite es stammt
+
+## v0.7.1 – 27.11.2026
+- Polo VI (2017–2021) zeigt jetzt ebenfalls ein Foto (vorläufig das Facelift-Bild)
+- Eigene Fotos hochladen entfernt (war nur zum Testen gedacht)
+- Marktwert-Recherche: Schätzung bleibt pro Auto gleich (wurde vorher bei jeder Recherche neu ausgewürfelt); ändert sich das Auto (Mängel gefunden/repariert, Unfall bestätigt, Tuning, Optik, TÜV), steht der Grund dabei; höheres Marktgefühl macht sie genauer
+- Sportversionen (GTI, R, Cupra, ST, N, RS, S3, SQ5, TTS, John Cooper Works) tragen ihre eigene Bezeichnung statt einer normalen Ausstattungslinie; up! GTI erst ab 2018
+
+## v0.7.0 – 27.11.2026
+- Neues Bankensystem: vier fiktive Banken (Sparbank <deine Stadt>, Genobank Mittelstand, Nordkredit Online, Hansa Privatbank) mit eigenen Logos, Zinsen und Rahmen
+- Realistischer Start: zusammen ca. 10.000 € Kreditrahmen, Dispo 1.500 €
+- Bonität (0–100): steigt langsam mit Tagen ohne Minus und pünktlichen Raten, sinkt bei Minus und geplatzten Raten; Rahmen wächst mit Bonität und Umsatz
+- Kredite mit Laufzeit (12–48 Monate), monatlicher Rate, Sondertilgung; alte Kredite werden übernommen
+
+## v0.6.3 – 27.11.2026
+- Spiel heißt jetzt **Autohändler** (Titel, App-Name, Menü, Startbildschirm)
+- Spielstände bleiben erhalten
+
+## v0.6.2 – 27.11.2026
+- Logo und App-Icons, installierbar als App (Manifest), Offline-Modus (Service Worker)
+- Logo im Menü
+
+## v0.6.1 – 27.11.2026
+- Fehler behoben: Auto-Fenster ließ sich nach dem Tuning-Update nicht mehr scrollen/bedienen
+- ✕ zum Schließen fest oben rechts, „Schließen“-Knopf unten im Auto-Fenster
+
+## v0.6.0 – 27.11.2026
+- Tuning als Minispiele: Kennfeld abstimmen (Stage 1–3), Schrauben auf Drehmoment (Fahrwerk, Spur), Montage-Reihenfolge (Auspuff, Filter, Bremse, Bodykit), Prüfstand
+- Ergebnis bestimmt Mehrleistung und Pfusch-Risiko; Mitarbeiter arbeiten nach Können
+
+## v0.5.0 – 27.11.2026
+- Tuning für eigene Autos und Kundenaufträge, TÜV-Eintragung, Fachbereich Tuning
+
+## v0.4.0 – 27.11.2026
+- Fachbereiche („Wissen“): Werkstatt, Pflege, Verkauf im Kundenauftrag, Folierung & Lackierung
+- Tab „Aufträge“ mit Kundenaufträgen, neue Rolle Folierer/Lackierer
+
+## v0.3.0 – 27.11.2026
+- Fotos: Golf VII Variant und Polo VI Facelift; Polo VI in Vor-Facelift/Facelift geteilt; Motoren nach Baujahr
+
+## v0.2.1 – 27.11.2026
+- Scheinwerfer bleiben beim Umfärben original; Innenraumfarbe ab Werk (Schwarz, Beige, Schwarz/Beige)
+
+## v0.2.0 – 27.11.2026
+- Umfärbbares Golf-VII-Foto (Lack + Felgen), Folierung und Felgenwechsel mit Vorschau
+- 53 echte Modelle mit Ausstattungslinien
+
+## v0.1.0 – 27.11.2026
+- Grundspiel: Autobörse, Verhandeln, Werkstatt, Verkauf, Unternehmen, Börse, Immobilien, Personal, Skills
