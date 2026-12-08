@@ -1,5 +1,8 @@
 # Changelog – Autohändler
 
+## 0.29.46
+- Logo und App-Icons liegen jetzt im Hauptordner statt in `icons/` – beim Hochladen vom iPhone ging der Ordner verloren, dadurch fehlten Logo im README und das Home-Bildschirm-Icon. Das Paket hat jetzt gar keine Unterordner mehr
+
 ## 0.29.45
 - Alle Fahrzeug- und Felgenbilder stecken jetzt in einer einzigen Datei `bilder.js` (293 Bilder, ca. 12 MB) – die Ordner `autos/` und `felgen/` werden nicht mehr gebraucht. Hochladen auf GitHub: nur noch index.html, bilder.js, sw.js, manifest.webmanifest, README.md, CHANGELOG.md und der Ordner icons/
 - Bei reinen Code-Updates muss nur index.html ersetzt werden; bilder.js nur, wenn neue Fotos dazukommen

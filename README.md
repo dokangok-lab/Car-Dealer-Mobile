@@ -1,6 +1,6 @@
-<p align="center"><img src="icons/logo.svg" width="128" alt="Logo"></p>
+<p align="center"><img src="logo.svg" width="128" alt="Logo"></p>
 
-# Autohändler · v0.29.45
+# Autohändler · v0.29.46
 
 Autohändler-Tycoon im Browser, optimiert fürs Handy. Kauf Gebrauchtwagen, verhandle, schraub, tune und verkauf mit Gewinn – und bau dein Unternehmen vom Hinterhof bis zum Showroom aus.
 
@@ -17,14 +17,17 @@ bilder.js             Alle Fahrzeug- und Felgenbilder in einer Datei (ca. 12 MB)
 sw.js                 Offline-Cache (Versionsnummer)
 manifest.webmanifest  App-Installation
 README.md, CHANGELOG.md
-icons/                Logo und App-Icons
+logo.svg, favicon.svg, icon-192.png, icon-512.png,
+icon-maskable-512.png, apple-touch-icon.png   Logo und App-Icons
 ```
 
-**Hochladen (auch am iPhone):** Repository → *Add file → Upload files* → `index.html`, `bilder.js`, `sw.js`, `manifest.webmanifest`, `README.md`, `CHANGELOG.md` auswählen → *Commit changes*. Der Ordner `icons/` muss nur einmal hochgeladen werden.
+**Hochladen (auch am iPhone):** Repository → *Add file → Upload files* → `index.html`, `bilder.js`, `sw.js`, `manifest.webmanifest`, `README.md`, `CHANGELOG.md` und die 6 Icon-Dateien auswählen → *Commit changes*. Es gibt keine Unterordner mehr – alles liegt im Hauptordner.
 
 **Updates:** Ändert sich nur das Spiel, reicht `index.html` + `sw.js`. `bilder.js` nur ersetzen, wenn neue Fotos dazukommen (steht im CHANGELOG).
 
-Die alten Ordner `autos/` und `felgen/` im Repository werden nicht mehr gebraucht und dürfen gelöscht werden.
+Die alten Ordner `autos/`, `felgen/` und `icons/` im Repository werden nicht mehr gebraucht und dürfen gelöscht werden.
+
+**App-Icon am iPhone erneuern:** altes Icon vom Home-Bildschirm löschen, Seite in Safari neu laden, dann *Teilen → Zum Home-Bildschirm*.
 
 ## Inhalt
 - **Fahrzeuge:** 100 echte Modelle mit Generation, Bauzeit, Motoren und Ausstattungslinien
@@ -45,7 +48,7 @@ Die alten Ordner `autos/` und `felgen/` im Repository werden nicht mehr gebrauch
 | `manifest.webmanifest` | App-Installation (Name, Icons, Farben) |
 | `autos/<modell>.webp` / `autos/<modell>_m.png` | Fahrzeugfotos und Masken (Lack, Felgen) |
 | `felgen/` | Echte Felgenbilder für den Felgen-Shop |
-| `icons/` | Logo und App-Icons |
+| `logo.svg`, `favicon.svg`, `icon-*.png`, `apple-touch-icon.png` | Logo und App-Icons |
 | `CHANGELOG.md` | Versionsverlauf |
 
 ## Hinweise
