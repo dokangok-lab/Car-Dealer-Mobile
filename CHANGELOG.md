@@ -1,5 +1,13 @@
 # Changelog – Autohändler
 
+## 0.31.0
+- Neuer Spielmodus **Realismus** (beim Spielstart, Schritt 6): Die Zeit läuft echt weiter, auch wenn die App geschlossen ist.
+  - Startdatum frei wählbar (2005–2035), die Uhrzeit ist die echte Uhrzeit beim Start.
+  - Tempo nur beim Start wählbar: Echtzeit, 2×, 6×, 12×, 60× (1 Spielstunde = 1 Minute).
+  - Uhr mit Minuten, Tempo-Anzeige oben. Kein Vorspulen; Arbeiten kosten keine Spielzeit. Pause einmal pro Spielstunde, freier Tag schließt den Laden 24 Spielstunden.
+  - Nach längerer Abwesenheit kommt eine Zusammenfassung (max. 90 Spieltage auf einmal).
+- Klassischer Modus unverändert.
+
 ## 0.30.6
 - Konfigurator: Felgen sind jetzt nach Zoll gruppiert (z. B. 19 / 20 / 21 Zoll), die Serienfelge steht in ihrer Zollgruppe.
 - Nachrüsten: Original-Felgen nach Zoll gruppiert, ohne doppelte Einträge und Reifen-Varianten; Felgenwert für 20"/21" angehoben.
