@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<meta name="theme-color" content="#0b0c0f">
+<meta name="theme-color" content="#0c0d10">
 <meta name="color-scheme" content="dark light">
 <meta name="supported-color-schemes" content="dark light">
 <meta name="darkreader-lock">
 <title>Autohändler</title>
 <link rel="apple-touch-icon" href="icon-180.png?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png?v=3">
-<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=3">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-any-192.png?v=4">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -279,6 +279,13 @@ h3{font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercas
 .cfchk.on::after,.cfchk.inc::after{content:"";position:absolute;left:6.5px;top:2.5px;width:6px;height:11px;border:solid #fff;border-width:0 2.2px 2.2px 0;transform:rotate(45deg)}.cfchk.inc::after{border-color:#6a767d}
 :not(.cfgw) .cfchk{background:transparent;border-color:var(--mu)}:not(.cfgw) .cfchk.on{background:var(--ac);border-color:var(--ac)}
 .cfprice{flex:1;display:flex;flex-direction:column;line-height:1.15;min-width:0}.cfprice small{font-size:11.5px;color:#6a767d;letter-spacing:.04em}.cfprice b{font-size:21px;font-weight:700;color:#001e50;white-space:nowrap}
+/* Große Bildschirme (Fold aufgeklappt, Tablets): ganze Breite nutzen */
+@media (min-width:600px){#app,.sheet,.ob{max-width:min(100%,1000px)}
+ #main{padding-left:22px;padding-right:22px}.hd{padding-left:24px;padding-right:24px}
+ .fchips{margin-left:-22px;margin-right:-22px;padding-left:22px;padding-right:22px}
+ .tabsrow{margin-left:-22px!important;margin-right:-22px!important;padding-left:22px!important;padding-right:22px!important}
+ .cfpic img{width:min(520px,80%)!important}}
+@media (min-width:900px){.lcg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}}
 @media (prefers-color-scheme:dark){html:not([data-th=light]){color-scheme:dark}}
 @media (prefers-color-scheme:light){html[data-th=light]{color-scheme:light}}
 html.vpfull,html.vpfull body{height:var(--fh)}html.vpfull #app,html.vpfull #sh,html.vpfull #ob{bottom:auto;height:var(--fh)}
@@ -312,7 +319,7 @@ try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',ap)}cat
 <script>Object.assign(window.PSET,{"vw-id-polo":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png"},"vw-idpolo-trend-weiss":{"b":"vw/id-polo/vw-idpolo-trend-weiss.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-rot":{"b":"vw/id-polo/vw-idpolo-trend-rot.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-blau":{"b":"vw/id-polo/vw-idpolo-trend-blau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-schwarz":{"b":"vw/id-polo/vw-idpolo-trend-schwarz.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-grau":{"b":"vw/id-polo/vw-idpolo-trend-grau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-silber":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-gelb":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-foil":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend-foil_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-gti-weiss":{"b":"vw/id-polo/vw-idpolo-gti-weiss.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-rot":{"b":"vw/id-polo/vw-idpolo-gti-rot.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-blau":{"b":"vw/id-polo/vw-idpolo-gti-blau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-schwarz":{"b":"vw/id-polo/vw-idpolo-gti-schwarz.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-grau":{"b":"vw/id-polo/vw-idpolo-gti-grau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-silber":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-foil":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti-foil_m.png"}});</script>
 <script>
 {
-const VERSION='0.36.1';
+const VERSION='0.36.2';
 const KEY0='ohnetitel.autohandel.v1',SLOTK='autohandel.slot';
 const slotKey=n=>n===1?KEY0:KEY0+'.s'+n;
 let SLOT=1;try{SLOT=Math.min(3,Math.max(1,+localStorage.getItem(SLOTK)||1))}catch(e){}
@@ -1558,7 +1565,7 @@ function vWeb(){
  ${!siteOpen(site)?`<div class="card"><h2>🔒 ${SC.lock.n}</h2><p class="sm" style="margin-top:0">${site==='nl'?'Mit dem Händlerzugang kaufst du direkt bei Händlern in den Niederlanden und Belgien – fahrbereit, Mängel offen angegeben, Preise unter unserem Markt. Abholung selbst, mit Gespann oder per Spedition (Ausland +30 %).':'Mit Importlizenz und Zollagent kaufst du Autos in den USA, Dubai und Japan. Die Autos sind nach deren Ausstattung gebaut: US-Spec (oft weniger PS, Tacho in Meilen), GCC-Spec (viel Ausstattung, Hitzeklima), JDM (Rechtslenker, sehr gepflegt). Sie sind hier weniger wert, dafür sehr günstig eingekauft. Lieferung dauert Wochen.'}</p><div class="li"><span class="mu">Kosten (einmalig)</span><b>${eur(SC.lock.c)}</b></div>${SC.lock.rep?`<div class="li"><span class="mu">Mindest-Ruf</span><b class="${S.rep>=SC.lock.rep?'gr':'rd'}">${SC.lock.rep} (du: ${S.rep.toFixed(1)})</b></div>`:''}<button class="btn p full" style="margin-top:10px" ${S.rep<SC.lock.rep?'disabled':''} data-a="unlock" data-x="${site}">Freischalten · ${eur(SC.lock.c)}</button></div></div>`:`<div class="fchips site">${F.map(([k,n])=>`<button class="${f===k?'on':''}" data-a="filter" data-x="${k}">${n}</button>`).join('')}</div>
  ${radUI}${vFinds()}
  <p class="mu xs" style="margin:-4px 0 10px">${L.length} Inserate${S.rad&&site!=='imp'?' im Umkreis von '+S.rad+' km':''} · ${SC.tag} · neue Inserate jeden Morgen um 06:00</p>
- ${L.map(l=>{const t=transport(l.dist);return `<button class="lc" style="border-left:3px solid ${SC.bg}" data-a="listing" data-x="${l.id}"><div class="pic">${pic(l)}</div><div><div class="tt">${l.b} ${l.m}</div>${carLines(l)}</div><div class="pr"><b style="${site!=='fb'?'':''}">${eur(l.neg&&l.neg.deal?l.neg.deal:l.price)}</b>${site==='eb'?'<div class="xs" style="color:var(--sc);font-weight:800;margin:-2px 0 4px">VB</div>':''}${condTag(l.cond)}<div class="xs" style="margin-top:4px;color:${l.seller.dealer?'var(--mu)':'var(--sc)'}">${l.seller.dealer?'Händler':'Privat'}</div>${l.est?`<div class="vi xs" style="margin-top:4px">≈ ${eur(estOf(l))}</div>`:''}</div>${l.feats.length?`<div class="fe">✓ ${l.feats.join(', ')}</div>`:''}<div class="ft">${l.imp?`<span>🚢 ${l.city}</span><span class="nowrap">+ ${eur(l.imp.ship+impTax(l,l.price)+l.imp.hom)} · ${l.imp.wk} Wo.</span>`:`<span>📍 ${l.city} · ${l.dist} km</span><span class="nowrap">🚚 ab ${eur(FOREIGN[l.city]?Math.round(t.c*1.3):t.c)} · ${FOREIGN[l.city]?Math.round(t.h*1.4):t.h} Std</span>`}</div></button>`}).join('')||`<div class="empty">${S.rad&&site!=='imp'?`Keine Inserate im Umkreis von ${S.rad} km – vergrößere den Umkreis.`:'Keine Inserate in dieser Kategorie.'}</div>`}`}</div>`;
+ <div class="lcg">${L.map(l=>{const t=transport(l.dist);return `<button class="lc" style="border-left:3px solid ${SC.bg}" data-a="listing" data-x="${l.id}"><div class="pic">${pic(l)}</div><div><div class="tt">${l.b} ${l.m}</div>${carLines(l)}</div><div class="pr"><b style="${site!=='fb'?'':''}">${eur(l.neg&&l.neg.deal?l.neg.deal:l.price)}</b>${site==='eb'?'<div class="xs" style="color:var(--sc);font-weight:800;margin:-2px 0 4px">VB</div>':''}${condTag(l.cond)}<div class="xs" style="margin-top:4px;color:${l.seller.dealer?'var(--mu)':'var(--sc)'}">${l.seller.dealer?'Händler':'Privat'}</div>${l.est?`<div class="vi xs" style="margin-top:4px">≈ ${eur(estOf(l))}</div>`:''}</div>${l.feats.length?`<div class="fe">✓ ${l.feats.join(', ')}</div>`:''}<div class="ft">${l.imp?`<span>🚢 ${l.city}</span><span class="nowrap">+ ${eur(l.imp.ship+impTax(l,l.price)+l.imp.hom)} · ${l.imp.wk} Wo.</span>`:`<span>📍 ${l.city} · ${l.dist} km</span><span class="nowrap">🚚 ab ${eur(FOREIGN[l.city]?Math.round(t.c*1.3):t.c)} · ${FOREIGN[l.city]?Math.round(t.h*1.4):t.h} Std</span>`}</div></button>`}).join('')||`<div class="empty">${S.rad&&site!=='imp'?`Keine Inserate im Umkreis von ${S.rad} km – vergrößere den Umkreis.`:'Keine Inserate in dieser Kategorie.'}</div>`}</div>`}</div>`;
 }
 
 function statusTag(c){

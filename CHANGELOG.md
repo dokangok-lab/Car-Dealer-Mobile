@@ -1,5 +1,9 @@
 # Changelog – Autohändler
 
+## 0.36.2
+- **Große Bildschirme** (z. B. Galaxy Fold aufgeklappt, Tablets): Das Spiel nutzt jetzt die ganze Breite (bis 1.000 Punkte) statt eines schmalen Streifens in der Mitte; ab Tablet-Breite stehen die Inserate zweispaltig. Größere Fahrzeugbühne im Konfigurator.
+- **Android-Startbildschirm:** eigene, abgerundete Icons mit durchsichtigen Ecken (`icon-any-192/512.png`) – kein weißer Rahmen mehr. Das iPhone behält sein randloses Icon (`icon-180.png`). Hintergrundfarbe des Startbildschirms passt zum neuen Look.
+
 ## 0.36.1
 - **Hersteller-Konfigurator neu** im Stil eines echten Hersteller-Konfigurators: weiße Seite, große Fahrzeugbühne mit Modellname, Schritte als Leiste (Modell · Linie · Motor · Farbe · Felgen · Ausstattung · Zubehör · Übersicht), Optionen als Listen mit Auswahlkreisen und Preis rechts, echte Kästchen bei Ausstattung/Zubehör, Gesamtpreis unten mit „Weiter“ bzw. „Bestellen“, Übersicht mit allen gewählten Posten. Eigene Schrift Figtree (lokal).
 - **Tabs & Co.:** untere Leiste mit goldenem Leuchtstrich über dem aktiven Tab, Seiten-Tabs im Browser mit goldener Unterstreichung, Abschnittsüberschriften klein in Großbuchstaben, eckigere Knöpfe und Filter.
