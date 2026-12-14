@@ -1,68 +1,125 @@
-<p align="center"><img src="logo.svg" width="128" alt="Logo"></p>
+<p align="center"><img src="icon-180.png" width="128" alt="Autohändler-Icon"></p>
 
 # Autohändler · v0.34.0
 
-Autohändler-Tycoon im Browser, optimiert fürs Handy. Kauf Gebrauchtwagen, verhandle, schraub, tune und verkauf mit Gewinn – und bau dein Unternehmen vom Hinterhof bis zum Showroom aus.
+Autohändler-Tycoon im Browser, gemacht fürs Handy. Kauf Gebrauchtwagen, verhandle, schraub, tune und verkauf mit Gewinn – und bau dein Unternehmen vom Hinterhof bis zum Showroom aus. Läuft komplett offline, ohne Anmeldung und ohne Server.
 
-## Spielen
-- **Online:** über GitHub Pages (siehe unten) – dann im Browser „Zum Home-Bildschirm“ wählen, damit es wie eine App startet.
-- **Lokal:** `index.html` im Browser öffnen (Installation/Offline geht nur über https).
+---
 
-## Auf GitHub Pages veröffentlichen
-Das ZIP enthält den Ordner **`github/`** – genau dessen Inhalt gehört ins Repository (Hauptebene):
+## 1. Einfach spielen
+
+1. Die GitHub-Pages-Adresse dieses Repositorys in **Safari** (iPhone/iPad) oder **Chrome** (Android) öffnen.
+2. Einmal warten, bis alles geladen ist (beim ersten Start ca. 16 MB – danach läuft das Spiel auch ohne Internet).
+3. **iPhone:** *Teilen → Zum Home-Bildschirm*. **Android:** *⋮ → App installieren*.
+4. Ab jetzt über das Icon starten – dann läuft es wie eine echte App im Vollbild.
+
+> Der Spielstand liegt nur auf deinem Gerät. Sichere ihn regelmäßig über **☰ Menü → 💾 Backup** (siehe Abschnitt 5).
+
+---
+
+## 2. Eigene Kopie auf GitHub veröffentlichen
+
+Du brauchst nur ein kostenloses GitHub-Konto. Es gibt zwei Wege:
+
+### Weg A – Fork (am einfachsten, Updates per Klick)
+1. Oben rechts auf **Fork** → **Create fork**.
+2. In deinem Fork: **Settings → Pages**.
+3. Bei *Source* **Deploy from a branch** wählen, Branch **`main`**, Ordner **`/ (root)`** → **Save**.
+4. Nach 1–2 Minuten steht oben die Adresse, z. B. `https://DEINNAME.github.io/car-dealer-mobile/`.
+
+**Neue Versionen übernehmen:** In deinem Fork auf **Sync fork → Update branch** tippen.
+
+### Weg B – Dateien selbst hochladen (geht auch komplett am iPhone)
+1. Hier im Repository **Code → Download ZIP** und die ZIP-Datei entpacken (iPhone: in der Dateien-App antippen).
+2. Auf GitHub ein **neues Repository** anlegen (*+ → New repository*, öffentlich, Name frei wählbar).
+3. Im neuen Repository **Add file → Upload files** → alle Dateien aus dem Hauptordner auswählen (Liste siehe Abschnitt 7) → **Commit changes**.
+   Der Ordner `cloudflare/` ist nur für Push-Benachrichtigungen nötig und kann weggelassen werden.
+4. **Settings → Pages** einschalten wie bei Weg A, Schritt 2–4.
+
+> Tipp: Beim Hochladen am iPhone dürfen mehrere Dateien auf einmal markiert werden. `bilder.js` ist groß (ca. 15 MB) – bei schlechtem Netz kann das etwas dauern.
+
+---
+
+## 3. Eigene Änderungen hochladen
+
+1. Datei bearbeiten (am Computer mit einem Texteditor oder direkt auf GitHub über das ✏️-Symbol).
+2. **Ganz wichtig – Versionsnummer erhöhen**, sonst zeigen bereits installierte Apps weiter die alte Version (Offline-Cache):
+   - in `index.html` die Zeile `const VERSION='0.34.0';`
+   - in `sw.js` die Zeile `const VERSION = 'autohaendler-0.34.0';`
+   Beide auf dieselbe neue Nummer setzen, z. B. `0.34.1`.
+3. Geänderte Dateien hochladen (**Add file → Upload files**, gleichnamige Dateien werden ersetzt) → **Commit changes**.
+4. Nach 1–2 Minuten ist die neue Version online. Die App holt sie beim nächsten Start (eventuell einmal schließen und neu öffnen).
+
+**Was steckt wo?**
+| Datei | Inhalt |
+|---|---|
+| `index.html` | Das komplette Spiel: Regeln, Fahrzeugdaten, Preise, Oberfläche |
+| `bilder.js` | Alle Fahrzeug- und Felgenbilder (als Daten in `window.IMG`, Schlüssel = ursprünglicher Dateipfad) |
+| `sw.js` | Offline-Cache und Push-Empfang |
+| `manifest.webmanifest` | App-Name, Farben und Icons für die Installation |
+| `CHANGELOG.md` | Was sich in welcher Version geändert hat |
+
+Für reine Spieländerungen reichen meist `index.html` + `sw.js`. `bilder.js` nur ersetzen, wenn neue Fotos dazukommen.
+
+**Eigenes App-Icon:** `icon-180.png` (iPhone), `icon-192.png`, `icon-512.png`, `icon-1024.png` ersetzen – quadratisch, **ohne** durchsichtige Ecken und **ohne** eigene Abrundung (das macht iOS/Android selbst). Danach in `index.html` die Zahl bei `icon-180.png?v=3` erhöhen und die App vom Home-Bildschirm löschen und neu hinzufügen.
+
+---
+
+## 4. Push-Benachrichtigungen (optional)
+
+Im **Realismus-Modus** kann dich das Spiel benachrichtigen, wenn die App zu ist (Recherche fertig, Auto angekommen, Werkstatt fertig, Energie voll …). Dafür braucht jede Kopie einen eigenen kleinen, kostenlosen **Cloudflare-Worker**. Schritt-für-Schritt-Anleitung: [`cloudflare/ANLEITUNG.md`](cloudflare/ANLEITUNG.md). Danach im Spiel: **☰ → 🔔 Benachrichtigungen** → Worker-Adresse eintragen.
+
+Auf dem iPhone funktioniert Push nur, wenn das Spiel vom Home-Bildschirm gestartet wird (ab iOS 16.4).
+
+---
+
+## 5. Spielstände sichern und umziehen
+
+- **☰ → 💾 Backup → ⬇️ Backup sichern:** alle 3 Speicherplätze + Einstellungen als JSON-Datei (iPhone: *In Dateien sichern*).
+- **☰ → 💾 Backup → ⬆️ Backup laden:** Datei auswählen → Vorschau → *Wiederherstellen*.
+- So kannst du Spielstände auf ein neues Handy mitnehmen, nach dem Löschen der App wiederherstellen oder von einer Kopie zur anderen wechseln.
+- Ohne Backup gilt: App löschen oder Browserdaten löschen = Spielstand weg.
+
+---
+
+## 6. Inhalt des Spiels
+
+- **Spielmodi:** *Klassisch* (Zeit läuft nur bei Aktionen) oder *Realismus* (echte Zeit, Startdatum frei, Tempo 1× bis 60×, läuft auch bei geschlossener App weiter)
+- **Fahrzeuge:** über 100 echte Modelle mit Generation, Bauzeit, Motoren und Ausstattungslinien; viele VW-Modelle mit Fotos, umlackierbar, mit Original-Felgen und Konfigurator
+- **Einkauf:** fahrzeugbörse.de, mobilkauf.de, eBuy, hollandautotrade.nl (freischaltbar), globalcarimport.com (Import aus USA/Dubai/Japan, freischaltbar), Auktionsportal Worldwide Cars und darkweb.de – mit Umkreis-Filter, Verhandlungs-Chat, Marktwert-Recherche und Unfallregister
+- **Abholung:** Bahn, eigenes Gespann mit Anhänger, Fahrer, Spedition oder Container-Seefracht
+- **Werkstatt:** Durchchecken, Reparieren, Aufbereiten, TÜV, Folierung, Felgen, Nachrüstungen (z. B. IQ.LIGHT, Kameras, Einparkhilfe), Tuning mit Prüfstand
+- **Verkauf:** Inserate, Kundenchats, Reklamationen, Kundenaufträge
+- **Unternehmen:** Standorte, Personal, Skills, Marketing, Banken und Kredite, Börse, Immobilien
+- **Du selbst:** Stress und Energie, Pausen, freie Tage, Burnout
+
+---
+
+## 7. Alle Dateien
 
 ```
 index.html            Das Spiel
-bilder.js             Alle Fahrzeug- und Felgenbilder in einer Datei (ca. 12 MB)
-sw.js                 Offline-Cache (Versionsnummer)
+bilder.js             Alle Fahrzeug- und Felgenbilder (ca. 15 MB)
+sw.js                 Offline-Cache + Push
 manifest.webmanifest  App-Installation
-README.md, CHANGELOG.md
-logo.svg, favicon.svg, icon-192.png, icon-512.png,
-icon-maskable-512.png, apple-touch-icon.png   Logo und App-Icons
+archivo.ttf           Schrift (lokal, damit es offline gleich aussieht)
+icon-180.png  icon-192.png  icon-512.png  icon-1024.png
+icon-maskable-512.png  apple-touch-icon.png  logo.svg  favicon.svg
+README.md  CHANGELOG.md
+cloudflare/           Optional: Worker für Push-Benachrichtigungen
 ```
 
-**Hochladen (auch am iPhone):** Repository → *Add file → Upload files* → `index.html`, `bilder.js`, `sw.js`, `manifest.webmanifest`, `README.md`, `CHANGELOG.md` und die 6 Icon-Dateien auswählen → *Commit changes*. Es gibt keine Unterordner mehr – alles liegt im Hauptordner.
+Alles liegt im Hauptordner – es gibt keine weiteren Unterordner. Alte Ordner `autos/`, `felgen/` oder `icons/` aus früheren Versionen werden nicht mehr gebraucht und dürfen gelöscht werden.
 
-**Updates:** Ändert sich nur das Spiel, reicht `index.html` + `sw.js`. `bilder.js` nur ersetzen, wenn neue Fotos dazukommen (steht im CHANGELOG).
-
-Die alten Ordner `autos/`, `felgen/` und `icons/` im Repository werden nicht mehr gebraucht und dürfen gelöscht werden.
-
-**App-Icon am iPhone erneuern:** altes Icon vom Home-Bildschirm löschen, Seite in Safari neu laden, dann *Teilen → Zum Home-Bildschirm*.
-
-## Inhalt
-- **Fahrzeuge:** 100 echte Modelle mit Generation, Bauzeit, Motoren und Ausstattungslinien
-- **Fotos (56 Modelle + Sport-, Sonder- und Farbvarianten):** VW-Modelle mit Lack, Felgen und Innenraum umfärbbar; übrige Modelle mit neutralem Symbol (Liste im Spiel unter Einstellungen)
-- **Fuhrpark:** bis zu 2 Privatwagen, Autotransport-Anhänger, Führerschein B96/BE, Tempo-100-Zulassung, Kilometer, Inspektion, Pannen
-- **Einkauf:** drei Marktplätze – fahrzeugbörse.de (gemischt), mobilkauf.de (Händler, teurer, ehrlicher), eBuy (privat, günstig, riskanter) – und das Auktionsportal Worldwide Cars (Abo, Unfall- und Versicherungsfahrzeuge aus ganz Europa) und darkweb.de (illegal, spottbillig, Beschlagnahme-Risiko) – mit Verhandlungs-Chat, Marktwert-Recherche, Unfallregister, Abholung
-- **Werkstatt:** Durchchecken, Reparieren, Aufbereiten, TÜV, Folierung, Felgen, Tuning mit Minispielen und Prüfstand
-- **Verkauf:** Inserate, Kundenchats, Reklamationen
-- **Unternehmen:** Standorte, Marketing, Börse mit Dividenden, Immobilien mit Mietern
-- **Banken:** vier fiktive Banken (z. B. Sparbank deiner Stadt), kleiner Startrahmen, Bonität wächst mit sauberer Zahlung
-- **Personal & Wissen:** Mitarbeiter, Skills, Fachbereiche mit Kundenaufträgen (Werkstatt, Pflege, Kommission, Folierung & Lackierung, Tuning)
-
-## Dateien
-| Ort | Zweck |
-|---|---|
-| `index.html` | Das komplette Spiel |
-| `sw.js` | Offline-Cache |
-| `manifest.webmanifest` | App-Installation (Name, Icons, Farben) |
-| `autos/<modell>.webp` / `autos/<modell>_m.png` | Fahrzeugfotos und Masken (Lack, Felgen) |
-| `felgen/` | Echte Felgenbilder für den Felgen-Shop |
-| `logo.svg`, `favicon.svg`, `icon-*.png`, `apple-touch-icon.png` | Logo und App-Icons |
-| `CHANGELOG.md` | Versionsverlauf |
+---
 
 ## Hinweise
-- Spielstand liegt im Browser (localStorage) – Browserdaten löschen = Spielstand weg.
+
 - Fahrzeugnamen und technische Daten sind echte Angaben; Neupreise und Wertfaktoren sind Richtwerte fürs Spiel.
-- Die eingebauten Fahrzeugfotos stammen aus vom Projektinhaber bereitgestellten Hersteller-Grafiken. Vor einer öffentlichen Veröffentlichung prüfen, ob sie gezeigt werden dürfen.
-
-## App-Icon auf dem iPhone
-Wurde das Spiel schon vorher zum Home-Bildschirm hinzugefügt, merkt sich iOS das alte Icon: Icon vom Home-Bildschirm löschen, Seite in Safari neu laden und erneut „Zum Home-Bildschirm“ wählen.
-
+- Marktplätze, Banken, Firmen und Personen im Spiel sind frei erfunden.
+- Wer eine eigene **öffentliche** Kopie betreibt, sollte vorher den Abschnitt zu den Bildrechten lesen.
 
 ## Bildnachweis
-
-## Info & Bildinformationen
 
 **Herkunft der Fotos:** Fahrzeugfotos © Volkswagen AG – Pressebilder aus dem Volkswagen Newsroom (https://www.volkswagen-newsroom.com/de/bilder/alben) sowie Bilder aus dem Online-Konfigurator von volkswagen.de. Alle Rechte an Fotos, Marken, Modellnamen und Logos liegen bei der Volkswagen AG bzw. den jeweiligen Inhabern.
 
@@ -70,4 +127,4 @@ Wurde das Spiel schon vorher zum Home-Bildschirm hinzugefügt, merkt sich iOS da
 
 **Verwendung der Bilder:** Ausschließlich in diesem privaten, kostenlosen und nicht-kommerziellen Fan-Spiel zur Darstellung der Fahrzeuge. Die Bilddateien dürfen nicht aus dem Spiel herausgelöst, weiterverbreitet oder kommerziell genutzt werden. Auf Wunsch der Rechteinhaber werden einzelne oder alle Fotos umgehend entfernt und durch neutrale Symbole ersetzt.
 
-**Über das Spiel:** Autohändler ist ein privates Fan-Projekt ohne Verbindung zur Volkswagen AG oder anderen Herstellern. Fahrzeugdaten sind Richtwerte. Marktplätze, Banken, Firmen und Personen im Spiel sind frei erfunden.
+**Über das Spiel:** Autohändler ist ein privates Fan-Projekt ohne Verbindung zur Volkswagen AG oder anderen Herstellern.
