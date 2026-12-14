@@ -1,5 +1,10 @@
 # Changelog – Autohändler
 
+## 0.36.1
+- **Hersteller-Konfigurator neu** im Stil eines echten Hersteller-Konfigurators: weiße Seite, große Fahrzeugbühne mit Modellname, Schritte als Leiste (Modell · Linie · Motor · Farbe · Felgen · Ausstattung · Zubehör · Übersicht), Optionen als Listen mit Auswahlkreisen und Preis rechts, echte Kästchen bei Ausstattung/Zubehör, Gesamtpreis unten mit „Weiter“ bzw. „Bestellen“, Übersicht mit allen gewählten Posten. Eigene Schrift Figtree (lokal).
+- **Tabs & Co.:** untere Leiste mit goldenem Leuchtstrich über dem aktiven Tab, Seiten-Tabs im Browser mit goldener Unterstreichung, Abschnittsüberschriften klein in Großbuchstaben, eckigere Knöpfe und Filter.
+- **Android/Samsung:** Die Seite meldet jetzt ihren eigenen Dunkelmodus – der automatische Dunkelmodus vom Samsung-Browser darf sie nicht mehr nachdunkeln (Gold wurde dort braun, Knöpfe fast schwarz).
+
 ## 0.36.0
 - **Neuer Look „Premium-Showroom“:** dunkles Graphit mit sanftem Lichtschein, durchscheinende Glas-Karten mit feinem Goldrand, Champagner-Gold statt Gelb-Grün als Akzent (Knöpfe, aktive Tabs, Firmenname, Auswahl), schlanker Kontostand.
 - **Neue Schrift:** Manrope (lokal als `manrope.ttf`, offline verfügbar) statt Archivo.
