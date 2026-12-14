@@ -1,5 +1,11 @@
 # Changelog – Autohändler
 
+## 0.30.6
+- Konfigurator: Felgen sind jetzt nach Zoll gruppiert (z. B. 19 / 20 / 21 Zoll), die Serienfelge steht in ihrer Zollgruppe.
+- Nachrüsten: Original-Felgen nach Zoll gruppiert, ohne doppelte Einträge und Reifen-Varianten; Felgenwert für 20"/21" angehoben.
+- Neue Nachrüstungen: IQ.LIGHT für ID.7 Tourer Pro/Pro S (Front + Heck) und T-Roc Cabrio (Heckleuchten, auch FUN im Bild), Rückfahrkamera Original fürs T-Roc Cabrio, Rückfahrkamera-Nachrüstsatz (Qualitätsmarke) für alle, neue Gruppe Einparkhilfe/Sensoren (Qualitätsmarke + Original), ID.7-Freischaltungen IQ.DRIVE, Navigation und Komfortfunktionen.
+- ID.7: abgedunkelte Scheiben im Bild nur noch mit Paket bzw. Black Style.
+
 ## 0.30.5
 - Neues Fahrzeug: VW ID.7 Tourer mit den Linien Pro (77 kWh, 286 PS, 588 km), Pro S (86 kWh, 286 PS, 690 km) und GTX 4MOTION (86 kWh, 340 PS, Allrad, 596 km) – Preise, Farben, Felgen, Pakete, Sonderausstattung, Serienausstattung und Zubehör laut VW-Konfigurator.
 - Echte Fotos in allen Farben: Pro/Pro S einfarbig und zweifarbig mit Dach in Schwarz, GTX mit Serien-Schwarzdach. Felgen Hudson, Bergen, Montreal, Trondheim, Mataró, Skagen und Skagen Schwarz werden passgenau aufs Auto gesetzt.
