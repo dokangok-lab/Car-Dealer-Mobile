@@ -1,5 +1,9 @@
 # Changelog – Autohändler
 
+## 0.33.0
+- **Push-Benachrichtigungen** über einen eigenen Cloudflare-Worker (Ordner `cloudflare/`, Anleitung in `ANLEITUNG.md`). Menü → Benachrichtigungen: Worker-Adresse eintragen, aktivieren, Test senden. Im Realismus-Modus kommen Meldungen, wenn die App zu ist: Recherche fertig, Auto/Import angekommen, Werkstatt und Kundenaufträge fertig, Gespann zurück, Auktion endet, Energie voll, Stress weg, Burnout vorbei. Beim Öffnen der App werden offene Termine gelöscht.
+- **Neues iPhone-Icon**: randlos und deckend (`icon-180.png`), damit iOS es sauber abrundet – kein schwarzer Rand mehr. Auch `icon-192/512` sind jetzt randlos. Wichtig: altes Icon vom Home-Bildschirm löschen und neu hinzufügen.
+
 ## 0.32.0
 - Browser: **Umkreis** wählbar (10, 25, 50, 100, 200, 300, 500, 1.000 km oder egal) – gilt für alle Seiten außer Import. Dazu Sortierung „Neueste zuerst“ / „Nächste zuerst“. Der alte Filter „In der Nähe“ entfällt.
 - Neue Seite **hollandautotrade.nl** (Händlerzugang 990 € einmalig): Händler aus den Niederlanden und Belgien, fahrbereit, Mängel offen angegeben, Preise unter unserem Markt (teurer als Auktionen). Spedition aus dem Ausland +30 %, Ummeldung 180 €.

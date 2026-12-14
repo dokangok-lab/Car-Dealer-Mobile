@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0b0c0f">
 <title>Autohändler</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png?v=2">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -179,7 +179,7 @@ try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',ap)}cat
 <script>Object.assign(window.PSET,{"vw-id-polo":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png"},"vw-idpolo-trend-weiss":{"b":"vw/id-polo/vw-idpolo-trend-weiss.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-rot":{"b":"vw/id-polo/vw-idpolo-trend-rot.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-blau":{"b":"vw/id-polo/vw-idpolo-trend-blau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-schwarz":{"b":"vw/id-polo/vw-idpolo-trend-schwarz.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-grau":{"b":"vw/id-polo/vw-idpolo-trend-grau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-silber":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-gelb":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-foil":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend-foil_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-gti-weiss":{"b":"vw/id-polo/vw-idpolo-gti-weiss.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-rot":{"b":"vw/id-polo/vw-idpolo-gti-rot.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-blau":{"b":"vw/id-polo/vw-idpolo-gti-blau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-schwarz":{"b":"vw/id-polo/vw-idpolo-gti-schwarz.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-grau":{"b":"vw/id-polo/vw-idpolo-gti-grau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-silber":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-foil":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti-foil_m.png"}});</script>
 <script>
 {
-const VERSION='0.32.0';
+const VERSION='0.33.0';
 const KEY0='ohnetitel.autohandel.v1',SLOTK='autohandel.slot';
 const slotKey=n=>n===1?KEY0:KEY0+'.s'+n;
 let SLOT=1;try{SLOT=Math.min(3,Math.max(1,+localStorage.getItem(SLOTK)||1))}catch(e){}
@@ -1804,6 +1804,7 @@ SH.menu=()=>({title:'Menü',body:`<div class="card row"><svg width="56" height="
  <div class="card"><h2>💾 Spielstände</h2><p class="mu xs" style="margin-top:-4px">3 Speicherplätze – jeder Spielstand wird automatisch gespeichert.</p>${[1,2,3].map(n=>{const g=n===SLOT?S:slotInfo(n);const act=n===SLOT;return `<div class="card" style="padding:10px 12px;margin:8px 0 0;${act?'border:1.5px solid var(--ac)':''}"><div class="row sp"><div class="f1" style="min-width:0"><b class="sm">Platz ${n}${act?' · <span class="ac">aktiv</span>':''}</b>${g?`<div class="xs">${esc(g.name)} · ${esc(g.city)} · ${(DIFFS.find(d=>d.id===g.diff)||DIFFS[1]).n}</div><div class="mu xs">Tag ${Math.max(1,Math.floor((g.t-8)/24)+1)}${g.rt?' · ⏱ Realismus':''} · ${eur(g.money)} · ${g.cars.length} Autos · ${g.stats.sold} verkauft</div>`:'<div class="mu xs">Leer</div>'}</div>
  ${act?'':g?`<button class="btn s p" data-a="slotgo" data-x="${n}">Spielen</button>`:`<button class="btn s" data-a="slotgo" data-x="${n}">Neues Spiel</button>`}</div>
  ${act?(U.confirmNew?`<p class="rd sm">Diesen Spielstand löschen und hier neu anfangen?</p><div class="grid2"><button class="btn o" data-a="newno">Abbrechen</button><button class="btn r" data-a="newyes">Ja, neu starten</button></div>`:`<button class="btn s o full" style="margin-top:8px" data-a="newgame">Hier neu anfangen</button>`):g?(U.delSlot===n?`<div class="grid2" style="margin-top:8px"><button class="btn s o" data-a="slotdelno">Abbrechen</button><button class="btn s r" data-a="slotdel" data-x="${n}">Wirklich löschen</button></div>`:`<button class="btn s o full" style="margin-top:8px" data-a="slotdelask" data-x="${n}">Löschen</button>`):''}</div>`}).join('')}</div>
+ ${pushCard()}
  <div class="card"><h2>🌗 Darstellung</h2><div class="mu xs" style="margin-bottom:6px">Helligkeit</div><div class="seg">${[['system','System'],['light','Hell'],['dark','Dunkel']].map(([k,n])=>`<button class="${THEME.get().m===k?'on':''}" data-a="thm" data-x="${k}">${n}</button>`).join('')}</div>
  <p class="mu xs" style="margin:6px 0 12px">„System“ folgt automatisch dem Hell-/Dunkelmodus deines Geräts.</p>
  <div class="mu xs" style="margin-bottom:6px">Bildschirm (für den Dunkelmodus)</div><div class="seg">${[['ips','IPS / LCD'],['oled','OLED']].map(([k,n])=>`<button class="${THEME.get().s===k?'on':''}" data-a="ths" data-x="${k}">${n}</button>`).join('')}</div>
@@ -2236,6 +2237,43 @@ function rtRun(){
  flushEV();render();
 }
 setInterval(rtRun,1000);
+/* ---------- Push-Benachrichtigungen (Cloudflare Worker) ---------- */
+const PUSHK='autohandel.push';
+const pcfg=()=>{try{return JSON.parse(localStorage.getItem(PUSHK)||'{}')}catch(e){return {}}};
+const pset=o=>{try{localStorage.setItem(PUSHK,JSON.stringify(Object.assign(pcfg(),o)))}catch(e){}};
+const pushUrl=()=>(pcfg().url||'').replace(/\/+$/,'');
+const u8k=s=>{s=s.replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';const b=atob(s);return Uint8Array.from(b,c=>c.charCodeAt(0))};
+const isStandalone=()=>(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;
+const pushAble=()=>'serviceWorker' in navigator&&'PushManager' in window&&'Notification' in window;
+function pushEvents(){if(!S||!S.rt)return [];const now=Date.now(),R=S.rt,ra=t=>Math.round(now+((t-S.t)*3600e3-(R.acc||0))/(R.m||1)),E=[];
+ for(const r of resRun())E.push({at:r.end,title:'🔍 Recherche fertig',body:r.n,tag:'res'+r.id});
+ for(const c of S.cars){if(c.status==='unterwegs'&&c.until)E.push({at:ra(c.until),title:c.imp?'🚢 Import angekommen':'🚚 Auto angekommen',body:`${c.b} ${c.m} steht auf deinem Hof`,tag:'car'+c.id});else if(c.status==='werkstatt'&&c.until&&!(c.job&&c.job.wait))E.push({at:ra(etaC(c)),title:'🔧 Werkstatt fertig',body:`${c.b} ${c.m}`,tag:'ws'+c.id})}
+ for(const o of S.orders||[])if(o.st==='work'&&o.until&&!o.wait)E.push({at:ra(o.until),title:'🧰 Kundenauftrag fertig',body:String(o.job||(o.car&&o.car.b?o.car.b+' '+o.car.m:'Auftrag erledigt')),tag:'or'+(o.id||'')});
+ for(const v of S.pv)if(v.status==='unterwegs'&&v.until)E.push({at:ra(v.until),title:'🚗 Zurück auf dem Hof',body:`${v.b} ${v.m}`,tag:'pv'+v.id});
+ for(const a of S.auctions||[])if(a.my)E.push({at:ra(a.end),title:'🔨 Auktion endet',body:`${a.b} ${a.m} – dein Gebot ${eur(a.my)}`,tag:'au'+a.id});
+ const {te,ts}=restEta();if(S.energy<95&&te>S.t)E.push({at:ra(te),title:'⚡ Energie voll',body:'Du bist wieder fit.',tag:'en'});if(S.stress>5&&ts>S.t)E.push({at:ra(ts),title:'😌 Stress weg',body:'Du bist komplett entspannt.',tag:'st'});
+ if(S.burn>S.t)E.push({at:ra(S.burn),title:'💪 Burnout vorbei',body:'Du kannst wieder arbeiten.',tag:'bo'});
+ return E.filter(e=>e.at>now+20e3).sort((a,b)=>a.at-b.at).slice(0,40)}
+function pushSync(ev){const c=pcfg();if(!c.on||!c.sub||!pushUrl())return;const body=JSON.stringify({sub:c.sub,events:ev});try{if(!(navigator.sendBeacon&&navigator.sendBeacon(pushUrl()+'/sub',body)))fetch(pushUrl()+'/sub',{method:'POST',body,keepalive:true}).catch(()=>{})}catch(e){}}
+document.addEventListener('visibilitychange',()=>{if(!S)return;pushSync(document.hidden?pushEvents():[]);if(!document.hidden&&navigator.clearAppBadge)try{navigator.clearAppBadge()}catch(e){}});
+window.addEventListener('pagehide',()=>{if(S)pushSync(pushEvents())});
+function pushCard(){const c=pcfg(),perm=('Notification' in window)?Notification.permission:'—',ios=/iPhone|iPad|iPod/.test(navigator.userAgent);
+ const st=!pushAble()?(ios&&!isStandalone()?'Auf dem iPhone gehen Benachrichtigungen nur, wenn das Spiel als App vom Home-Bildschirm läuft (Teilen → Zum Home-Bildschirm).':'Dieser Browser kann keine Push-Nachrichten.'):c.on&&perm==='granted'?'<b class="gr">An</b> – du bekommst Bescheid, wenn Recherchen, Lieferungen, Werkstatt, Auktionen fertig sind und wann Stress weg bzw. Energie voll ist (nur im Realismus-Modus, wenn die App zu ist).':perm==='denied'?'<b class="rd">Blockiert</b> – in den iPhone-Einstellungen → Mitteilungen → Autohändler erlauben.':'Aus';
+ return `<div class="card"><h2>🔔 Benachrichtigungen</h2><p class="sm" style="margin-top:0">${st}</p>
+ <div class="mu xs" style="margin-bottom:6px">Adresse deines Cloudflare-Workers</div><input id="purl" class="ipt" inputmode="url" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="https://autohaendler-push.DEINNAME.workers.dev" value="${esc(c.url||'')}">
+ <div class="row" style="gap:8px;margin-top:10px">${c.on?`<button class="btn s o f1" data-a="pushtest">Test senden</button><button class="btn s o f1" data-a="pushoff">Ausschalten</button>`:`<button class="btn p full" ${pushAble()?'':'disabled'} data-a="pushon">Benachrichtigungen aktivieren</button>`}</div>
+ <p class="mu xs" style="margin:8px 0 0">Die Anleitung für Cloudflare steht im Ordner <b>cloudflare</b> (ANLEITUNG.md).</p></div>`}
+A.pushon=()=>{const i=$('#purl'),url=(i&&i.value.trim()||pushUrl()).replace(/\/+$/,'');if(!/^https:\/\/[^ ]+$/.test(url)){toast('Bitte die Adresse deines Cloudflare-Workers eintragen (https://…).','r');return}pset({url});
+ if(!pushAble()){toast('Hier gehen keine Push-Nachrichten – auf dem iPhone nur als App vom Home-Bildschirm.','r');return}
+ Notification.requestPermission().then(async perm=>{if(perm!=='granted'){toast('Benachrichtigungen wurden nicht erlaubt.','r');if(U.sheet)renderSheet();return}
+  try{const reg=await navigator.serviceWorker.ready;const r=await fetch(url+'/key');if(!r.ok)throw new Error('Worker antwortet nicht ('+r.status+')');const {key}=await r.json();
+   let sub=await reg.pushManager.getSubscription();if(sub&&pcfg().key!==key){try{await sub.unsubscribe()}catch(e){}sub=null}
+   if(!sub)sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:u8k(key)});
+   pset({on:1,key,sub:sub.toJSON()});const q=await fetch(url+'/sub',{method:'POST',body:JSON.stringify({sub:sub.toJSON(),events:[]})});if(!q.ok)throw new Error('Worker-Fehler '+q.status);
+   toast('🔔 Benachrichtigungen sind an','g')}catch(e){toast('Push-Fehler: '+(e&&e.message||e),'r')}
+  if(U.sheet)renderSheet()})};
+A.pushtest=()=>{const c=pcfg();if(!c.sub)return;fetch(pushUrl()+'/test',{method:'POST',body:JSON.stringify({sub:c.sub})}).then(r=>r.json()).then(j=>toast(j.ok?'Test verschickt – kommt gleich an.':'Test fehlgeschlagen (Status '+j.status+(j.error?', '+j.error:'')+')',j.ok?'g':'r')).catch(e=>toast('Worker nicht erreichbar: '+e.message,'r'))};
+A.pushoff=()=>{const c=pcfg();if(c.sub&&pushUrl())fetch(pushUrl()+'/off',{method:'POST',body:JSON.stringify({sub:c.sub})}).catch(()=>{});navigator.serviceWorker&&navigator.serviceWorker.ready.then(r=>r.pushManager.getSubscription()).then(s=>s&&s.unsubscribe()).catch(()=>{});pset({on:0,sub:null});toast('Benachrichtigungen aus');if(U.sheet)renderSheet()};
 ['pointerdown','keydown','touchstart'].forEach(ev=>document.addEventListener(ev,()=>{U.lastAct=Date.now()},{passive:true,capture:true}));
 function restEta(){let e=S.energy,st=S.stress,te=e>=100?S.t:0,ts=st<=0?S.t:0;for(let h=1;h<=24*30&&!(te&&ts);h++){const t=S.t+h-1;if(S.burn>t){e+=4;st-=1.2}else if(S.off>t){e+=5;st-=.7}else if(isOpen(t)){e+=3;st-=1}else{e+=5.5;st-=1.7}if(!te&&e>=100)te=S.t+h;if(!ts&&st<=0)ts=S.t+h}return {te,ts}}
 function realIn(t){const ms=Math.max(0,((t-S.t)*3600e3-(S.rt.acc||0))/(S.rt.m||1)),m=Math.round(ms/60e3);return m<60?m+' Min':m<48*60?Math.floor(m/60)+' Std '+(m%60?m%60+' Min':''):Math.round(m/1440)+' Tagen'}

@@ -1,0 +1,13 @@
+name = "autohaendler-push"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# KV-Namespace anlegen:  npx wrangler kv namespace create PUSH
+# und die ausgegebene id hier eintragen:
+[[kv_namespaces]]
+binding = "PUSH"
+id = "HIER_DIE_KV_ID_EINTRAGEN"
+
+# Jede Minute fällige Benachrichtigungen verschicken
+[triggers]
+crons = ["* * * * *"]

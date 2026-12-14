@@ -1,7 +1,7 @@
 // Offline-Cache. Bei jedem Update VERSION erhöhen.
 // Alles, was das Spiel braucht, wird beim Installieren lokal gespeichert – danach läuft es komplett ohne Internet.
-const VERSION = 'autohaendler-0.32.0';
-const FILES = ['./', './index.html', './bilder.js', './archivo.ttf', './manifest.webmanifest', './favicon.svg', './logo.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
+const VERSION = 'autohaendler-0.33.0';
+const FILES = ['./', './index.html', './bilder.js', './archivo.ttf', './manifest.webmanifest', './favicon.svg', './logo.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png', './icon-180.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
@@ -31,4 +31,21 @@ self.addEventListener('fetch', e => {
   }
   // Alles andere (Bilder, Schrift, Icons, bilder.js): zuerst lokal, sonst laden und merken
   e.respondWith(fromCache(e.request).then(hit => hit || fetch(e.request).then(r => store(e.request, r))));
+});
+
+// Push-Benachrichtigungen (vom Cloudflare-Worker)
+self.addEventListener('push', e => {
+  let d = {};
+  try { d = e.data ? e.data.json() : {}; } catch (x) { d = { body: e.data && e.data.text() }; }
+  e.waitUntil((async () => {
+    await self.registration.showNotification(d.title || 'Autohändler', { body: d.body || '', tag: d.tag || undefined, icon: './icon-192.png', badge: './icon-192.png', data: { url: './' } });
+    try { if (self.navigator && self.navigator.setAppBadge) { const n = await self.registration.getNotifications(); await self.navigator.setAppBadge(n.length); } } catch (x) {}
+  })());
+});
+self.addEventListener('notificationclick', e => {
+  e.notification.close();
+  e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(cs => {
+    for (const c of cs) { if ('focus' in c) return c.focus(); }
+    return self.clients.openWindow('./');
+  }));
 });
