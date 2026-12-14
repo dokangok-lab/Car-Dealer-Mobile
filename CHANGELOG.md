@@ -1,5 +1,11 @@
 # Changelog – Autohändler
 
+## 0.31.3
+- Realismus: Marktforschung dauert echte 5 Minuten (ab Marktgefühl Lv.3: 3 Minuten) und läuft im Hintergrund weiter, auch bei geschlossener App.
+- Laufende und fertige Recherchen stehen oben im Browser – auf jeder Seite (fahrzeugbörse, mobilkauf, eBuy, Worldwide, darkweb) mit Countdown und Fortschrittsbalken; antippen öffnet das Auto.
+- Mehrere Recherchen gleichzeitig möglich: jede weitere parallele kostet mehr (+60 % Stress und Energie pro bereits laufender).
+- Klassischer Modus unverändert.
+
 ## 0.31.2
 - Menü → Darstellung: neuer Schalter „Ganzer Bildschirm (iPhone-Web-App, Test)“. Zeigt an, wie viel Höhe iOS der App gibt, und zieht das Spiel auf Wunsch bis ganz nach unten (bis zum Home-Balken). Falls die untere Leiste dann abgeschnitten ist, einfach wieder auf „Aus“.
 

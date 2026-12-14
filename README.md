@@ -1,6 +1,6 @@
 <p align="center"><img src="logo.svg" width="128" alt="Logo"></p>
 
-# Autohändler · v0.31.2
+# Autohändler · v0.31.3
 
 Autohändler-Tycoon im Browser, optimiert fürs Handy. Kauf Gebrauchtwagen, verhandle, schraub, tune und verkauf mit Gewinn – und bau dein Unternehmen vom Hinterhof bis zum Showroom aus.
 
