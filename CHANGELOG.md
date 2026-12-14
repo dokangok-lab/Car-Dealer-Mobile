@@ -1,5 +1,8 @@
 # Changelog – Autohändler
 
+## 0.34.0
+- Menü → **💾 Backup**: „Backup sichern“ speichert alle 3 Speicherplätze und deine Einstellungen als JSON-Datei (auf dem iPhone über „Teilen → In Dateien sichern“). „Backup laden“ liest so eine Datei wieder ein – auch nach dem Löschen der App. Vor dem Wiederherstellen siehst du, welche Spielstände drin sind. Bei Realismus-Spielständen läuft die Zeit ab dem Laden weiter (die Zeit seit dem Backup wird nicht nachgeholt).
+
 ## 0.33.1
 - iPhone-Icon: iOS zeigte statt des Icons nur einen Buchstaben auf schwarzem Grund. Ursache war vermutlich das Manifest – neuere iOS-Versionen nehmen das Icon von dort, und dort stand ein SVG-Icon („beliebige Größe“), das iOS nicht darstellen kann. Das Manifest enthält jetzt nur noch PNG-Icons (180, 192, 512, 1024 px, randlos), dazu zwei apple-touch-icon-Verweise.
 
