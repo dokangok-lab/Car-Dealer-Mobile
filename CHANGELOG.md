@@ -1,5 +1,8 @@
 # Changelog – Autohändler
 
+## 0.31.2
+- Menü → Darstellung: neuer Schalter „Ganzer Bildschirm (iPhone-Web-App, Test)“. Zeigt an, wie viel Höhe iOS der App gibt, und zieht das Spiel auf Wunsch bis ganz nach unten (bis zum Home-Balken). Falls die untere Leiste dann abgeschnitten ist, einfach wieder auf „Aus“.
+
 ## 0.31.1
 - Komplett offline spielbar: Beim ersten Öffnen speichert die App alles lokal (Spiel, alle Fotos, Schrift, Icons). Danach startet sie auch ohne Internet; mit Internet wird kurz nach Updates geschaut (max. 2,5 s).
 - Schrift Archivo liegt jetzt im Projekt (`archivo.ttf`) statt bei Google Fonts.
