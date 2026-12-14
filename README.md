@@ -1,6 +1,6 @@
 <p align="center"><img src="icon-180.png" width="128" alt="Autohändler-Icon"></p>
 
-# Autohändler · v0.34.3
+# Autohändler · v0.35.0
 
 Autohändler-Tycoon im Browser, gemacht fürs Handy. Kauf Gebrauchtwagen, verhandle, schraub, tune und verkauf mit Gewinn – und bau dein Unternehmen vom Hinterhof bis zum Showroom aus. Läuft komplett offline, ohne Anmeldung und ohne Server.
 
@@ -44,8 +44,8 @@ Du brauchst nur ein kostenloses GitHub-Konto. Es gibt zwei Wege:
 
 1. Datei bearbeiten (am Computer mit einem Texteditor oder direkt auf GitHub über das ✏️-Symbol).
 2. **Ganz wichtig – Versionsnummer erhöhen**, sonst zeigen bereits installierte Apps weiter die alte Version (Offline-Cache):
-   - in `index.html` die Zeile `const VERSION='0.34.3';`
-   - in `sw.js` die Zeile `const VERSION = 'autohaendler-0.34.3';`
+   - in `index.html` die Zeile `const VERSION='0.35.0';`
+   - in `sw.js` die Zeile `const VERSION = 'autohaendler-0.35.0';`
    Beide auf dieselbe neue Nummer setzen, z. B. `0.34.4`.
 3. Geänderte Dateien hochladen (**Add file → Upload files**, gleichnamige Dateien werden ersetzt) → **Commit changes**.
 4. Nach 1–2 Minuten ist die neue Version online. Die App holt sie beim nächsten Start (eventuell einmal schließen und neu öffnen).
@@ -87,7 +87,7 @@ Auf dem iPhone funktioniert Push nur, wenn das Spiel vom Home-Bildschirm gestart
 - **Spielmodi:** *Klassisch* (Zeit läuft nur bei Aktionen) oder *Realismus* (echte Zeit, Startdatum frei, Tempo 1× bis 60×, läuft auch bei geschlossener App weiter)
 - **Fahrzeuge:** über 100 echte Modelle mit Generation, Bauzeit, Motoren und Ausstattungslinien; viele VW-Modelle mit Fotos, umlackierbar, mit Original-Felgen und Konfigurator
 - **Einkauf:** fahrzeugbörse.de, mobilkauf.de, eBuy, hollandautotrade.nl (freischaltbar), globalcarimport.com (Import aus USA/Dubai/Japan, freischaltbar), Auktionsportal Worldwide Cars und darkweb.de – mit Umkreis-Filter, Verhandlungs-Chat, Marktwert-Recherche und Unfallregister
-- **Abholung:** Bahn, eigenes Gespann mit Anhänger, Fahrer, Spedition oder Container-Seefracht
+- **Abholung:** Bahn, eigenes Gespann mit Anhänger, Fahrer, drei Speditionen (Express ohne Risiko, Standard, Billig mit Schadensrisiko) oder Container-Seefracht
 - **Werkstatt:** Durchchecken, Reparieren, Aufbereiten, TÜV, Folierung, Felgen, Nachrüstungen (z. B. IQ.LIGHT, Kameras, Einparkhilfe), Tuning mit Prüfstand
 - **Verkauf:** Inserate, Kundenchats, Reklamationen, Kundenaufträge
 - **Unternehmen:** Standorte, Personal, Skills, Marketing, Banken und Kredite, Börse, Immobilien

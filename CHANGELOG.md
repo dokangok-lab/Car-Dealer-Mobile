@@ -1,5 +1,13 @@
 # Changelog – Autohändler
 
+## 0.35.0
+- **Drei Speditionen** beim Autokauf:
+  - 🚀 Express „TransExpress 24“: ca. 85 % teurer, fast doppelt so schnell, kein Schadensrisiko.
+  - 🚚 Standard „Autotrans Kraus“: normale Kosten und Dauer, Schadensrisiko bis 10 %.
+  - 🐌 Billig „CargoFix“: nur ca. 40 % der Kosten, dauert gut doppelt so lange, Schadensrisiko bis 30 %.
+  Ein Transportschaden (Kratzer, Delle, Spiegel, Felge, Schweller) kommt als bekannter Mangel ans Auto, der Zustand sinkt leicht.
+- **Realismus:** Ankunftszeiten minutengenau (z. B. Kauf um 11:30 + 8 Std. → ca. 19:30, mit leichter Abweichung wie im echten Verkehr). Das Auto kommt genau dann an, nicht erst zur vollen Stunde. Alle Uhrzeiten im Spiel zeigen jetzt Minuten.
+
 ## 0.34.3
 - Cloudflare: `wrangler.jsonc` im Hauptordner. Wird das Repository bei Cloudflare als Worker veröffentlicht („Import a repository“), liefert derselbe Worker jetzt das Spiel **und** die Push-Schnittstelle (`/key`, `/sub`, `/test`, `/off`); KV-Speicher `PUSH` und Minuten-Zeitplan werden automatisch angelegt. `.assetsignore` hält Worker-Code und Doku aus den öffentlichen Dateien heraus.
 
