@@ -1,5 +1,17 @@
 # Push-Benachrichtigungen mit Cloudflare einrichten
 
+## Variante A – Worker direkt aus dem GitHub-Repository (empfohlen, wenn du das Repo schon verbunden hast)
+Im Hauptordner liegt `wrangler.jsonc`. Wenn du bei Cloudflare den Worker über **Import a repository** angelegt hast, veröffentlicht Cloudflare damit automatisch beides: das Spiel **und** die Benachrichtigungen. Den KV-Speicher `PUSH` und den Minuten-Zeitplan legt Cloudflare dabei selbst an.
+
+1. Der Worker-Name in `wrangler.jsonc` (`"name"`) muss genau so heißen wie dein Worker bei Cloudflare (hier: `car-dealer-mobile`).
+2. Nach dem nächsten Upload auf GitHub baut Cloudflare automatisch neu (Worker → **Deployments**). Dauert 1–2 Minuten.
+3. Test: `https://DEIN-WORKER.DEINNAME.workers.dev/key` öffnen → muss `{"key":"B…"}` zeigen.
+4. Im Spiel als Worker-Adresse einfach `https://DEIN-WORKER.DEINNAME.workers.dev` eintragen.
+
+Falls der Build mit einem Fehler zum KV-Speicher abbricht: KV-Namespace von Hand anlegen (siehe Variante B, Schritt 2) und seine ID in `wrangler.jsonc` eintragen: `"kv_namespaces": [{ "binding": "PUSH", "id": "…" }]`.
+
+## Variante B – eigener, separater Worker
+
 Der Worker merkt sich, wann im Spiel etwas fertig wird, und schickt dir zur richtigen Zeit eine Nachricht aufs iPhone – auch wenn die App zu ist. Es gibt keine Passwörter oder Schlüssel zum Kopieren: Der Worker erzeugt seine Schlüssel beim ersten Aufruf selbst. Der kostenlose Cloudflare-Plan reicht.
 
 ## 1. Worker anlegen

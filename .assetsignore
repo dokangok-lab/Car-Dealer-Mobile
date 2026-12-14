@@ -1,0 +1,8 @@
+cloudflare
+wrangler.jsonc
+.assetsignore
+.git
+.github
+README.md
+CHANGELOG.md
+*.txt

@@ -1,5 +1,8 @@
 # Changelog – Autohändler
 
+## 0.34.3
+- Cloudflare: `wrangler.jsonc` im Hauptordner. Wird das Repository bei Cloudflare als Worker veröffentlicht („Import a repository“), liefert derselbe Worker jetzt das Spiel **und** die Push-Schnittstelle (`/key`, `/sub`, `/test`, `/off`); KV-Speicher `PUSH` und Minuten-Zeitplan werden automatisch angelegt. `.assetsignore` hält Worker-Code und Doku aus den öffentlichen Dateien heraus.
+
 ## 0.34.2
 - „Deine ersten Ziele“: Sind alle 9 Ziele erreicht, erscheint „🎉 Alle Ziele erreicht!“ mit dem Knopf „Ausblenden“ – danach ist die Karte weg.
 

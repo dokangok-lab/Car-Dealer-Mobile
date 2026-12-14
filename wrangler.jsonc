@@ -1,0 +1,15 @@
+// Cloudflare: Spiel + Push-Benachrichtigungen aus diesem Repository veröffentlichen.
+// Der Name muss zum Worker in deinem Cloudflare-Konto passen.
+{
+  "name": "car-dealer-mobile",
+  "main": "cloudflare/worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": ["/key", "/sub", "/test", "/off"]
+  },
+  // Ohne "id" legt Cloudflare den KV-Speicher beim Veröffentlichen selbst an
+  "kv_namespaces": [{ "binding": "PUSH" }],
+  "triggers": { "crons": ["* * * * *"] }
+}

@@ -1,5 +1,6 @@
 // Autohändler – Push-Benachrichtigungen (Cloudflare Worker)
 // Braucht: KV-Namespace mit dem Binding-Namen PUSH und einen Cron-Trigger "* * * * *".
+// Wird das GitHub-Repository direkt bei Cloudflare veröffentlicht, richtet wrangler.jsonc im Hauptordner das automatisch ein.
 // Die VAPID-Schlüssel erzeugt der Worker beim ersten Aufruf selbst und legt sie im KV ab – kein Geheimnis zum Kopieren.
 // Optional: Variable SUBJECT (z. B. "mailto:du@example.de"), sonst wird die GitHub-Seite verwendet.
 
@@ -86,6 +87,9 @@ export default {
     const url = new URL(req.url), now = Date.now();
     try {
       if (req.method === 'GET' && url.pathname === '/key') return json({ key: (await vapidKeys(env)).pub });
+      const api = ['/key', '/sub', '/test', '/off'].includes(url.pathname);
+      // Läuft der Worker zusammen mit dem Spiel (Deploy aus dem GitHub-Repository): alles andere sind Spieldateien
+      if (!api && env.ASSETS) return env.ASSETS.fetch(req);
       if (req.method === 'GET' && url.pathname === '/') return json({ ok: true, app: 'Autohändler-Push' });
       if (req.method !== 'POST') return json({ error: 'not found' }, 404);
       const data = JSON.parse(await req.text() || '{}');
