@@ -1,7 +1,7 @@
 // Offline-Cache. Bei jedem Update VERSION erhöhen.
 // Alles, was das Spiel braucht, wird beim Installieren lokal gespeichert – danach läuft es komplett ohne Internet.
-const VERSION = 'autohaendler-0.35.2';
-const FILES = ['./', './index.html', './bilder.js', './archivo.ttf', './manifest.webmanifest', './favicon.svg', './logo.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png', './icon-180.png', './icon-1024.png'];
+const VERSION = 'autohaendler-0.36.0';
+const FILES = ['./', './index.html', './bilder.js', './manrope.ttf', './manifest.webmanifest', './favicon.svg', './logo.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png', './icon-180.png', './icon-1024.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));

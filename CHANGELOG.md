@@ -1,5 +1,12 @@
 # Changelog – Autohändler
 
+## 0.36.0
+- **Neuer Look „Premium-Showroom“:** dunkles Graphit mit sanftem Lichtschein, durchscheinende Glas-Karten mit feinem Goldrand, Champagner-Gold statt Gelb-Grün als Akzent (Knöpfe, aktive Tabs, Firmenname, Auswahl), schlanker Kontostand.
+- **Neue Schrift:** Manrope (lokal als `manrope.ttf`, offline verfügbar) statt Archivo.
+- **Hell-Modus** als heller Elfenbein-Showroom, **OLED** mit echtem Schwarz und Gold.
+- Aufbau, Bedienung und untere Leiste unverändert.
+- Umkreis-Filter: Beschriftung überlappt den ersten Knopf nicht mehr.
+
 ## 0.35.2
 - Realismus: Ein Lehrgang (Skill-Upgrade mit Erfahrung) dauert jetzt wirklich ca. 8 Spielstunden. Geld wird sofort bezahlt, das neue Level gibt es erst nach dem Lehrgang. Solange bist du unterwegs: keine eigenen Tätigkeiten (Recherche, Abholen …), nur ein Lehrgang gleichzeitig. Anzeige unter „Dein Zustand“ und beim Skill („📚 bis …“), Push-Meldung „🎓 Lehrgang bestanden“.
 
