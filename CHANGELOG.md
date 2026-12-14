@@ -1,5 +1,56 @@
 # Changelog – Autohändler
 
+## 0.30.5
+- Neues Fahrzeug: VW ID.7 Tourer mit den Linien Pro (77 kWh, 286 PS, 588 km), Pro S (86 kWh, 286 PS, 690 km) und GTX 4MOTION (86 kWh, 340 PS, Allrad, 596 km) – Preise, Farben, Felgen, Pakete, Sonderausstattung, Serienausstattung und Zubehör laut VW-Konfigurator.
+- Echte Fotos in allen Farben: Pro/Pro S einfarbig und zweifarbig mit Dach in Schwarz, GTX mit Serien-Schwarzdach. Felgen Hudson, Bergen, Montreal, Trondheim, Mataró, Skagen und Skagen Schwarz werden passgenau aufs Auto gesetzt.
+- Pro/Pro S: Dach in Schwarz braucht Design-Paket „Black Style“ (wird nach Bestätigung hinzugefügt) oder das „Smart Glas“-Panoramadach. Black Style bleibt bei jeder anderen Felge erhalten.
+- Exterieurpakete zeigen IQ.LIGHT vorn und hinten sowie abgedunkelte Scheiben im Bild; Black Style dunkelt die hinteren Scheiben ab.
+- Akku und Reichweite je Linie; Gebrauchte ID.7 Tourer nur in echten Farben (zweifarbige mit schwarzem Dach).
+- Farbwähler: lange Farbnamen brechen jetzt um statt sich zu überlappen.
+
+## 0.30.4
+- T-Roc Cabrio Style und R-Line: Mit Design-Paket „Black Style“ lassen sich jetzt auch die 19"-Felgen Misano (Schwarz/glanzgedreht oder Schwarz) wählen – das Paket bleibt erhalten, die Misano ersetzt die 18" Nevada. Andere Felgen entfernen das Paket weiterhin nach Bestätigung.
+
+## 0.30.3
+- Neues Modell im Hersteller-Portal: VW T-Roc Cabrio mit den drei Linien FUN, Style und R-Line – Motoren, Preise, Farben, Felgen, Pakete, Sonderausstattung, Serienausstattung und Zubehör wie im VW-Konfigurator
+- Echte Fotos in allen 8 Farben für jede Linie (Teal Blue, Pure White, Ivory Silver, Kings Red, Petroleum Blue, Rauchgrau, Ravennablau, Deep Black), jede Felge wird passend aufs Auto gesetzt
+- Design-Paket „Black Style“ (Style 850 €, R-Line 745 €) mit eigenen Fotos: 18" Nevada in Schwarz und schwarze Spiegel. Beim Style nur mit Pure White, Deep Black, Rauchgrau, Petroleum Blue oder Kings Red – bei anderen Farben wechselt die Farbe nach Bestätigung auf Pure White; mit Kings Red kommen die Dekoreinlagen „Kings Red“ (+100 €) automatisch dazu
+- „Plus“-Paket für den FUN (960 €): 18" Portimao, Digital Cockpit Pro und Radsicherungen, „Discover Media“ ist dann ohne Aufpreis enthalten
+- IQ.LIGHT (einzeln oder im „IQ.DRIVE“-Paket) ändert die Heckleuchte im Bild – das Leuchtband der IQ.LIGHT-Rückleuchte
+- Ivory Silver beim Style: Dekoreinlagen „Silver Silk“ ohne Aufpreis
+- Wählst du eine andere Felge, während ein Paket mit eigener Felge aktiv ist, wird das Paket nach Bestätigung entfernt
+- Felgen ohne Aufpreis werden als „ohne Aufpreis“ angezeigt, lange Namen im Konfigurator brechen jetzt um statt abgeschnitten zu werden
+- Gebrauchte T-Roc Cabrio (Style und R-Line ab 2022) tauchen auch in der Autobörse auf
+
+## 0.30.2
+- „⏩ Bis zum nächsten Ereignis“ zeigt jetzt die Zusammenfassung wie bei 1 Tag und 1 Woche: Kontostand, angekommene Autos, Verkäufe, fertige Arbeiten
+- „+1 Stunde“ öffnet keine Zusammenfassung mehr – nur kurze Hinweise, wenn etwas passiert ist
+
+## 0.30.1
+- Untere Leiste passt jetzt auf jedes iPhone (SE bis Pro Max): alle 8 Tabs nebeneinander ohne Wischen, kurze Namen auf schmalen Bildschirmen (Autos, Firma, Web)
+- Lücke unter der Leiste behoben: Als Web-App vom Home-Bildschirm endet der Bildschirm auf neueren iPhones schon über dem Home-Balken – der Abstand wird nicht mehr doppelt gerechnet
+- Kleine Bildschirme (iPhone SE/mini) und niedrige Bildschirme bekommen etwas kompaktere Abstände und Schrift
+
+## 0.30.0
+- Kredite: Nach einer Sondertilgung wird die Monatsrate aus der Restschuld und den restlichen Monaten neu berechnet (5.000 € Kredit, 4.000 € getilgt → Rate passt zu den restlichen 1.000 €)
+- Werkstatt-Warteschlange: Machst du einen Kundenauftrag selbst, belegt er deinen Arbeitsplatz. Bist du gerade an einem eigenen Auto, steht der Auftrag auf „Wartet auf Mitarbeiter“ und startet automatisch, sobald du frei bist
+- Gearbeitet wird nur in den Öffnungszeiten – auch an Kundenaufträgen, die du selbst machst. Was abends nicht fertig wird, läuft am nächsten Arbeitstag weiter
+- Aufbereitung dauert jetzt wirklich 3 Stunden und läuft über die Werkstatt-Warteschlange
+- Mehrere Reparaturen einreihen: Während ein Auto in der Werkstatt ist, kannst du weitere Mängel mit „➕ Einreihen“ dazunehmen oder „Alle Mängel nacheinander reparieren“ wählen. Bezahlt wird jeweils beim Start, die Liste lässt sich leeren
+- Aufbereitung bis Zielwert (80, 85, 90 oder 95 %): Es wird Runde für Runde weiter aufbereitet, bis der Zustand mindestens erreicht ist
+- Geschäftszeiten: Außerhalb der Öffnungszeiten nimmst du keine Autos an – der Kunde kommt am nächsten Morgen wieder vorbei
+- Neuer Mitarbeiter: Rezeptionist/in – sagt passende Anfragen während der Öffnungszeiten automatisch zu und bringt mehr Kunden
+- Kundenaufträge passen zum Antrieb: Elektroautos kommen nicht mehr zum Ölwechsel, Zahnriemen, Zündkerzen, Kupplung oder Katalysator. Neue Aufträge: Katalysator tauschen, Zündkerzen wechseln
+- Werkstatt-Ausbau zählt: Ohne Hebebühne (Werkstatt-Ecke) gehen z. B. Katalysator, Zahnriemen, Kupplung, Fahrwerk und Klimaservice nicht, Motor- und Getriebe-Überholung brauchen die Profi-Werkstatt. Solche Aufträge werden angezeigt, sind aber gesperrt – mit Hinweis, was fehlt
+- ⏩ Bis zum nächsten Ereignis: spult vor, bis etwas passiert (Kunde, Reparatur fertig, TÜV, Lieferung …), höchstens 3 Tage
+- Tuning: Stage 2/3 beim Diesel geht weiterhin, ist aber nicht eintragbar und fällt immer durch den TÜV (Partikelfilter raus) – Rückbau möglich
+- Neu: legale Diesel-Optimierung Stage 2 mit Hochleistungs-DPF (TÜV-konform) und Getriebeoptimierung (nur Automatik/DSG, separat von der Motorsoftware)
+- Leistungsprüfung auf dem Prüfstand für jedes Auto: Verschleiß, Kilometer, Zustand und Motor-Mängel kosten echte PS (z. B. 258 PS → ca. 210 PS bei 200.000 km)
+- Fahrer & Privatwagen: Pro Privatwagen kannst du deinem Fahrer die Nutzung erlauben. Er holt dann mit Gespann ab, auch nicht fahrbereite Autos, während du im Laden bleibst
+- Mehrere Anhänger kaufbar; jede Abholung nimmt einen freien Anhänger, der passt. Fahrer sind pro Fahrt belegt
+- Privater Garagenbereich: Platz für Privatwagen und Anhänger (3 Plätze am Haus, dazu bis zu 6 Garagenplätze, etwas teurer als Geschäftsstellplätze)
+- Batteriezertifikat jetzt auch für Hybride (149 €, Plug-in-Hybrid 199 €) – günstiger als beim Elektroauto, ein gutes Ergebnis steigert den Wert
+
 ## 0.29.46
 - Logo und App-Icons liegen jetzt im Hauptordner statt in `icons/` – beim Hochladen vom iPhone ging der Ordner verloren, dadurch fehlten Logo im README und das Home-Bildschirm-Icon. Das Paket hat jetzt gar keine Unterordner mehr
 
