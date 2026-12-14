@@ -1,5 +1,8 @@
 # Changelog – Autohändler
 
+## 0.34.2
+- „Deine ersten Ziele“: Sind alle 9 Ziele erreicht, erscheint „🎉 Alle Ziele erreicht!“ mit dem Knopf „Ausblenden“ – danach ist die Karte weg.
+
 ## 0.34.1
 - Benachrichtigungen: genauere Fehlermeldung statt „Load failed“ – das Spiel sagt jetzt, ob die Adresse nicht erreichbar ist, ob im Worker noch der Beispiel-Code steckt oder ob der KV-Speicher `PUSH` fehlt. Adresse wird bereinigt (fehlendes https://, angehängtes /key). Mehrfaches Tippen löst nur einen Versuch aus.
 - Bildnachweis: Volkswagen Online-Konfigurator als Quelle deutlicher genannt (Spiel und README).
