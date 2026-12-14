@@ -1,17 +1,34 @@
 // Offline-Cache. Bei jedem Update VERSION erhöhen.
-const VERSION = 'autohaendler-0.31.0';
-const FILES = ['./', './index.html', './bilder.js', './manifest.webmanifest', './favicon.svg', './logo.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
-self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
-self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== VERSION).map(x => caches.delete(x)))).then(() => self.clients.claim())); });
+// Alles, was das Spiel braucht, wird beim Installieren lokal gespeichert – danach läuft es komplett ohne Internet.
+const VERSION = 'autohaendler-0.31.1';
+const FILES = ['./', './index.html', './bilder.js', './archivo.ttf', './manifest.webmanifest', './favicon.svg', './logo.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
+
+self.addEventListener('install', e => {
+  e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
+});
+self.addEventListener('activate', e => {
+  e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== VERSION).map(x => caches.delete(x)))).then(() => self.clients.claim()));
+});
+
+const fromCache = req => caches.open(VERSION).then(c => c.match(req, { ignoreSearch: true }));
+const store = (req, r) => { if (r && r.ok) { const c = r.clone(); caches.open(VERSION).then(x => x.put(req, c)); } return r; };
+
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET') return;
   const url = new URL(e.request.url);
-  if (url.origin !== location.origin) return; // Google Fonts usw. direkt laden
-  // Fotos, Masken, Felgen, Icons: zuerst aus dem Cache (sofort da), sonst laden und merken
-  if (/\/(autos|felgen|icons)\//.test(url.pathname)) {
-    e.respondWith(caches.open(VERSION).then(c => c.match(e.request).then(hit => hit || fetch(e.request).then(r => { if (r.ok) c.put(e.request, r.clone()); return r; }))));
+  if (url.origin !== location.origin) return;
+  const page = e.request.mode === 'navigate' || /\/(index\.html)?$/.test(url.pathname);
+  if (page) {
+    // Seite: kurz im Netz nach einem Update schauen (max. 2,5 s), sonst sofort die lokale Kopie
+    e.respondWith(new Promise(res => {
+      let done = false;
+      const fallback = () => fromCache('./index.html').then(r => { if (!done && r) { done = true; res(r); } });
+      const t = setTimeout(fallback, 2500);
+      fetch(e.request).then(r => { clearTimeout(t); store('./index.html', r); if (!done) { done = true; res(r); } })
+        .catch(() => { clearTimeout(t); fromCache('./index.html').then(r => { if (!done) { done = true; res(r || Response.error()); } }); });
+    }));
     return;
   }
-  // Erst Netz (damit Updates sofort ankommen), sonst Cache
-  e.respondWith(fetch(e.request).then(r => { const c = r.clone(); caches.open(VERSION).then(x => x.put(e.request, c)); return r; }).catch(() => caches.match(e.request).then(r => r || caches.match('./index.html'))));
+  // Alles andere (Bilder, Schrift, Icons, bilder.js): zuerst lokal, sonst laden und merken
+  e.respondWith(fromCache(e.request).then(hit => hit || fetch(e.request).then(r => store(e.request, r))));
 });

@@ -1,5 +1,10 @@
 # Changelog – Autohändler
 
+## 0.31.1
+- Komplett offline spielbar: Beim ersten Öffnen speichert die App alles lokal (Spiel, alle Fotos, Schrift, Icons). Danach startet sie auch ohne Internet; mit Internet wird kurz nach Updates geschaut (max. 2,5 s).
+- Schrift Archivo liegt jetzt im Projekt (`archivo.ttf`) statt bei Google Fonts.
+- iPhone als Web-App: Der Streifen unter dem Bildschirm, den iOS selbst verwaltet, hat jetzt die Farbe der Leiste bzw. des offenen Fensters – kein dunkler Balken mehr. Nach dem Schließen der Tastatur wird die Bildschirmhöhe neu berechnet.
+
 ## 0.31.0
 - Neuer Spielmodus **Realismus** (beim Spielstart, Schritt 6): Die Zeit läuft echt weiter, auch wenn die App geschlossen ist.
   - Startdatum frei wählbar (2005–2035), die Uhrzeit ist die echte Uhrzeit beim Start.
