@@ -29,5 +29,9 @@
       "purpose": "maskable"
     }
   ],
-  "id": "./"
+  "id": "./",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ]
 }

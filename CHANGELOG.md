@@ -1,5 +1,9 @@
 # Changelog – Autohändler
 
+## 0.36.3
+- **Android-Vollbild:** Als App vom Startbildschirm läuft das Spiel jetzt im Vollbild ohne Statusleiste/Uhrzeit (neu hinzufügen nötig). Zusätzlich Schalter unter Menü → Darstellung → „Vollbild ohne Statusleiste (Android)“ – wird beim Öffnen mit dem ersten Tippen aktiv. iPhone unverändert (iOS erlaubt das nicht).
+- README: Hinweis zur Samsung-Internet-Einstellung „Website-Dunkeldesign verwenden“.
+
 ## 0.36.2
 - **Große Bildschirme** (z. B. Galaxy Fold aufgeklappt, Tablets): Das Spiel nutzt jetzt die ganze Breite (bis 1.000 Punkte) statt eines schmalen Streifens in der Mitte; ab Tablet-Breite stehen die Inserate zweispaltig. Größere Fahrzeugbühne im Konfigurator.
 - **Android-Startbildschirm:** eigene, abgerundete Icons mit durchsichtigen Ecken (`icon-any-192/512.png`) – kein weißer Rahmen mehr. Das iPhone behält sein randloses Icon (`icon-180.png`). Hintergrundfarbe des Startbildschirms passt zum neuen Look.

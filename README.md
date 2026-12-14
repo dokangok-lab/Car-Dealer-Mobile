@@ -1,6 +1,6 @@
 <p align="center"><img src="icon-180.png" width="128" alt="Autohändler-Icon"></p>
 
-# Autohändler · v0.36.2
+# Autohändler · v0.36.3
 
 Autohändler-Tycoon im Browser, gemacht fürs Handy. Kauf Gebrauchtwagen, verhandle, schraub, tune und verkauf mit Gewinn – und bau dein Unternehmen vom Hinterhof bis zum Showroom aus. Läuft komplett offline, ohne Anmeldung und ohne Server.
 
@@ -10,7 +10,8 @@ Autohändler-Tycoon im Browser, gemacht fürs Handy. Kauf Gebrauchtwagen, verhan
 
 1. Die GitHub-Pages-Adresse dieses Repositorys in **Safari** (iPhone/iPad) oder **Chrome** (Android) öffnen.
 2. Einmal warten, bis alles geladen ist (beim ersten Start ca. 16 MB – danach läuft das Spiel auch ohne Internet).
-3. **iPhone:** *Teilen → Zum Home-Bildschirm*. **Android:** *⋮ → App installieren*.
+3. **iPhone:** *Teilen → Zum Home-Bildschirm*. **Android:** *⋮ → App installieren* (läuft dann im Vollbild ohne Statusleiste).
+   **Samsung Internet:** Unter *Einstellungen → Labs* „Website-Dunkeldesign verwenden“ einschalten – sonst färbt der Browser im Dunkelmodus das Spiel um (Gold wird braun).
 4. Ab jetzt über das Icon starten – dann läuft es wie eine echte App im Vollbild.
 
 > Der Spielstand liegt nur auf deinem Gerät. Sichere ihn regelmäßig über **☰ Menü → 💾 Backup** (siehe Abschnitt 5).
@@ -44,8 +45,8 @@ Du brauchst nur ein kostenloses GitHub-Konto. Es gibt zwei Wege:
 
 1. Datei bearbeiten (am Computer mit einem Texteditor oder direkt auf GitHub über das ✏️-Symbol).
 2. **Ganz wichtig – Versionsnummer erhöhen**, sonst zeigen bereits installierte Apps weiter die alte Version (Offline-Cache):
-   - in `index.html` die Zeile `const VERSION='0.36.2';`
-   - in `sw.js` die Zeile `const VERSION = 'autohaendler-0.36.2';`
+   - in `index.html` die Zeile `const VERSION='0.36.3';`
+   - in `sw.js` die Zeile `const VERSION = 'autohaendler-0.36.3';`
    Beide auf dieselbe neue Nummer setzen, z. B. `0.34.4`.
 3. Geänderte Dateien hochladen (**Add file → Upload files**, gleichnamige Dateien werden ersetzt) → **Commit changes**.
 4. Nach 1–2 Minuten ist die neue Version online. Die App holt sie beim nächsten Start (eventuell einmal schließen und neu öffnen).
