@@ -1,5 +1,8 @@
 # Changelog – Autohändler
 
+## 0.35.2
+- Realismus: Ein Lehrgang (Skill-Upgrade mit Erfahrung) dauert jetzt wirklich ca. 8 Spielstunden. Geld wird sofort bezahlt, das neue Level gibt es erst nach dem Lehrgang. Solange bist du unterwegs: keine eigenen Tätigkeiten (Recherche, Abholen …), nur ein Lehrgang gleichzeitig. Anzeige unter „Dein Zustand“ und beim Skill („📚 bis …“), Push-Meldung „🎓 Lehrgang bestanden“.
+
 ## 0.35.1
 - Transportschaden hängt jetzt von der Strecke ab: kurze Wege kaum Risiko, ab ca. 700 km das volle Risiko (Standard bis 10 %, Billig bis 30 %). Beispiele: 15 km → 2 % / 7 %, 485 km → 8 % / 23 %, 780 km → 10 % / 30 %. Express bleibt ohne Risiko. Das konkrete Risiko steht bei der Auswahl.
 
