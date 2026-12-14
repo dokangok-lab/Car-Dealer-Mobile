@@ -1,5 +1,8 @@
 # Changelog – Autohändler
 
+## 0.33.1
+- iPhone-Icon: iOS zeigte statt des Icons nur einen Buchstaben auf schwarzem Grund. Ursache war vermutlich das Manifest – neuere iOS-Versionen nehmen das Icon von dort, und dort stand ein SVG-Icon („beliebige Größe“), das iOS nicht darstellen kann. Das Manifest enthält jetzt nur noch PNG-Icons (180, 192, 512, 1024 px, randlos), dazu zwei apple-touch-icon-Verweise.
+
 ## 0.33.0
 - **Push-Benachrichtigungen** über einen eigenen Cloudflare-Worker (Ordner `cloudflare/`, Anleitung in `ANLEITUNG.md`). Menü → Benachrichtigungen: Worker-Adresse eintragen, aktivieren, Test senden. Im Realismus-Modus kommen Meldungen, wenn die App zu ist: Recherche fertig, Auto/Import angekommen, Werkstatt und Kundenaufträge fertig, Gespann zurück, Auktion endet, Energie voll, Stress weg, Burnout vorbei. Beim Öffnen der App werden offene Termine gelöscht.
 - **Neues iPhone-Icon**: randlos und deckend (`icon-180.png`), damit iOS es sauber abrundet – kein schwarzer Rand mehr. Auch `icon-192/512` sind jetzt randlos. Wichtig: altes Icon vom Home-Bildschirm löschen und neu hinzufügen.
