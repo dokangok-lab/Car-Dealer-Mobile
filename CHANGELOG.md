@@ -1,5 +1,12 @@
 # Changelog – Autohändler
 
+## 0.32.0
+- Browser: **Umkreis** wählbar (10, 25, 50, 100, 200, 300, 500, 1.000 km oder egal) – gilt für alle Seiten außer Import. Dazu Sortierung „Neueste zuerst“ / „Nächste zuerst“. Der alte Filter „In der Nähe“ entfällt.
+- Neue Seite **hollandautotrade.nl** (Händlerzugang 990 € einmalig): Händler aus den Niederlanden und Belgien, fahrbereit, Mängel offen angegeben, Preise unter unserem Markt (teurer als Auktionen). Spedition aus dem Ausland +30 %, Ummeldung 180 €.
+- Neue Seite **globalcarimport.com** (Importlizenz 4.900 €, ab 15 Ruf): Autos aus den USA, Dubai und Japan nach deren Spezifikation – US-Spec (etwas weniger PS, Tacho in Meilen), GCC-Spec (mehr Ausstattung, weniger km, Hitzeklima), JDM (Rechtslenker, sehr gepflegt, wenig km). Hier weniger wert (−7 bis −20 %), dafür sehr günstig. Lieferung per Container in 4–8 Wochen, dazu Fracht, Zoll 10 % + EUSt 19 % und Umrüstung/Vollabnahme.
+- Realismus: Selbst abholen (Bahn oder Gespann) dauert jetzt echte Spielzeit – das Auto ist unterwegs, bis du zurück bist.
+- Realismus: Handy weglegen erholt. Nach 2 Minuten ohne Tippen oder bei geschlossener App sinkt der Stress langsam und die Energie füllt sich (im Laden langsamer, nach Feierabend schneller). Unter „Dein Zustand“ steht, wann Stress weg und Energie voll ist – in Spielzeit und echter Zeit.
+
 ## 0.31.3
 - Realismus: Marktforschung dauert echte 5 Minuten (ab Marktgefühl Lv.3: 3 Minuten) und läuft im Hintergrund weiter, auch bei geschlossener App.
 - Laufende und fertige Recherchen stehen oben im Browser – auf jeder Seite (fahrzeugbörse, mobilkauf, eBuy, Worldwide, darkweb) mit Countdown und Fortschrittsbalken; antippen öffnet das Auto.

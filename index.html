@@ -179,7 +179,7 @@ try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',ap)}cat
 <script>Object.assign(window.PSET,{"vw-id-polo":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png"},"vw-idpolo-trend-weiss":{"b":"vw/id-polo/vw-idpolo-trend-weiss.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-rot":{"b":"vw/id-polo/vw-idpolo-trend-rot.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-blau":{"b":"vw/id-polo/vw-idpolo-trend-blau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-schwarz":{"b":"vw/id-polo/vw-idpolo-trend-schwarz.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-grau":{"b":"vw/id-polo/vw-idpolo-trend-grau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-silber":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-gelb":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-foil":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend-foil_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-gti-weiss":{"b":"vw/id-polo/vw-idpolo-gti-weiss.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-rot":{"b":"vw/id-polo/vw-idpolo-gti-rot.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-blau":{"b":"vw/id-polo/vw-idpolo-gti-blau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-schwarz":{"b":"vw/id-polo/vw-idpolo-gti-schwarz.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-grau":{"b":"vw/id-polo/vw-idpolo-gti-grau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-silber":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-foil":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti-foil_m.png"}});</script>
 <script>
 {
-const VERSION='0.31.3';
+const VERSION='0.32.0';
 const KEY0='ohnetitel.autohandel.v1',SLOTK='autohandel.slot';
 const slotKey=n=>n===1?KEY0:KEY0+'.s'+n;
 let SLOT=1;try{SLOT=Math.min(3,Math.max(1,+localStorage.getItem(SLOTK)||1))}catch(e){}
@@ -552,8 +552,23 @@ function moodBox(o,isBuyer){const L=lv('ms');if(L<2)return `<div class="mu xs" s
 const SITES={
  fb:{n:'fahrzeugbörse.de',bg:'#ffd400',fg:'#17171a',want:12,dealer:.35,pr:[.8,1.22],lie:.4,known:.6,cond:0,flex:[1,1],tag:'Gemischt: Privat & Händler',d:'Der Klassiker. Viele Angebote, Preise querbeet.'},
  mk:{n:'mobilkauf.de',bg:'#ff7a1a',fg:'#fff',want:8,dealer:.85,pr:[.95,1.28],lie:.08,known:.85,cond:10,flex:[.7,.8],tag:'Vor allem Händler',d:'Händlerportal: teurer, aber ehrlichere Angaben und weniger versteckte Mängel.'},
- eb:{n:'eBuy',bg:'#16b3a3',fg:'#fff',want:10,dealer:0,pr:[.68,1.08],lie:.6,known:.4,cond:-6,flex:[1.4,1.5],tag:'Nur privat · VB',d:'Kleinanzeigen von Privatleuten: günstig und verhandelbar, aber mehr Risiko.'}};
+ eb:{n:'eBuy',bg:'#16b3a3',fg:'#fff',want:10,dealer:0,pr:[.68,1.08],lie:.6,known:.4,cond:-6,flex:[1.4,1.5],tag:'Nur privat · VB',d:'Kleinanzeigen von Privatleuten: günstig und verhandelbar, aber mehr Risiko.'},
+ nl:{n:'hollandautotrade.nl',bg:'#21468b',fg:'#fff',maxAge:15,want:10,dealer:1,pr:[.74,.88],lie:.04,known:.95,cond:6,flex:[.45,.45],tag:'Händler aus NL/BE · fahrbereit',d:'Händlerplattform aus den Niederlanden und Belgien: fahrbereite, ehrlich beschriebene Gebrauchte. Teurer als Auktionen, aber günstiger als bei uns. Abholung aus dem Ausland, Ummeldung 180 €.',lock:{c:990,rep:0,n:'Händlerzugang Holland'}},
+ imp:{n:'globalcarimport.com',bg:'#7a3cff',fg:'#fff',want:9,dealer:1,pr:[.42,.62],lie:.12,known:.8,cond:4,flex:[.55,.55],tag:'Import USA · Dubai · Japan',d:'Autos aus den USA, Dubai und Japan – nach deren Ausstattung (US-Spec, GCC-Spec, JDM). Günstig eingekauft, dazu kommen Seefracht, Zoll 10 % + Einfuhrumsatzsteuer 19 % und Umrüstung/Vollabnahme.',lock:{c:4900,rep:15,n:'Importlizenz + Zollagent'}}};
+const siteOpen=k=>!SITES[k]||!SITES[k].lock||!!(S.unl&&S.unl[k]);
+const RADII=[10,25,50,100,200,300,500,1000,0];
+const inRad=l=>!S.rad||l.imp||(l.dist||0)<=S.rad;
+const NLC=['Amsterdam (NL)','Rotterdam (NL)','Utrecht (NL)','Eindhoven (NL)','Venlo (NL)','Antwerpen (BE)','Lüttich (BE)'];
+const IMPR={us:{b:['VW','Audi','BMW','Mercedes-Benz','Porsche','Ford','Toyota','Nissan','Hyundai','Kia','Mazda','MINI'],n:'🇺🇸 US-Spec',c:['Los Angeles (US)','Newark (US)','Houston (US)','Miami (US)'],ship:[1450,1900],wk:5,hom:[1400,2600],f:.88},ae:{b:['Mercedes-Benz','BMW','Porsche','Audi','Toyota','Nissan','Hyundai','Kia','VW'],n:'🇦🇪 GCC-Spec',c:['Dubai (AE)','Abu Dhabi (AE)'],ship:[1150,1500],wk:4,hom:[900,1800],f:.93},jp:{b:['Toyota','Nissan','Mazda','Toyota','Nissan','Mazda','MINI','Porsche'],n:'🇯🇵 JDM · Rechtslenker',c:['Tokio (JP)','Yokohama (JP)','Osaka (JP)'],ship:[1900,2400],wk:7,hom:[1500,2800],f:.8}};
+function impSpec(c){const r=c._r||'us',R=IMPR[r];delete c._r;c.imp={r,ship:r50(rnd(...R.ship)),wk:R.wk+ri(0,1),hom:r50(rnd(...R.hom))};c.city=pick(R.c);c.dist=0;c.specF=R.f;
+ if(r==='us'){c.ps=Math.round(c.ps*rnd(.92,.99));c.specN=R.n+' · Tacho in Meilen ('+num(Math.round(c.km/1.609))+' mi)';if(!c.feats.includes('Tempomat'))c.feats.push('Tempomat')}
+ else if(r==='ae'){c.km=Math.max(3000,Math.round(c.km*.7/1000)*1000);c.cond=clamp(c.cond-3,12,98);c.specN=R.n+' · Hitzeklima';for(let i=0;i<ri(2,3);i++){const f=pick(FEATS);if(!c.feats.includes(f))c.feats.push(f)}}
+ else{c.km=Math.max(3000,Math.round(c.km*.6/1000)*1000);c.cond=clamp(c.cond+6,12,98);c.ps=Math.round(c.ps*rnd(.95,1));c.rhd=1;c.specN=R.n}
+ c.defects=c.defects.filter(d=>!d.dmg)}
+const impTax=(l,price)=>Math.round((price+l.imp.ship)*.309);
 function siteLogo(k,big){const c=SITES[k]||WW;if(k==='dw')return `<span style="font-family:ui-monospace,Menlo,monospace;font-weight:900;font-size:${big?20:14}px;color:#eee">dark<span style="color:#e0303a">web</span><span style="color:#777">.de</span></span>`;if(k==='ww')return `<span style="display:inline-flex;align-items:center;gap:8px;font-weight:900;font-size:${big?20:14}px;color:#fff"><svg width="${big?30:20}" height="${big?30:20}" viewBox="0 0 32 32"><circle cx="16" cy="16" r="14" fill="#1f5fe0"/><path d="M4 16h24M16 2c5 4 5 24 0 28M16 2c-5 4-5 24 0 28" stroke="#fff" stroke-width="2" fill="none"/></svg><span>Worldwide<span style="color:#6ea0ff"> Cars</span></span></span>`;const fs=big?22:15;
+ if(k==='nl')return `<span style="display:inline-flex;align-items:center;gap:6px;font-weight:900;font-size:${fs}px;color:#fff;letter-spacing:-.3px"><span style="display:inline-flex;flex-direction:column;width:${fs+6}px;height:${fs+6}px;border-radius:6px;overflow:hidden"><i style="flex:1;background:#ae1c28"></i><i style="flex:1;background:#fff"></i><i style="flex:1;background:#21468b"></i></span>holland<span style="color:#ff9b2e">auto</span>trade<span style="color:var(--mu);font-weight:700">.nl</span></span>`;
+ if(k==='imp')return `<span style="display:inline-flex;align-items:center;gap:6px;font-weight:900;font-size:${fs}px;color:#b99bff;letter-spacing:-.3px">🌍 global<span style="color:#fff">car</span>import<span style="color:var(--mu);font-weight:700">.com</span></span>`;
  if(k==='fb')return `<span style="display:inline-flex;align-items:center;gap:6px;font-weight:900;font-size:${fs}px;color:${c.bg};letter-spacing:-.3px"><span style="width:${fs+6}px;height:${fs+6}px;border-radius:8px;background:${c.bg};color:${c.fg};display:grid;place-items:center;font-size:${fs-3}px">F</span>fahrzeugbörse<span style="color:var(--mu);font-weight:700">.de</span></span>`;
  if(k==='mk')return `<span style="display:inline-flex;align-items:center;gap:0;font-weight:900;font-size:${fs}px;background:${c.bg};color:${c.fg};padding:3px 10px;border-radius:8px;letter-spacing:-.3px">mobil<span style="font-weight:600">kauf</span><span style="opacity:.75;font-weight:700">.de</span></span>`;
  return `<span style="display:inline-flex;align-items:center;gap:6px;font-weight:900;font-size:${fs+2}px;color:${c.bg};font-style:italic;letter-spacing:-.5px"><span style="width:${fs+6}px;height:${fs+6}px;border-radius:50%;border:3px solid ${c.bg};display:inline-block"></span>eBuy</span>`;}
@@ -562,7 +577,7 @@ function siteLogo(k,big){const c=SITES[k]||WW;if(k==='dw')return `<span style="f
 /* ---------- Worldwide Cars: Auktionen (fiktiv) ---------- */
 const WW={n:'Worldwide Cars',bg:'#1f5fe0',fg:'#fff',d:'Auktionen für Unfall-, Versicherungs- und Leasingrückläufer aus ganz Europa. Nur mit Abo.'};
 const WWPLANS={m:{n:'Monatsabo',c:49,h:24*30,d:'49 € pro Monat, jederzeit kündbar'},y:{n:'Jahresabo',c:490,h:24*365,d:'490 € pro Jahr – 2 Monate geschenkt'}};
-const FOREIGN={'Amsterdam (NL)':[52.37,4.90],'Rotterdam (NL)':[51.92,4.48],'Antwerpen (BE)':[51.22,4.40],'Brüssel (BE)':[50.85,4.35],'Lüttich (BE)':[50.63,5.57],'Paris (FR)':[48.86,2.35],'Straßburg (FR)':[48.57,7.75],'Lyon (FR)':[45.76,4.84],'Mailand (IT)':[45.46,9.19],'Wien (AT)':[48.21,16.37],'Salzburg (AT)':[47.81,13.04],'Zürich (CH)':[47.38,8.54],'Prag (CZ)':[50.08,14.44],'Posen (PL)':[52.41,16.93],'Warschau (PL)':[52.23,21.01],'Kopenhagen (DK)':[55.68,12.57],'Luxemburg (LU)':[49.61,6.13]};
+const FOREIGN={'Utrecht (NL)':[52.09,5.12],'Eindhoven (NL)':[51.44,5.48],'Venlo (NL)':[51.37,6.17],'Amsterdam (NL)':[52.37,4.90],'Rotterdam (NL)':[51.92,4.48],'Antwerpen (BE)':[51.22,4.40],'Brüssel (BE)':[50.85,4.35],'Lüttich (BE)':[50.63,5.57],'Paris (FR)':[48.86,2.35],'Straßburg (FR)':[48.57,7.75],'Lyon (FR)':[45.76,4.84],'Mailand (IT)':[45.46,9.19],'Wien (AT)':[48.21,16.37],'Salzburg (AT)':[47.81,13.04],'Zürich (CH)':[47.38,8.54],'Prag (CZ)':[50.08,14.44],'Posen (PL)':[52.41,16.93],'Warschau (PL)':[52.23,21.01],'Kopenhagen (DK)':[55.68,12.57],'Luxemburg (LU)':[49.61,6.13]};
 const DAMAGE=[['Frontschaden (Unfall)',[.08,.2],1,'Unfall'],['Heckschaden (Unfall)',[.06,.15],1,'Unfall'],['Seitenschaden (Unfall)',[.07,.16],1,'Unfall'],['Hagelschaden',[.04,.1],0,'Hagel'],['Motorschaden',[.1,.22],0,'Motor'],['Wasserschaden Innenraum',[.07,.14],0,'Wasser'],['Getriebeschaden',[.07,.15],0,'Getriebe'],['Teile fehlen (Diebstahl)',[.04,.1],0,'Diebstahl'],['Leichter Brandschaden',[.08,.18],1,'Brand']];
 const bidInc=v=>v<2000?50:v<10000?100:250;
 const wwActive=()=>S.ww&&S.ww.until>S.t;
@@ -907,6 +922,7 @@ function value(c,vis){
  v*=.42+.58*c.cond/100;
  v*=1+.015*c.feats.length;
  v*=gearF(c);
+ if(c.specF)v*=c.specF;
  if(c.privacy)v*=c.privacy==='folie'?1.006:1.012;
  if(c.hbc!=null)v*=c.hbc>=85?1.03:c.hbc>=75?1.01:.98;
  if(isEV(c))v*=batF(c,vis);
@@ -1034,7 +1050,7 @@ const gearS=c=>({'Schaltgetriebe':'Schalter','Automatik (1-Gang)':'Automatik'})[
 const gearF=c=>{const g=gear(c);if(g==='Schaltgetriebe'||/1-Gang/.test(g)||/Hybrid/.test(c.fuel||''))return 1;return ['SUV','Van','Transporter','Limousine','Pickup'].includes(c.cat)?1.07:c.cat==='Sport'?1.03:1.045};
 function genCar(o){const c=_genCar(o);gear(c);if(COLS_ONLY[c.mid]&&(c.mid==='vw-id-polo'||c.mid==='vw-t-roc-cabrio'||c.mid==='vw-id7-tourer')){const CL=colsOf({id:c.mid},c.trim);if(!CL.includes(c.color)){c.color=pick(CL);if(/\|D$/.test(c.color)){c.color=c.color.slice(0,-2);c.roofBk=1}}}if(/DSG|S tronic/.test(c.gear)&&Math.random()<.045)c.defects.push({n:'Mechatronik (DSG) defekt',c:r50(1400*rnd(.8,1.3)*(c.base>50000?1.4:1)),tv:0,k:Math.random()<.45});return c}
 function _genCar(o){o=o||{};
- const cy=curYear(),ma=o.maxAge||24,M=pick(MODELS.filter(m=>m.y0<cy&&m.y1>=cy-ma-1));
+ const cy=curYear(),ma=o.maxAge||24,MM=MODELS.filter(m=>m.y0<cy&&m.y1>=cy-ma-1),MB=o.brands?MM.filter(m=>o.brands.includes(m.b)):MM,M=pick(MB.length?MB:MM);
  const year=ri(Math.max(M.y0,cy-ma),Math.min(M.y1,cy-1)),age=cy-year;
  const EL0=M.eng.filter(e=>year>=(e[3]||0)&&year<=(e[4]||9999)),EL=EL0.length?EL0:M.eng,SPR=/\b(GTI|GTX|R32|Cupra|John Cooper Works|SQ5|TTS|S3)\b|^(R|ST|N|RS) /,ELn=EL.filter(e=>!SPR.test(e[0]));let E=pick(EL);if(SPR.test(E[0])&&ELn.length&&Math.random()<.6)E=pick(ELn);const ps=E[1];
  const km=Math.max(3000,Math.round((age*rnd(7000,21000)+rnd(0,15000))/1000)*1000);
@@ -1048,9 +1064,11 @@ function _genCar(o){o=o||{};
  return {gear:E[5]||undefined,trim:tr?tr[0]:'',tf:tr?tr[1]:1,rim:pickRim(),inter:pickInt(),mid:M.id,b:M.b,m:M.m,cat:M.cat,base:M.base,bps:Math.min(...M.eng.map(e=>e[1])),year,gen:M.gen,disp:E[0],km,fuel:E[2],ps,color:/FIRE\+ICE/.test(E[0])&&Math.random()<.8?'Violett':pickPaint(),cond,defects:defs,accident,claim:accident&&Math.random()<(o.lie??.4),tuv:ri(0,24),feats:fl,own:Math.max(1,Math.min(7,1+Math.floor(age/4.5+rnd(-.6,1.6))))};
 }
 function genListing(site){
- site=site||'fb';const SC=SITES[site];const c=genCar(SC);c.id='L'+(S.nid++);c.site=site;
+ site=site||'fb';const SC=SITES[site];const ir=site==='imp'?pick(['us','us','ae','jp']):null;const c=genCar(ir?Object.assign({},SC,{maxAge:9,brands:IMPR[ir].b}):SC);if(ir)c._r=ir;c.id='L'+(S.nid++);c.site=site;
  const others=Object.keys(CITIES);const city=Math.random()<.3?S.city:pick(others);
  c.city=city;c.dist=dist(S.city,city);
+ if(site==='nl'){c.city=pick(NLC);c.dist=dist(S.city,c.city);c.tuv=ri(12,24);c.defects.forEach(d=>d.k=true);c.claim=false;c.defects=c.defects.filter(d=>!/Motorschaden|Getriebeschaden/.test(d.n))}
+ if(site==='imp')impSpec(c);
  const dealer=Math.random()<SC.dealer;
  if(isTurbo(c)&&Math.random()<.08){c.ps0=c.ps;c.ps=Math.round(c.ps*1.18);c.tune=[{id:'st1',cost:650,reg:Math.random()<.5}]}
  if(c.fuel!=='Elektro'&&Math.random()<.06){c.tune=(c.tune||[]).concat([{id:'fed',cost:450,reg:Math.random()<.6}])}
@@ -1072,7 +1090,7 @@ function refreshMarket(full){
  if(full)S.listings=[];
  for(const l of S.listings)if(!l.site)l.site='fb';
  S.listings=S.listings.filter(l=>!(l.neg&&l.neg.dead)&&(S.t-l.created<24*6)&&(Math.random()>.22||l.neg));
- for(const k in SITES){const want=SITES[k].want+Math.round(extra*SITES[k].want/12);while(S.listings.filter(l=>l.site===k).length<want)S.listings.push(genListing(k))}
+ for(const k in SITES){if(!siteOpen(k)){S.listings=S.listings.filter(l=>l.site!==k);continue}const want=SITES[k].want+Math.round(extra*SITES[k].want/12);while(S.listings.filter(l=>l.site===k).length<want)S.listings.push(genListing(k))}
  while(S.listings.filter(l=>l.site==='dw').length<6)S.listings.push(genDark());
 }
 
@@ -1105,12 +1123,13 @@ function tick(){
  // Mensch
  if(S.burn>S.t){S.energy+=4;S.stress-=1.2}
  else if(S.off>S.t){S.energy+=5;S.stress-=.7}
+ else if(open&&S.idle){S.energy+=3;S.stress-=1}
  else if(open){const f=Math.max(.4,1-.12*S.staff.length);S.stress+=(.45+.1*S.cars.filter(c=>c.listed).length)*f*(S.energy<25?1.8:1)*DF().st;S.energy-=2.5}
  else{S.energy+=5.5;S.stress-=1.7}
  S.energy=clamp(S.energy,0,100);S.stress=clamp(S.stress,0,100);
  if(S.stress>=100&&!(S.burn>S.t)){S.burn=S.t+48;S.stress=45;note('Burnout! Du fällst zwei Tage aus – der Laden bleibt zu.','r');log('Burnout – 2 Tage Zwangspause','r')}
  // Autos
- for(const v of S.pv)if(v.status==='unterwegs'&&v.until&&S.t>=v.until){v.status='hof';v.until=0;v.trI=null;note(`🚚 Dein Fahrer ist mit dem ${v.b} ${v.m} zurück`,'')}
+ for(const v of S.pv)if(v.status==='unterwegs'&&v.until&&S.t>=v.until){v.status='hof';v.until=0;v.trI=null;note(v.me?`🚚 Du bist mit dem ${v.b} ${v.m} zurück`:`🚚 Dein Fahrer ist mit dem ${v.b} ${v.m} zurück`,'');v.me=0}
  for(const c of S.cars){if(c.until&&S.t>=c.until&&!(c.job&&c.job.wait))finishJob(c)}
  wsRun();
  // Kunden
@@ -1365,7 +1384,7 @@ function vHome(){
  ${U.goals?`<div style="margin-top:10px">${GOALS.map(([k,n])=>`<div class="step ${S.goals[k]?'ok':''}"><i style="${S.goals[k]?'':'background:var(--c3)'}">${S.goals[k]?'✓':''}</i>${n}<span class="mu xs" style="margin-left:auto">+300 €</span></div>`).join('')}</div>`:''}</div>
  <div class="card"><div class="row sp"><h2 style="margin:0">🧍 Dein Zustand</h2><button class="tag vi" data-a="info" data-x="state">i</button></div>
  <div class="row" style="margin-top:10px"><span style="width:80px">😓 Stress</span><div class="bar f1"><b style="width:${S.stress}%;background:${S.stress>70?'var(--rd)':S.stress>40?'var(--or)':'var(--gr)'}"></b></div><b style="width:44px;text-align:right">${Math.round(S.stress)}%</b></div>
- <div class="row" style="margin-top:8px"><span style="width:80px">⚡ Energie</span><div class="bar f1"><b style="width:${S.energy}%;background:${S.energy<25?'var(--rd)':'var(--gr)'}"></b></div><b style="width:44px;text-align:right">${Math.round(S.energy)}%</b></div>
+ <div class="row" style="margin-top:8px"><span style="width:80px">⚡ Energie</span><div class="bar f1"><b style="width:${S.energy}%;background:${S.energy<25?'var(--rd)':'var(--gr)'}"></b></div><b style="width:44px;text-align:right">${Math.round(S.energy)}%</b></div>${restBox()}
  ${S.burn>S.t?`<p class="rd sm">Burnout bis ${dstr(S.burn)} – Laden geschlossen.</p>`:S.off>S.t?`<p class="gr sm">🏖 Freier Tag bis ${dstr(S.off)} – Laden geschlossen.</p>`:`${S.stress>70?'<p class="rd xs" style="margin:8px 0 0">⚠️ Hoher Stress: schlechtere Verhandlungen und Arbeit – bei 100 % droht ein Burnout (2 Tage Zwangspause).</p>':S.energy<25?'<p class="rd xs" style="margin:8px 0 0">⚠️ Kaum Energie: Stress steigt doppelt so schnell, viele Arbeiten gehen nicht mehr.</p>':''}
  <div class="grid2" style="margin-top:10px"><button class="btn s" style="flex-direction:column;gap:2px;border-radius:16px;padding:10px 6px" data-a="rest" data-x="pause"><span style="display:block">☕ Pause · 1 h</span><span class="xs mu" style="display:block;font-weight:600">+12 Energie · −5 Stress</span></button><button class="btn s" style="flex-direction:column;gap:2px;border-radius:16px;padding:10px 6px" data-a="rest" data-x="off"><span style="display:block">🏖 Freier Tag</span><span class="xs mu" style="display:block;font-weight:600">Laden zu · Energie voll</span></button></div>`}</div>
  <div class="card"><div class="row sp"><h2 style="margin:0">🕗 Arbeitszeiten</h2><span class="mu sm nowrap">${hh(S.wh[0])} – ${hh(S.wh[1])} · ${S.wh[1]-S.wh[0]} Std</span></div>
@@ -1382,26 +1401,28 @@ function vHome(){
 function condTag(c){c=Math.round(c);return `<span class="tag ${c>=70?'gr':c>=45?'or':'rd'}">Zustand: ${c}%</span>`}
 function carLines(c,own){
  const kd=c.defects.filter(d=>d.k).length;
- return `<div class="info">${esc(c.gen)} · ${esc(c.disp)}${c.trim?' · '+esc(c.trim):''} – ${cn(c)}<br>${c.isNew&&!c.zul?'Neuwagen · ':'EZ '+c.year+' · '}${num(c.km)} km · ${handTxt(c)}<br>${c.fuel} · ${c.ps} PS · ${gearS(c)}${c.tune&&c.tune.length?`<br><span class="vi">🏁 ${c.tune.map(x=>(TUNE.find(t=>t.id===x.id)||{n:x.id}).n.split(' (')[0]).join(', ')}${c.tune.some(x=>!x.reg)?' <span class="rd">(nicht eingetragen)</span>':''}</span>`:''}${kd?`<br><span class="or">Mängel: ${kd}× bekannt</span>`:''}${(own?c.checked:false)||!own?'':`<br><span class="mu">Noch nicht durchgecheckt</span>`}${c.accident&&(!c.claim||c.reg)?`<br><span class="or">⚠ Unfallschaden (repariert)</span>`:''}${c.isNew&&!c.zul?`<br><span class="gr">🛠 TÜV ab Zulassung (36 Mon.)</span>`:c.tuv<=3?`<br><span class="or">🛠 TÜV noch ${c.tuv} Mon.</span>`:c.tuv>=23?`<br><span class="gr">🛠 TÜV neu</span>`:''}</div>`;
+ return `<div class="info">${c.specN?`<b class="vi">${c.specN}</b><br>`:''}${esc(c.gen)} · ${esc(c.disp)}${c.trim?' · '+esc(c.trim):''} – ${cn(c)}<br>${c.isNew&&!c.zul?'Neuwagen · ':'EZ '+c.year+' · '}${num(c.km)} km · ${handTxt(c)}<br>${c.fuel} · ${c.ps} PS · ${gearS(c)}${c.tune&&c.tune.length?`<br><span class="vi">🏁 ${c.tune.map(x=>(TUNE.find(t=>t.id===x.id)||{n:x.id}).n.split(' (')[0]).join(', ')}${c.tune.some(x=>!x.reg)?' <span class="rd">(nicht eingetragen)</span>':''}</span>`:''}${kd?`<br><span class="or">Mängel: ${kd}× bekannt</span>`:''}${(own?c.checked:false)||!own?'':`<br><span class="mu">Noch nicht durchgecheckt</span>`}${c.accident&&(!c.claim||c.reg)?`<br><span class="or">⚠ Unfallschaden (repariert)</span>`:''}${c.isNew&&!c.zul?`<br><span class="gr">🛠 TÜV ab Zulassung (36 Mon.)</span>`:c.tuv<=3?`<br><span class="or">🛠 TÜV noch ${c.tuv} Mon.</span>`:c.tuv>=23?`<br><span class="gr">🛠 TÜV neu</span>`:''}</div>`;
 }
 const transport=d=>({c:Math.round(45+d*.21),h:Math.round(6+d/22)});
 function vWeb(){
- const site=U.site||'fb',SC=SITES[site]||(site==='dw'?DW:WW);const TT=Object.assign({},SITES,{ww:WW,dw:DW}),SHORT={fb:'fahrzeugbörse',mk:'mobilkauf',eb:'eBuy',ww:'Worldwide',dw:'darkweb'};
- const F=[['alle','Alle'],['guenstig','Günstig'],['klein','Kompakt'],['SUV','SUV'],['Sport','Sport'],['Limousine','Limousine'],['Elektro','Elektro'],['nah','In der Nähe']];
+ const site=U.site||'fb',SC=SITES[site]||(site==='dw'?DW:WW);const TT=Object.assign({},SITES,{ww:WW,dw:DW}),SHORT={fb:'fahrzeugbörse',mk:'mobilkauf',eb:'eBuy',nl:'🔒 Holland',imp:'🔒 Import',ww:'Worldwide',dw:'darkweb'};if(siteOpen('nl'))SHORT.nl='Holland';if(siteOpen('imp'))SHORT.imp='Import';
+ const F=[['alle','Alle'],['guenstig','Günstig'],['klein','Kompakt'],['SUV','SUV'],['Sport','Sport'],['Limousine','Limousine'],['Elektro','Elektro']];
  let L=S.listings.filter(l=>(l.site||'fb')===site);
  const f=U.filter;
  if(f==='guenstig')L=L.filter(l=>l.price<8000);else if(f==='klein')L=L.filter(l=>['Kleinwagen','Kompakt'].includes(l.cat));else if(f==='nah')L=L.filter(l=>l.dist<200);else if(f!=='alle')L=L.filter(l=>l.cat===f||(f==='SUV'&&(l.cat==='Van'||l.cat==='Pickup'))||(f==='Limousine'&&l.cat==='Kombi'));
- L.sort((a,b)=>b.created-a.created);
+ if(site!=='imp')L=L.filter(inRad);
+ if(U.wsort==='near'&&site!=='imp')L.sort((a,b)=>a.dist-b.dist);else L.sort((a,b)=>b.created-a.created);
+ const radUI=site==='imp'?'':`<div class="fchips" style="margin-top:-4px"><span class="mu xs" style="align-self:center;font-weight:800;white-space:nowrap">📍 Umkreis</span>${RADII.map(r=>`<button class="${(S.rad||0)===r?'on':''}" data-a="rad" data-x="${r}">${r?r+' km':'egal'}</button>`).join('')}</div><div class="row" style="gap:6px;margin:-4px 0 10px"><button class="btn s ${U.wsort!=='near'?'p':'o'}" style="min-height:30px;padding:4px 12px;font-size:12px" data-a="wsort" data-x="new">Neueste zuerst</button><button class="btn s ${U.wsort==='near'?'p':'o'}" style="min-height:30px;padding:4px 12px;font-size:12px" data-a="wsort" data-x="near">Nächste zuerst</button></div>`;
  const tabs=Object.keys(TT).map(k=>`<button data-a="site" data-x="${k}" style="flex:1 0 auto;min-height:40px;border-radius:12px 12px 0 0;padding:6px 9px;font-weight:800;font-size:12px;white-space:nowrap;background:${k===site?'var(--c1)':'transparent'};color:${k===site?'var(--ink)':'var(--mu)'};border-bottom:3px solid ${k===site?TT[k].bg:'transparent'}">${SHORT[k]}</button>`).join('');
  if(site==='ww')return resBox()+vAuctions(tabs);
  if(site==='dw')return resBox()+vDark(tabs);
  return `${resBox()}<div style="--sc:${SC.bg};--sct:${SC.fg}"><div class="row tabsrow" style="gap:2px;margin:-6px -14px 0;padding:0 14px;overflow-x:auto;scrollbar-width:none">${tabs}</div>
  <div class="row" style="margin:0 0 12px;background:var(--c1);border-radius:0 0 16px 16px;padding:10px 12px"><div class="f1" style="background:#0f1013;padding:9px 14px;border-radius:99px;min-width:0;overflow:hidden;white-space:nowrap"><span style="color:${SC.bg}">●</span> <span class="mu">${site==='eb'?'ebuy.de/autos':SC.n}</span></div></div>
  <div class="card" style="border-top:4px solid ${SC.bg};padding:14px 16px">${siteLogo(site,1)}<div class="mu xs" style="margin-top:6px">${SC.d}</div></div>
- <div class="fchips site">${F.map(([k,n])=>`<button class="${f===k?'on':''}" data-a="filter" data-x="${k}">${n}</button>`).join('')}</div>
- ${vFinds()}
- <p class="mu xs" style="margin:-4px 0 10px">${L.length} Inserate · ${SC.tag} · neue Inserate jeden Morgen um 06:00</p>
- ${L.map(l=>{const t=transport(l.dist);return `<button class="lc" style="border-left:3px solid ${SC.bg}" data-a="listing" data-x="${l.id}"><div class="pic">${pic(l)}</div><div><div class="tt">${l.b} ${l.m}</div>${carLines(l)}</div><div class="pr"><b style="${site!=='fb'?'':''}">${eur(l.neg&&l.neg.deal?l.neg.deal:l.price)}</b>${site==='eb'?'<div class="xs" style="color:var(--sc);font-weight:800;margin:-2px 0 4px">VB</div>':''}${condTag(l.cond)}<div class="xs" style="margin-top:4px;color:${l.seller.dealer?'var(--mu)':'var(--sc)'}">${l.seller.dealer?'Händler':'Privat'}</div>${l.est?`<div class="vi xs" style="margin-top:4px">≈ ${eur(estOf(l))}</div>`:''}</div>${l.feats.length?`<div class="fe">✓ ${l.feats.join(', ')}</div>`:''}<div class="ft"><span>📍 ${l.city} · ${l.dist} km</span><span class="nowrap">🚚 ab ${eur(t.c)} · ${t.h} Std</span></div></button>`}).join('')||'<div class="empty">Keine Inserate in dieser Kategorie.</div>'}</div>`;
+ ${!siteOpen(site)?`<div class="card"><h2>🔒 ${SC.lock.n}</h2><p class="sm" style="margin-top:0">${site==='nl'?'Mit dem Händlerzugang kaufst du direkt bei Händlern in den Niederlanden und Belgien – fahrbereit, Mängel offen angegeben, Preise unter unserem Markt. Abholung selbst, mit Gespann oder per Spedition (Ausland +30 %).':'Mit Importlizenz und Zollagent kaufst du Autos in den USA, Dubai und Japan. Die Autos sind nach deren Ausstattung gebaut: US-Spec (oft weniger PS, Tacho in Meilen), GCC-Spec (viel Ausstattung, Hitzeklima), JDM (Rechtslenker, sehr gepflegt). Sie sind hier weniger wert, dafür sehr günstig eingekauft. Lieferung dauert Wochen.'}</p><div class="li"><span class="mu">Kosten (einmalig)</span><b>${eur(SC.lock.c)}</b></div>${SC.lock.rep?`<div class="li"><span class="mu">Mindest-Ruf</span><b class="${S.rep>=SC.lock.rep?'gr':'rd'}">${SC.lock.rep} (du: ${S.rep.toFixed(1)})</b></div>`:''}<button class="btn p full" style="margin-top:10px" ${S.rep<SC.lock.rep?'disabled':''} data-a="unlock" data-x="${site}">Freischalten · ${eur(SC.lock.c)}</button></div></div>`:`<div class="fchips site">${F.map(([k,n])=>`<button class="${f===k?'on':''}" data-a="filter" data-x="${k}">${n}</button>`).join('')}</div>
+ ${radUI}${vFinds()}
+ <p class="mu xs" style="margin:-4px 0 10px">${L.length} Inserate${S.rad&&site!=='imp'?' im Umkreis von '+S.rad+' km':''} · ${SC.tag} · neue Inserate jeden Morgen um 06:00</p>
+ ${L.map(l=>{const t=transport(l.dist);return `<button class="lc" style="border-left:3px solid ${SC.bg}" data-a="listing" data-x="${l.id}"><div class="pic">${pic(l)}</div><div><div class="tt">${l.b} ${l.m}</div>${carLines(l)}</div><div class="pr"><b style="${site!=='fb'?'':''}">${eur(l.neg&&l.neg.deal?l.neg.deal:l.price)}</b>${site==='eb'?'<div class="xs" style="color:var(--sc);font-weight:800;margin:-2px 0 4px">VB</div>':''}${condTag(l.cond)}<div class="xs" style="margin-top:4px;color:${l.seller.dealer?'var(--mu)':'var(--sc)'}">${l.seller.dealer?'Händler':'Privat'}</div>${l.est?`<div class="vi xs" style="margin-top:4px">≈ ${eur(estOf(l))}</div>`:''}</div>${l.feats.length?`<div class="fe">✓ ${l.feats.join(', ')}</div>`:''}<div class="ft">${l.imp?`<span>🚢 ${l.city}</span><span class="nowrap">+ ${eur(l.imp.ship+impTax(l,l.price)+l.imp.hom)} · ${l.imp.wk} Wo.</span>`:`<span>📍 ${l.city} · ${l.dist} km</span><span class="nowrap">🚚 ab ${eur(FOREIGN[l.city]?Math.round(t.c*1.3):t.c)} · ${FOREIGN[l.city]?Math.round(t.h*1.4):t.h} Std</span>`}</div></button>`}).join('')||`<div class="empty">${S.rad&&site!=='imp'?`Keine Inserate im Umkreis von ${S.rad} km – vergrößere den Umkreis.`:'Keine Inserate in dieser Kategorie.'}</div>`}`}</div>`;
 }
 
 function statusTag(c){
@@ -1632,7 +1653,8 @@ SH.pickup=id=>{
  foot:`<button class="btn o" data-a="listing" data-x="${l.id}">Zurück</button><button class="btn p" ${full?'disabled':''} data-a="buy" data-x="${l.id}">Kaufen · ${eur(price+o.c)}</button>`};
 };
 function pickOpts(l){
- const d=l.dist,t=transport(d),drv=drivable(l),o=[];
+ if(l.imp){const price=l.neg&&l.neg.deal?l.neg.deal:l.price,tax=impTax(l,price),R=IMPR[l.imp.r];return [{id:'sea',n:`Seefracht ab ${l.city} + Zoll + Umrüstung`,c:l.imp.ship+tax+l.imp.hom,h:l.imp.wk*168,d:`Container ca. ${l.imp.wk} Wochen · Fracht ${eur(l.imp.ship)} · Zoll 10 % + EUSt 19 %: ${eur(tax)} · Umrüstung & Vollabnahme (${R.n.replace(/^\S+ /,'')}): ${eur(l.imp.hom)}`}]}
+ const d=l.dist,t0=transport(d),t=FOREIGN[l.city]?{c:Math.round(t0.c*1.3),h:Math.round(t0.h*1.4)}:t0,drv=drivable(l),o=[];
  const tH=trainH(d),bH=backH(d),selfH=Math.max(1,Math.round(tH+bH)),selfC=trainCost(d)+fuelCost(l,d);
  o.push({id:'self',n:'Bahn hin, selbst zurückfahren',c:selfC,h:selfH,en:Math.min(80,Math.round(selfH*4.5)),st:Math.round(selfH*.9),dis:drv?'':'Auto ist nicht fahrbereit (kein TÜV oder schwerer Schaden)',d:`Bahn ca. ${tH.toFixed(1).replace('.',',')} h (Ticket ${eur(trainCost(d))}), Rückfahrt ca. ${bH.toFixed(1).replace('.',',')} h (Sprit ${eur(fuelCost(l,d))}) · gesamt ${selfH} h, kostet Energie und Stress`});
  for(const pv of S.pv){const why=towCheck(pv,l)||(drvTrip(pv)?`${pv.b} ${pv.m} ist mit deinem Fahrer unterwegs`:''),h=Math.max(1,Math.round(trailerH(d))),fc=fuelCost(pv,d)+fuelCost(pv,d,1.45);
@@ -1982,6 +2004,8 @@ function resBox(){const R=S.res||[];if(!R.length)return '';const now=Date.now(),
  return `<div class="card" style="padding:12px 14px;margin:0 0 12px"><div class="row sp"><b>🔍 Marktforschung${run?` · ${run} läuft`:''}</b>${R.some(r=>r.done)?'<button class="btn s" style="min-height:30px;padding:4px 10px;font-size:12px" data-a="resclr">Fertige ausblenden</button>':''}</div>
  ${R.map(r=>{const l=resFind(r.id),go=l?(S.cars.includes(l)?'car':(S.auctions||[]).includes(l)?'auction':'listing'):'';return `<div ${go?`data-a="${go}" data-x="${r.id}" `:''}style="margin-top:8px;cursor:pointer"><div class="row sp sm"><span style="min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(r.n)}</span><b class="${r.done?(r.gone?'rd':'gr'):'ac'}" style="white-space:nowrap">${r.done?(r.gone?'Inserat weg':'✓ ≈ '+eur(l&&l.est?estOf(l):r.v||0)):`<span class="rescd" data-end="${r.end}">${mmss(r.end-now)}</span>`}</b></div>${r.done?'':`<div class="bar" style="margin-top:4px"><b class="resbar" data-end="${r.end}" data-dur="${r.dur}" style="width:${Math.min(100,Math.max(0,100-(r.end-now)/r.dur*100))}%"></b></div>`}</div>`}).join('')}
  ${run?`<p class="mu xs" style="margin:8px 0 0">Nächste parallel: −${resCost()[1]} Energie, +${resCost()[0]} Stress</p>`:''}</div>`}
+A.unlock=k=>{const L=SITES[k]&&SITES[k].lock;if(!L||siteOpen(k))return;if(S.rep<L.rep){toast(`Dafür brauchst du mindestens ${L.rep} Ruf (du hast ${S.rep.toFixed(1)}).`,'r');return}if(!pay(L.c))return;book(L.n,-L.c);S.unl=S.unl||{};S.unl[k]=1;log(`${L.n} freigeschaltet (${eur(L.c)}) – ${SITES[k].n}`,'g');toast(`${SITES[k].n} ist freigeschaltet ✓`,'g');refreshMarket();done()};
+A.rad=x=>{S.rad=+x||0;done()};A.wsort=x=>{U.wsort=x;render()};
 A.resclr=()=>{S.res=(S.res||[]).filter(r=>!r.done);done()};
 A.reg=id=>{const l=S.listings.find(x=>x.id===id)||S.cars.find(x=>x.id===id);if(!l||!pay(50))return;l.reg=true;if(l.hot&&l.hot.type==='stolen'){l.hotKnown=true;toast('🚨 Register: Fahrzeug ist als GESTOHLEN gemeldet!','r');log(`Register: ${l.b} ${l.m} als gestohlen gemeldet`,'r');if(S.cars.includes(l))hotCheck(l,'Registerabfrage löste Alarm aus',.25);done();return}if(l.costs!=null)l.costs+=wk(50);goal('register');toast(l.accident?(l.claim?'Achtung: Unfallschaden registriert – der Verkäufer hat gelogen!':'Unfallschaden bestätigt.'):'Register: unfallfrei ✓',l.accident&&l.claim?'r':'g');done()};
 A.neg=id=>{const l=S.listings.find(x=>x.id===id);if(!l)return;if(!l.neg){const pk=l.seller.pers||(l.seller.pers=randPers(l.seller.dealer)),P=PERS[pk];const flex=l.seller.flex*P.flex+.02*(lv('vh')-1)+(lv('vh')>=5?.01:0)+(S.perk==='verh'?.03:0)-(S.stress>70?.02:0);const fair=value(l);let mn=Math.min(l.price*(1-Math.max(.01,flex)),Math.max(fair*P.pmin*(1-.015*(lv('vh')-1)),l.price*.45));mn=r50(Math.min(l.price,Math.max(300,mn)));l.neg={ask:l.price,min:mn,lim:mn,pers:pk,mood:pk==='ego'?ri(20,38):pk==='eilig'?ri(4,16):ri(8,28),pat:l.seller.pat+P.pat+(lv('vh')>=5?1:0),msgs:[{f:'t',x:pick(['Hallo! Der Wagen ist top in Schuss. {p} steht dran – mach mir ruhig ein faires Angebot.','Guten Tag. {p} ist der Preis, aber wir können reden.','Moin! Für {p} gehört er dir. Was schwebt dir vor?']).replace('{p}',eur(l.price)),a:l.price}]}}openSheet('neg',id)};
@@ -2024,10 +2048,12 @@ A.buy=id=>{
  if(!pay(fb?o.c+FIN_FEE:price+o.c))return;book('Abholung',-o.c);if(fb)book('Bearbeitungsgebühr Finanzierung',-FIN_FEE);if(!fb)book('Fahrzeugeinkauf',-price);
  if(l.hot&&l.hot.type==='sting'){S.listings.splice(S.listings.indexOf(l),1);const fine=r50(value(l,true)*rnd(.4,.7)+1500);S.money-=fine;S.rep=Math.max(0,S.rep-10);S.score=Math.max(0,S.score-8);S.crime=(S.crime||0)+1;busy(Math.max(2,Math.round(l.dist/80)),15,15);log(`🚔 Lockangebot der Polizei: ${l.b} ${l.m} – Geld (${eur(price)}) sichergestellt, Strafe ${eur(fine)}, Ruf −10, Bonität −8`,'r');closeSheet();U.tab='home';done();setTimeout(()=>toast(`🚔 Das war eine Polizei-Falle! ${eur(price)} weg + ${eur(fine)} Strafe`,'r'),50);return}
  const c=Object.assign({},l,{id:'A'+(S.nid++),buy:price,costs:o.c,status:'unterwegs',until:0,job:'arrive',listed:0,checked:false,boughtT:S.t,fin:fb?{b:fb.id,amt:price,rate:finRate(fb),int:0}:null});if(fb)log(`Einkaufsfinanzierung über ${bankName(fb)}: ${eur(price)} zu ${finRate(fb)} % p. a.`);U.pay='cash';delete c.neg;delete c.seller;
+ if(l.site==='nl'){c.costs+=180;S.money-=180;book('Ummeldung NL → DE',-180)}
  S.listings.splice(S.listings.indexOf(l),1);S.cars.push(c);S.stats.bought++;goal('buy');
  log(`Gekauft: ${c.b} ${c.m} für ${eur(price)} + ${eur(o.c)} Abholung`);
  closeSheet();
- if(o.id==='self'||o.pv){let extra=0;const pv=o.pv&&S.pv.find(y=>y.id===o.pv);if(pv){pv.status='unterwegs';extra=fbTrip(pv,2*l.dist,'g',`${S.city} → ${l.city} → ${S.city}`,`Abholung ${c.b} ${c.m} mit Anhänger`,o.c)}busy(o.h+extra,o.st,0);if(pv)pv.status='hof';S.energy=clamp(S.energy-o.en,0,100);if(o.id==='self')c.km+=l.dist;c.status='hof';c.job=null;note(`${c.b} ${c.m} steht auf deinem Hof`,'g');if(staffOf('me').length)checkCar(c)}
+ if((o.id==='self'||o.pv)&&isRT()){S.energy=clamp(S.energy-(o.en||0),0,100);S.stress=clamp(S.stress+(o.st||0),0,100);c.until=S.t+o.h;c.byMe=1;if(o.id==='self')c.km+=l.dist;if(o.pv){const pv=S.pv.find(y=>y.id===o.pv);if(pv){const ex=fbTrip(pv,2*l.dist,'g',`${S.city} → ${l.city} → ${S.city}`,`Abholung ${c.b} ${c.m} mit Anhänger`,o.c)||0;pv.status='unterwegs';pv.until=S.t+o.h+ex;pv.me=1;c.until+=ex}}toast(`Du bist unterwegs – ${c.b} ${c.m} ist ca. ${dshort(c.until)} auf dem Hof`,'g')}
+ else if(o.id==='self'||o.pv){let extra=0;const pv=o.pv&&S.pv.find(y=>y.id===o.pv);if(pv){pv.status='unterwegs';extra=fbTrip(pv,2*l.dist,'g',`${S.city} → ${l.city} → ${S.city}`,`Abholung ${c.b} ${c.m} mit Anhänger`,o.c)}busy(o.h+extra,o.st,0);if(pv)pv.status='hof';S.energy=clamp(S.energy-o.en,0,100);if(o.id==='self')c.km+=l.dist;c.status='hof';c.job=null;note(`${c.b} ${c.m} steht auf deinem Hof`,'g');if(staffOf('me').length)checkCar(c)}
  else{c.until=S.t+o.h;if(o.id==='fahrer'||o.fpv)c.byDrv=1;if(o.fpv){const pv=S.pv.find(y=>y.id===o.fpv),pk=pv&&towPick(pv,l,1);if(pv&&pk.tr){pv.status='unterwegs';pv.until=S.t+o.h;pv.trI=pk.tr.i;const ex=fbTrip(pv,2*l.dist,'g',`${S.city} → ${l.city} → ${S.city}`,`Abholung ${c.b} ${c.m} mit Anhänger (Fahrer)`,o.c);if(ex){pv.until+=ex;c.until+=ex}}}}
  U.tab='cars';done();
 };
@@ -2201,13 +2227,19 @@ function rtRun(){
  const cap=24*90;if(n>cap){R.acc-=(n-cap)*3600e3;n=cap}
  R.acc-=n*3600e3;
  const m0=S.money,s0=S.stats.sold,p0=S.stats.profit,t0=S.t;
+ S.idle=document.hidden||Date.now()-(U.lastAct||0)>120e3?1:0;
  for(let i=0;i<n;i++)tick();
+ S.idle=0;
  const ae=document.activeElement,typing=ae&&/^(INPUT|TEXTAREA|SELECT)$/.test(ae.tagName);
  if(n>=3){const e=EV;EV=[];U.sum={h:S.t-t0,dm:S.money-m0,sold:S.stats.sold-s0,profit:S.stats.profit-p0,ev:e};save();render();if(!typing)openSheet('sum');return}
  save();if(typing){const c=$('#clk');if(c)c.textContent='📅 '+dstr(S.t,rtMin());flushEV();return}
  flushEV();render();
 }
 setInterval(rtRun,1000);
+['pointerdown','keydown','touchstart'].forEach(ev=>document.addEventListener(ev,()=>{U.lastAct=Date.now()},{passive:true,capture:true}));
+function restEta(){let e=S.energy,st=S.stress,te=e>=100?S.t:0,ts=st<=0?S.t:0;for(let h=1;h<=24*30&&!(te&&ts);h++){const t=S.t+h-1;if(S.burn>t){e+=4;st-=1.2}else if(S.off>t){e+=5;st-=.7}else if(isOpen(t)){e+=3;st-=1}else{e+=5.5;st-=1.7}if(!te&&e>=100)te=S.t+h;if(!ts&&st<=0)ts=S.t+h}return {te,ts}}
+function realIn(t){const ms=Math.max(0,((t-S.t)*3600e3-(S.rt.acc||0))/(S.rt.m||1)),m=Math.round(ms/60e3);return m<60?m+' Min':m<48*60?Math.floor(m/60)+' Std '+(m%60?m%60+' Min':''):Math.round(m/1440)+' Tagen'}
+function restBox(){if(!isRT())return '';const {te,ts}=restEta(),w=t=>!t?'> 30 Tage':t<=S.t?'<b class="gr">✓ jetzt</b>':`<b>${dshort(t)}</b> <span class="mu">(echt in ca. ${realIn(t)})</span>`;return `<div class="xs" style="margin-top:10px;padding:8px 10px;border-radius:12px;background:var(--c2)">📵 <b>Handy weglegen:</b> Nach 2 Minuten ohne Tippen oder bei geschlossener App erholst du dich – langsam im Laden, schneller nach Feierabend.<div style="margin-top:4px">😌 Stress weg: ${w(ts)}</div><div>⚡ Energie voll: ${w(te)}</div></div>`}
 document.addEventListener('visibilitychange',()=>{if(!S||!S.rt)return;if(document.hidden)save();else rtRun()});
 window.addEventListener('pagehide',()=>{if(S&&S.rt)save()});
 
