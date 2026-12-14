@@ -1,5 +1,9 @@
 # Changelog – Autohändler
 
+## 0.34.1
+- Benachrichtigungen: genauere Fehlermeldung statt „Load failed“ – das Spiel sagt jetzt, ob die Adresse nicht erreichbar ist, ob im Worker noch der Beispiel-Code steckt oder ob der KV-Speicher `PUSH` fehlt. Adresse wird bereinigt (fehlendes https://, angehängtes /key). Mehrfaches Tippen löst nur einen Versuch aus.
+- Bildnachweis: Volkswagen Online-Konfigurator als Quelle deutlicher genannt (Spiel und README).
+
 ## 0.34.0
 - Menü → **💾 Backup**: „Backup sichern“ speichert alle 3 Speicherplätze und deine Einstellungen als JSON-Datei (auf dem iPhone über „Teilen → In Dateien sichern“). „Backup laden“ liest so eine Datei wieder ein – auch nach dem Löschen der App. Vor dem Wiederherstellen siehst du, welche Spielstände drin sind. Bei Realismus-Spielständen läuft die Zeit ab dem Laden weiter (die Zeit seit dem Backup wird nicht nachgeholt).
 

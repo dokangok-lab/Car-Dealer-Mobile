@@ -1,6 +1,6 @@
 <p align="center"><img src="icon-180.png" width="128" alt="Autohändler-Icon"></p>
 
-# Autohändler · v0.34.0
+# Autohändler · v0.34.1
 
 Autohändler-Tycoon im Browser, gemacht fürs Handy. Kauf Gebrauchtwagen, verhandle, schraub, tune und verkauf mit Gewinn – und bau dein Unternehmen vom Hinterhof bis zum Showroom aus. Läuft komplett offline, ohne Anmeldung und ohne Server.
 
@@ -44,9 +44,9 @@ Du brauchst nur ein kostenloses GitHub-Konto. Es gibt zwei Wege:
 
 1. Datei bearbeiten (am Computer mit einem Texteditor oder direkt auf GitHub über das ✏️-Symbol).
 2. **Ganz wichtig – Versionsnummer erhöhen**, sonst zeigen bereits installierte Apps weiter die alte Version (Offline-Cache):
-   - in `index.html` die Zeile `const VERSION='0.34.0';`
-   - in `sw.js` die Zeile `const VERSION = 'autohaendler-0.34.0';`
-   Beide auf dieselbe neue Nummer setzen, z. B. `0.34.1`.
+   - in `index.html` die Zeile `const VERSION='0.34.1';`
+   - in `sw.js` die Zeile `const VERSION = 'autohaendler-0.34.1';`
+   Beide auf dieselbe neue Nummer setzen, z. B. `0.34.2`.
 3. Geänderte Dateien hochladen (**Add file → Upload files**, gleichnamige Dateien werden ersetzt) → **Commit changes**.
 4. Nach 1–2 Minuten ist die neue Version online. Die App holt sie beim nächsten Start (eventuell einmal schließen und neu öffnen).
 
@@ -121,7 +121,10 @@ Alles liegt im Hauptordner – es gibt keine weiteren Unterordner. Alte Ordner `
 
 ## Bildnachweis
 
-**Herkunft der Fotos:** Fahrzeugfotos © Volkswagen AG – Pressebilder aus dem Volkswagen Newsroom (https://www.volkswagen-newsroom.com/de/bilder/alben) sowie Bilder aus dem Online-Konfigurator von volkswagen.de. Alle Rechte an Fotos, Marken, Modellnamen und Logos liegen bei der Volkswagen AG bzw. den jeweiligen Inhabern.
+**Herkunft der Fotos:** Fahrzeugfotos © Volkswagen AG
+- **Volkswagen Online-Konfigurator** (https://www.volkswagen.de) – Fahrzeugansichten in den einzelnen Lackfarben, Felgen, Ausstattungslinien und Pakete (z. B. T-Roc Cabrio, ID.7 Tourer)
+- **Volkswagen Newsroom** – Pressebilder (https://www.volkswagen-newsroom.com/de/bilder/alben)
+ Alle Rechte an Fotos, Marken, Modellnamen und Logos liegen bei der Volkswagen AG bzw. den jeweiligen Inhabern.
 
 **Bearbeitung:** Für das Spiel freigestellt, teilweise gespiegelt, verkleinert und zum Umlackieren eingefärbt; Ausstattungs-Varianten (z. B. Bodykit, LED-Scheinwerfer) teilweise aus mehreren Fotos zusammengesetzt.
 
