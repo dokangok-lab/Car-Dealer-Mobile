@@ -1,5 +1,8 @@
 # Changelog – Autohändler
 
+## 0.35.1
+- Transportschaden hängt jetzt von der Strecke ab: kurze Wege kaum Risiko, ab ca. 700 km das volle Risiko (Standard bis 10 %, Billig bis 30 %). Beispiele: 15 km → 2 % / 7 %, 485 km → 8 % / 23 %, 780 km → 10 % / 30 %. Express bleibt ohne Risiko. Das konkrete Risiko steht bei der Auswahl.
+
 ## 0.35.0
 - **Drei Speditionen** beim Autokauf:
   - 🚀 Express „TransExpress 24“: ca. 85 % teurer, fast doppelt so schnell, kein Schadensrisiko.
