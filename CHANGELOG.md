@@ -1,5 +1,12 @@
 # Changelog – Autohändler
 
+## 0.37.0
+- **Eigene Icons statt Emojis:** einheitliche, feine Linien-Icons in Gold (Kalender, Uhr, Stress, Energie, Ruf, Überschriften, Knöpfe, Meldungen …) – über 100 Emojis werden automatisch ersetzt.
+- **Startseite als Dashboard:** große Kontostand-Kachel mit Verlauf (Mini-Grafik, Veränderung seit gestern), Kacheln für Gewinn, Fahrzeuge, Anfragen und Ruf, Schnellzugriffe (Autobörse, Neuwagen, Aufträge, Firma). Der Kontostand-Verlauf wird ab jetzt täglich gespeichert.
+- **Fahrzeugkarten im Browser:** großes Fahrzeugbild auf einer Bühne mit Schatten, Farbstreifen der Seite, Etikett „Privat/Händler“, Preis groß, Ausstattung auf zwei Zeilen gekürzt.
+- **Animationen:** Inhalte gleiten beim Tab-Wechsel sanft ein, Kontostand zählt hoch bzw. runter (grün/rot), Knöpfe und Karten geben beim Tippen nach, Meldungen gleiten ein.
+- **Android-Vollbild bleibt aus:** Statusleiste wird bei eingeschaltetem Vollbild nach jedem Zurückkehren in die App und bei jeder Berührung wieder ausgeblendet; installierte App startet direkt im Vollbild.
+
 ## 0.36.3
 - **Android-Vollbild:** Als App vom Startbildschirm läuft das Spiel jetzt im Vollbild ohne Statusleiste/Uhrzeit (neu hinzufügen nötig). Zusätzlich Schalter unter Menü → Darstellung → „Vollbild ohne Statusleiste (Android)“ – wird beim Öffnen mit dem ersten Tippen aktiv. iPhone unverändert (iOS erlaubt das nicht).
 - README: Hinweis zur Samsung-Internet-Einstellung „Website-Dunkeldesign verwenden“.
