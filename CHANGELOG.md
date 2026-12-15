@@ -1,5 +1,11 @@
 # Changelog – Autohändler
 
+## 0.40.2
+- **BMW stark ausgebaut:** 53 neue Modelle/Generationen, dazu Fotos für 1er F20, 3er F30 und 5er G30 – alle umlackierbar mit Felgenmaske:
+  1er (E87, F21, F40, F70), 2er (Active Tourer U06, Coupé F22/G42, Gran Coupé F74, Gran Tourer F46), 3er (E46 + Touring, E92, F31 vor/nach LCI, F34 GT, G20), M3 Touring, 4er (Gran Coupé F36, Coupé G22), i4, 5er (E39, E61, F10, F07 GT, G31 vor/nach LCI, G60, G61), 6er GT, 7er E65, i7, 8er Coupé, M8 Gran Coupé, X1 (E84, U11, M35i), X2 (F39, U10), X3 (F25 vor/nach LCI, G45, X3 M), X4 (G02 vor/nach LCI), X5 (E70, F15, G05, X5 M), X6 (F16, G06), X7, iX und iX3 (Neue Klasse).
+- **Neue Marken mit Foto:** BYD (Atto 2, Atto 3, Dolphin, Seal, Seal U, Seal U DM-i), Cadillac (ATS, Escalade, SRX, Lyriq, Vistiq), Chevrolet (Spark, Spark GT, Aveo, Cruze Limousine + Fließheck, Malibu, Volt, Trax, Captiva, TrailBlazer SS, Tahoe) und Chrysler (300C, 300C Touring, Grand Voyager).
+- Bildnachweis um BMW, BYD, Cadillac, Chevrolet und Chrysler ergänzt.
+
 ## 0.40.1
 - **Neue Marke: Alfa Romeo** mit 8 Modellen (ohne Bodenschatten freigestellt), alle mit Foto, umlackierbar und mit Felgenmaske:
   147 (937 Facelift, 2004–2010), 159 Limousine und 159 Sportwagon (939), Giulietta (940), Giulia (952), Stelvio (949), Tonale (965) und Junior (seit 2024) – jeweils mit Bauzeit, Motoren und Neupreis.
