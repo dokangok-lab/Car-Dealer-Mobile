@@ -1,5 +1,8 @@
 # Changelog – Autohändler
 
+## 0.37.3
+- **Eigenes Zahlenfeld beim Bieten und bei Gegenangeboten:** Die Handy-Tastatur geht dafür gar nicht mehr auf – also keine „IDs und Passwörter“-Leiste und nichts wird verdeckt. Betrag ist immer sichtbar, dazu Schnellwahl (z. B. −3 % / −7 % / −12 % beim Kauf, Inseratspreis / Mitte / −3 % beim Verkauf). Knopf „Bieten“ erst aktiv, wenn ein Betrag drinsteht.
+
 ## 0.37.2
 - **Tastatur verdeckt den Chat nicht mehr:** Öffnet sich die Tastatur (z. B. beim Bieten), rutscht das Fenster komplett darüber – Nachrichten, Eingabefeld und Knöpfe bleiben sichtbar, der Chat springt ans Ende.
 - Eingabefelder (Gebot, Preis, Firmenname …) bieten keine Passwort-/„IDs und Passwörter“-Vorschläge mehr an.

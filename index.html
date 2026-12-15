@@ -380,6 +380,17 @@ html.kbd .sheet,html.kbd .sheet:has(.cfgw){max-height:100%;height:100%;border-ra
 html.kbd .sheet .shh{padding-top:calc(var(--sa) + 10px)}
 html.kbd .sheet .shf{padding-bottom:10px}
 html.kbd .csl{display:none}
+/* --- Eigenes Zahlenfeld beim Bieten --- */
+.kpq{display:flex;gap:6px}.kpq button{flex:1;display:flex;flex-direction:column;align-items:center;gap:1px;padding:7px 4px;border-radius:12px;background:var(--c2);border:1px solid var(--ln);color:var(--ink)}.kpq b{font-size:14px;font-weight:700}.kpq span{font-size:11px;color:var(--mu)}
+.kpf{display:flex;align-items:center;justify-content:space-between;min-height:48px;padding:0 14px;border-radius:12px;background:var(--c1);border:1.5px solid var(--ln);text-align:left;font-size:18px;color:var(--ink)}
+.kpf.on{border-color:var(--sc,var(--ac));box-shadow:0 0 0 3px color-mix(in srgb,var(--sc,var(--ac)) 22%,transparent)}
+.kpf i{width:2px;height:22px;background:var(--sc,var(--ac));animation:blink 1s steps(1) infinite;margin-left:6px;opacity:0}.kpf.on i{opacity:1}
+@keyframes blink{50%{visibility:hidden}}
+.kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:8px}
+.kp button{min-height:48px;border-radius:12px;background:var(--c1);border:1px solid var(--ln);font-size:20px;font-weight:600;color:var(--ink)}
+.kp button.fn{background:var(--c2);font-size:18px}.kp button.w2{grid-column:span 2}
+.kp button:active{transform:scale(.95);background:var(--c3)}
+.sheet:has(.cs-dw) .kpq button,.sheet:has(.cs-dw) .kp button,.sheet:has(.cs-dw) .kpf{background:#0a110c;border-color:#1d4a27;color:#c8ffd2}
 html.vpfull,html.vpfull body{height:var(--fh)}html.vpfull #app,html.vpfull #sh,html.vpfull #ob{bottom:auto;height:var(--fh)}
 </style>
 </head>
@@ -411,7 +422,7 @@ try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',ap)}cat
 <script>Object.assign(window.PSET,{"vw-id-polo":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png"},"vw-idpolo-trend-weiss":{"b":"vw/id-polo/vw-idpolo-trend-weiss.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-rot":{"b":"vw/id-polo/vw-idpolo-trend-rot.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-blau":{"b":"vw/id-polo/vw-idpolo-trend-blau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-schwarz":{"b":"vw/id-polo/vw-idpolo-trend-schwarz.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-grau":{"b":"vw/id-polo/vw-idpolo-trend-grau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-silber":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-gelb":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-foil":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend-foil_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-gti-weiss":{"b":"vw/id-polo/vw-idpolo-gti-weiss.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-rot":{"b":"vw/id-polo/vw-idpolo-gti-rot.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-blau":{"b":"vw/id-polo/vw-idpolo-gti-blau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-schwarz":{"b":"vw/id-polo/vw-idpolo-gti-schwarz.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-grau":{"b":"vw/id-polo/vw-idpolo-gti-grau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-silber":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-foil":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti-foil_m.png"}});</script>
 <script>
 {
-const VERSION='0.37.2';
+const VERSION='0.37.3';
 const KEY0='ohnetitel.autohandel.v1',SLOTK='autohandel.slot';
 const slotKey=n=>n===1?KEY0:KEY0+'.s'+n;
 let SLOT=1;try{SLOT=Math.min(3,Math.max(1,+localStorage.getItem(SLOTK)||1))}catch(e){}
@@ -1945,7 +1956,7 @@ SH.neg=id=>{
  body:`<div class="cs cs-${st}" style="--sc:${SC_.bg};--sct:${SC_.fg}"><div class="card csc"><div class="row"><div class="pic">${pic(l)}</div><div class="f1"><b>${l.year} ${l.b} ${l.m}</b><div class="mu xs">Listenpreis: ${eur(l.price)}</div></div><div style="text-align:right"><div class="mu xs">${n.deal?'Deal':'Aktuell'}</div><b style="font-size:18px">${eur(n.deal||n.ask)}</b></div></div></div>
  ${n.mood!=null?moodBox(n):''}
  <div class="msgs">${n.msgs.map(m=>`<div class="bub ${m.f==='me'?'me':m.f==='s'?'sys':'th'}">${esc(m.x)}${m.a?`<br><span class="am">${eur(m.a)}</span>`:''}</div>`).join('')}</div></div>`,bottom:1,
- foot:n.deal?`<button class="btn p full" data-a="pickup" data-x="${l.id}">Zum Kauf · ${eur(n.deal)}</button>`:n.dead?`<button class="btn o full" data-a="close">Schließen</button>`:`<div style="width:100%"><div class="row" style="margin-bottom:8px"><input id="bid" class="ipt f1" type="text" inputmode="numeric" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="send" name="gebot-betrag" data-form-type="other" data-lpignore="true" placeholder="z. B. ${num(r100(n.ask*.93))}"><button class="btn p" data-a="bid" data-x="${l.id}">Bieten</button></div>${l.reg&&l.accident&&!n.accUsed?`<button class="btn s r full" style="margin-bottom:8px" data-a="negacc" data-x="${l.id}">🚨 Unfallschaden ansprechen${l.claim?' (er hat „unfallfrei“ angegeben)':''}</button>`:''}${l.est?`<button class="btn s ${U.negArg?'v':'o'} full" style="margin-bottom:8px" data-a="negarg" data-x="${l.id}">${U.negArg?'☑':'☐'} Mit Marktwert argumentieren (≈ ${eur(estOf(l))})</button>`:''}<button class="btn g full" data-a="acceptask" data-x="${l.id}">${eur(n.ask)} akzeptieren</button></div>`};
+ foot:n.deal?`<button class="btn p full" data-a="pickup" data-x="${l.id}">Zum Kauf · ${eur(n.deal)}</button>`:n.dead?`<button class="btn o full" data-a="close">Schließen</button>`:`<div style="width:100%">${kpBox('bid',l.id,r100(n.ask*.93),[[.97,'−3 %'],[.93,'−7 %'],[.88,'−12 %']].map(([f,t])=>[r100(n.ask*f),t]),'Bieten')}${l.reg&&l.accident&&!n.accUsed?`<button class="btn s r full" style="margin-bottom:8px" data-a="negacc" data-x="${l.id}">🚨 Unfallschaden ansprechen${l.claim?' (er hat „unfallfrei“ angegeben)':''}</button>`:''}${l.est?`<button class="btn s ${U.negArg?'v':'o'} full" style="margin-bottom:8px" data-a="negarg" data-x="${l.id}">${U.negArg?'☑':'☐'} Mit Marktwert argumentieren (≈ ${eur(estOf(l))})</button>`:''}<button class="btn g full" data-a="acceptask" data-x="${l.id}">${eur(n.ask)} akzeptieren</button></div>`};
 };
 SH.fb=id=>{
  const v=S.pv.find(x=>x.id===id);if(!v)return null;const L=v.fb||[],f=U.fbf||'all';
@@ -2047,7 +2058,7 @@ SH.chat=id=>{
  body:`${c?`<div class="card" style="background:var(--acd);border:1px solid var(--ln)"><div class="row"><div class="pic">${pic(c)}</div><div class="f1"><b>${c.year} ${c.b} ${c.m}</b><div class="mu xs">Inseriert: ${eur(c.listed||0)} · investiert ${eur(c.buy+c.costs)}</div></div><div style="text-align:right"><div class="mu xs">Angebot</div><b style="font-size:18px">${eur(ch.offer)}</b></div></div></div>`:''}
  ${ch.open&&ch.mood!=null?moodBox(ch,1):''}
  <div class="msgs">${ch.msgs.map(m=>`<div class="bub ${m.f==='me'?'me':m.f==='s'?'sys':'th'}">${esc(m.x)}${m.a?`<br><span class="am">${eur(m.a)}</span>`:''}</div>`).join('')}</div>`,bottom:1,
- foot:ch.open&&c?`<div style="width:100%"><div class="row" style="margin-bottom:8px"><input id="bid" class="ipt f1" type="text" inputmode="numeric" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="send" name="gebot-betrag" data-form-type="other" data-lpignore="true" placeholder="Gegenangebot, z. B. ${num(c.listed)}"><button class="btn p" data-a="counter" data-x="${ch.id}">Senden</button></div><div class="row"><button class="btn r" data-a="decline" data-x="${ch.id}">Ablehnen</button><button class="btn g f1" data-a="acceptoffer" data-x="${ch.id}">${eur(ch.offer)} akzeptieren</button></div></div>`:`<button class="btn o full" data-a="close">Schließen</button>`};
+ foot:ch.open&&c?`<div style="width:100%">${kpBox('counter',ch.id,c.listed,[[c.listed,'Inseratspreis'],[r100((c.listed+ch.offer)/2),'Mitte'],[r100(c.listed*.97),'−3 %']],'Senden')}<div class="row"><button class="btn r" data-a="decline" data-x="${ch.id}">Ablehnen</button><button class="btn g f1" data-a="acceptoffer" data-x="${ch.id}">${eur(ch.offer)} akzeptieren</button></div></div>`:`<button class="btn o full" data-a="close">Schließen</button>`};
 };
 SH.stock=sym=>{
  const k=STK.find(x=>x.s===sym),s=S.stocks[sym];const h=s.h.slice(-30);const mn=Math.min(...h),mx=Math.max(...h);
@@ -2349,7 +2360,14 @@ A.negacc=id=>{const l=S.listings.find(x=>x.id===id);const n=l&&l.neg;if(!n||n.de
  n.mood=clamp(n.mood+(lied?(ego?18:-4):(ego?12:4)),0,100);
  n.msgs.push({f:'t',x:(lied?(ego?'Der Unfall war nur eine Kleinigkeit … na gut, {a}.':pick(['Äh … okay, erwischt. Sagen wir {a}.','Das wusste ich ehrlich gesagt nicht mehr so genau. {a}, in Ordnung?','Hm, da hast du recht. Ich komme dir entgegen: {a}.'])):(ego?'Der Schaden ist professionell repariert und im Preis schon drin. Höchstens {a}.':pick(['Der Schaden ist längst repariert, aber gut – {a}.','Stimmt schon. Ich gehe auf {a} runter.']))).replace('{a}',eur(n.ask)),a:n.ask});
  if(old>n.ask)goal('negotiate');S.stress=clamp(S.stress+1,0,100);done()};
-A.bid=id=>{
+function kpBox(act,id,ph,quick,lbl){const v=U.bidv||'',open=U.kp===act;return `<input id="bid" type="hidden" value="${v}"><div class="kpq">${quick.map(([a,t])=>`<button data-a="kpset" data-x="${a}"><b>${eur(a)}</b><span>${t}</span></button>`).join('')}</div>
+ <div class="row" style="margin:8px 0"><button class="kpf f1${open?' on':''}" data-a="kpo" data-x="${act}">${v?`<b>${num(+v)} €</b>`:`<span class="mu">z. B. ${num(ph)} €</span>`}<i></i></button><button class="btn p" data-a="${act}" data-x="${id}" ${v?'':'disabled'}>${lbl}</button></div>
+ ${open?`<div class="kp">${['1','2','3','del','4','5','6','clr','7','8','9','00','0','000'].map(k=>`<button data-a="kpd" data-x="${k}" class="${k==='0'||k==='000'?'w2':''}${k==='del'||k==='clr'?' fn':''}">${k==='del'?'⌫':k==='clr'?'C':k}</button>`).join('')}</div>`:''}`}
+A.kpo=a=>{U.kp=U.kp===a?null:a;renderSheet()};
+A.kpset=x=>{U.bidv=String(Math.round(+x));U.kp=null;renderSheet()};
+A.kpd=k=>{let v=U.bidv||'';if(k==='del')v=v.slice(0,-1);else if(k==='clr')v='';else v=(v+k).replace(/^0+/,'').slice(0,8);U.bidv=v;renderSheet()};
+{const _neg=SH.neg;SH.neg=id=>{if(U._negId!==id){U._negId=id;U.bidv='';U.kp=null}return _neg(id)}}
+A.bid=id=>{setTimeout(()=>{U.bidv='';U.kp=null;if(U.sheet)renderSheet()},0);
  const l=S.listings.find(x=>x.id===id);const n=l&&l.neg;if(!n||n.deal||n.dead)return;
  const o=parseInt(($('#bid').value||'').replace(/\D/g,''),10);if(!o){toast('Gib einen Betrag ein.');return}
  const P=PERS[n.pers||'fair'],est=l.est?estOf(l):0,arg=U.negArg&&est>0;
@@ -2425,7 +2443,7 @@ A.unlist=id=>{const c=S.cars.find(x=>x.id===id);if(!c)return;c.listed=0;S.chats.
 A.dealer=id=>{const c=S.cars.find(x=>x.id===id);if(!c)return;const p=r50(value(c,true)*.72);sell(c,p,null);closeSheet();done()};
 A.ph=x=>{U.phTab=x;render()};
 A.chat=id=>openSheet('chat',id);
-A.counter=id=>{
+A.counter=id=>{setTimeout(()=>{U.bidv='';U.kp=null;if(U.sheet)renderSheet()},0);
  const ch=S.chats.find(x=>x.id===id);const c=ch&&S.cars.find(x=>x.id===ch.car);if(!ch||!ch.open||!c)return;
  const x=parseInt(($('#bid').value||'').replace(/\D/g,''),10);if(!x){toast('Gib einen Betrag ein.');return}
  ch.msgs.push({f:'me',x:`Ich kann ihn dir für ${eur(x)} geben.`,a:x});S.stress=clamp(S.stress+1,0,100);
