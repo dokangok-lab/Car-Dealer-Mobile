@@ -1,7 +1,7 @@
 // Offline-Cache. Bei jedem Update VERSION erhöhen.
 // Alles, was das Spiel braucht, wird beim Installieren lokal gespeichert – danach läuft es komplett ohne Internet.
-const VERSION = 'autohaendler-0.40.4';
-const FILES = ['./', './index.html', './bilder.js', './manrope.ttf', './figtree.ttf', './f-inter.ttf', './f-nunito.ttf', './f-jbmono.ttf', './f-source.ttf', './manifest.webmanifest', './favicon.svg', './logo.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png', './icon-180.png', './icon-1024.png', './icon-any-192.png', './icon-any-512.png'];
+const VERSION = 'autohaendler-0.41.0';
+const FILES = ['./', './index.html', './bilder.js', './manrope.ttf', './figtree.ttf', './f-inter.ttf', './f-nunito.ttf', './f-jbmono.ttf', './f-source.ttf', './f-mont.ttf', './f-gelasio.ttf', './f-dmsans.ttf', './f-anton.ttf', './f-opensans.ttf', './f-roboto.ttf', './manifest.webmanifest', './favicon.svg', './logo.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png', './icon-180.png', './icon-1024.png', './icon-any-192.png', './icon-any-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));

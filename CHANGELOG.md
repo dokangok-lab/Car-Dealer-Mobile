@@ -1,5 +1,9 @@
 # Changelog – Autohändler
 
+## 0.41.0
+- **Konfigurator im Stil der jeweiligen Marke.** Jede der 27 Marken hat jetzt im Hersteller-Portal ein eigenes Design mit eigener Schrift, Farben, Button- und Kartenform – angelehnt an den Online-Auftritt des Herstellers (z. B. Audi schwarz-weiß und eckig, BMW mit blauen Buttons, Citroën rund mit Rot, Alfa Romeo, Cadillac und DS dunkel mit Großbuchstaben, Chevrolet mit Gold und schmaler Titelschrift). Der Titel zeigt jetzt „<Marke> · Konfigurator“. Wechselt man im ersten Schritt die Marke, wechselt das Design mit.
+- Neue Schriften (SIL Open Font License, auf deutsche Zeichen verkleinert): Montserrat, Gelasio, DM Sans, Anton, Open Sans, Roboto. Lizenztexte in `FONTS-OFL.txt`.
+
 ## 0.40.4
 - **Fix: Flackern beim Start.** Fertig eingefärbte Fahrzeugfotos haben bisher jedes Mal das ganze Spiel neu gezeichnet (inkl. Einblend-Animation). Mit den vielen neuen Marken flackerte es dadurch einige Sekunden. Jetzt wird nur noch das jeweilige Bild ausgetauscht.
 
