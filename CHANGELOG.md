@@ -1,5 +1,16 @@
 # Changelog – Autohändler
 
+## 0.43.0
+- **Hersteller-Verträge nach echtem Vorbild** (statt pauschal „Kooperation 20.000 € / 10–15 %“). Pro Marke zwei Wege:
+  - **Händlervertrag:** Grundmarge auf jeden Neuwagen + Jahresbonus bei erreichtem Absatzziel (E-Autos weniger Bonus). Eintrittsgebühr + Umbau nach Marken-CI, Bonitätsprüfung (Vermögen ≥ 2× Kosten), passender Standort. Ziel verfehlt → kein Bonus; zweimal hintereinander → Kündigung.
+    - Volumenmarken 6 % + 4 % (E +2 %), Ziel 12/Jahr, 10.000 € + 40.000 €
+    - Premium (Audi, BMW, Volvo, Alfa Romeo, DS, MINI, Cadillac) 7 % + 5 %, Ziel 20, nur Premium-Showroom, 25.000 € + 120.000 €
+    - Mercedes-Benz Agenturmodell 6,5 % fest · Porsche 8 % + 6 % · Dacia 5 % + 3 % · BYD als Neueinsteiger 8 % + 4 % ohne Eintrittsgebühr
+  - **Großkundenvertrag:** keine Gebühr, ab 15 Fahrzeugen und 5 Mitarbeitern, Mindestabnahme 5/Jahr. Mengenstaffel nach Abnahme der letzten 12 Monate: 5–9 → 4 %, 10–19 → 5 %, 20–49 → 6 %, 50–99 → 7 %, 100–199 → 8 %, 200–299 → 9 %, ab 300 → 10 %. Beim VW-Konzern gilt ein Vertrag für VW, VW Nutzfahrzeuge, Audi, Škoda und SEAT. 6 Monate Haltefrist – früher verkauft = Nachlass zurückzahlen.
+  - Alte Kooperationen werden automatisch zu Händlerverträgen.
+- **Nachrüsten ohne eigene Werkstatt:** LED-Birnen, Nachbau-Radio, Ambientelicht (einfach/erweitert), Rückfahrkamera und Einparkhilfe als Nachrüstsatz kannst du selbst einbauen – dauert 2,5× so lange und kostet mehr Energie. Originalteile mit Codierung, Scheinwerfer und Anhängerkupplung brauchen weiter die Werkstatt.
+- **Realismus:** Nachrüstungen laufen jetzt in echter Zeit über die Werkstatt-Warteschlange (vorher sofort fertig).
+
 ## 0.42.0
 - **Fix Realismus: Werkstattzeiten minutengenau.** Arbeiten starten jetzt zur echten aktuellen Uhrzeit statt zur abgerundeten vollen Stunde, und die Dauer ist nicht mehr auf ganze Stunden gerundet (z. B. Start 11:44 → fertig 13:08 statt 14:00). Gilt auch für Kundenaufträge; fertig wird sofort gemeldet, nicht erst zur nächsten vollen Stunde.
 - **Neu: Erfahrung mit Marken und Modellen.** Jede abgeschlossene Reparatur (und jeder Check, halb) zählt als Erfahrung für das Modell und die Marke.
