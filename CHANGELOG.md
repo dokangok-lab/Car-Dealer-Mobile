@@ -1,5 +1,15 @@
 # Changelog – Autohändler
 
+## 0.40.0
+- **Fix:** Der Knopf „Händler-Sofortankauf“ im Verkauf-Tab hat gestohlene Autos bisher ohne jede Prüfung angekauft. Jetzt prüft der Händler die FIN (Polizei in ca. 80–95 % der Fälle) und fragt bei heißer Ware einmal nach. Der doppelte zweite Händler-Knopf ist weg.
+- **Auffälligkeit verringern:**
+  - Folierung oder Lackierung in eine andere Farbe: Das Auto passt nicht mehr zur Fahndungsbeschreibung, das tägliche Polizei-Risiko sinkt.
+  - Felgen tauschen: genauso, nur schwächer.
+  - Beides erzeugt einen *Widerspruch zu den Herstellerdaten* – wer die FIN prüft, wird eher misstrauisch.
+  - Neu: **„Online-Modul stilllegen“** (250 €, 4 h) für vernetzte Autos: keine Herstellerortung mehr, aber riskant – in ca. 22 % der Fälle kennt die Polizei den Standort schon, Notruf und Online-Dienste sind danach dauerhaft tot und jede FIN-Prüfung wird verdächtiger. Ein versteckter Tracker bleibt unberührt.
+- Die Spurenrisiko-Karte steht jetzt im **Info-Tab** des Autos (im Service-Tab nur noch eine kurze Zeile) und zeigt die Mindest-Wahrscheinlichkeiten für FIN-Prüfung und Händler-Polizei.
+- Der Hinweis zu Diebstahl & Sicherheit steht jetzt **unten im Menü** beim Info-Bereich („Über das Spiel“).
+
 ## 0.39.0
 - **Gestohlene Autos sind kaum noch loszuwerden.** Jedes Darkweb-Auto hat ein Spurenprofil: Fahrgestellnummer (immer gespeichert), Online-Dienste/Herstellerortung, Fernabschaltung, Remote-/Keyless-Schlüssel, versteckter GPS-Tracker (nie sichtbar), auffällige Farbe und Felgen. Anzeige „Spurenrisiko niedrig/mittel/hoch“ im Darkweb und eine Karte „🚨 Spurenrisiko“ im Fahrzeugblatt.
   - Polizei-Risiko pro Tag steigt mit den Spuren; ein versteckter Tracker kann die Polizei in den ersten Tagen direkt zum Hof führen, vernetzte Autos werden vom Hersteller geortet.
