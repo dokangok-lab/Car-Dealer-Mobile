@@ -1,5 +1,9 @@
 # Changelog – Autohändler
 
+## 0.37.2
+- **Tastatur verdeckt den Chat nicht mehr:** Öffnet sich die Tastatur (z. B. beim Bieten), rutscht das Fenster komplett darüber – Nachrichten, Eingabefeld und Knöpfe bleiben sichtbar, der Chat springt ans Ende.
+- Eingabefelder (Gebot, Preis, Firmenname …) bieten keine Passwort-/„IDs und Passwörter“-Vorschläge mehr an.
+
 ## 0.37.1
 - **Icons überarbeitet:** professionelles Icon-Set Lucide (64 Icons, ISC-Lizenz) statt selbst gezeichneter Linien – sauberer und einheitlicher.
 - **Verkaufs-Chats im Stil der jeweiligen Börse:** Logo und Farbleiste der Seite oben, Verkäufer-Avatar, eigene Schrift und Farben je Seite – fahrzeugbörse (Gelb, Inter), mobilkauf (Orange, Source Sans), eBuy (Türkis, runde Blasen, Nunito), Holland (Blau, Inter), Import (Lila, Figtree), darkweb (Terminal-Look in Grün, JetBrains Mono).
