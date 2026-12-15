@@ -1,5 +1,13 @@
 # Changelog – Autohändler
 
+## 0.39.0
+- **Gestohlene Autos sind kaum noch loszuwerden.** Jedes Darkweb-Auto hat ein Spurenprofil: Fahrgestellnummer (immer gespeichert), Online-Dienste/Herstellerortung, Fernabschaltung, Remote-/Keyless-Schlüssel, versteckter GPS-Tracker (nie sichtbar), auffällige Farbe und Felgen. Anzeige „Spurenrisiko niedrig/mittel/hoch“ im Darkweb und eine Karte „🚨 Spurenrisiko“ im Fahrzeugblatt.
+  - Polizei-Risiko pro Tag steigt mit den Spuren; ein versteckter Tracker kann die Polizei in den ersten Tagen direkt zum Hof führen, vernetzte Autos werden vom Hersteller geortet.
+  - Fernabschaltung: Manche Autos werden nach der Ankunft aus der Ferne stillgelegt (springen nicht an, keine Werkstatt kann das beheben).
+  - Verkauf an Privat: Käufer prüfen je nach Spuren die FIN (bis 92 % Ermittlungsrisiko).
+  - Neu: **„An Händler verkaufen (sofort)“** für alle Autos (ca. 70 % vom Wert). Bei gestohlenen Autos prüft der Händler die FIN – in rund 85–90 % der Fälle ruft er die Polizei.
+- **Hinweis in den Einstellungen:** Alle Infos zu Diebstahl, Ortung usw. sind stark vereinfacht und stammen aus allgemein zugänglichen Internetquellen – zum Schutz des eigenen Autos bitte selbst bei Polizei, ADAC, Versicherung oder Hersteller informieren.
+
 ## 0.38.0
 - **10 Designs zur Auswahl** unter Menü → 🎨 Design (mit Vorschau-Kacheln), jeweils mit eigenen Farben, Hintergrund und teils eigener Schrift und Form:
   Showroom (Graphit & Gold, Standard) · Neon Limette (das Original) · Werkstatt (Carbon, Signal-Orange, kantig, Warnstreifen) · Rennsport (Rennrot, kursiv, Rennstreifen) · Ozean (Tiefblau & Türkis) · Retro 80er (Lila/Pink/Türkis mit Neon-Gitter) · Klar (neutral, iOS-Blau, ohne Effekte) · Elektro (Schwarzgrün & Strom-Grün) · Bordeaux (Weinrot & Roségold) · Schwarz-Weiß (minimal).
