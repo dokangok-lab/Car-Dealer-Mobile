@@ -1,5 +1,8 @@
 # Changelog – Autohändler
 
+## 0.43.1
+- **Fix:** Wird ein Auto verkauft (oder beschlagnahmt), während es durchgecheckt wird, endet der Check sofort – er lief bisher weiter, inklusive Countdown und Push-Benachrichtigung.
+
 ## 0.43.0
 - **Hersteller-Verträge nach echtem Vorbild** (statt pauschal „Kooperation 20.000 € / 10–15 %“). Pro Marke zwei Wege:
   - **Händlervertrag:** Grundmarge auf jeden Neuwagen + Jahresbonus bei erreichtem Absatzziel (E-Autos weniger Bonus). Eintrittsgebühr + Umbau nach Marken-CI, Bonitätsprüfung (Vermögen ≥ 2× Kosten), passender Standort. Ziel verfehlt → kein Bonus; zweimal hintereinander → Kündigung.

@@ -516,7 +516,7 @@ try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',ap)}cat
 <script>Object.assign(window.PSET,{"vw-id-polo":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png"},"vw-idpolo-trend-weiss":{"b":"vw/id-polo/vw-idpolo-trend-weiss.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-rot":{"b":"vw/id-polo/vw-idpolo-trend-rot.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-blau":{"b":"vw/id-polo/vw-idpolo-trend-blau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-schwarz":{"b":"vw/id-polo/vw-idpolo-trend-schwarz.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-grau":{"b":"vw/id-polo/vw-idpolo-trend-grau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-silber":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-gelb":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-foil":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend-foil_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-gti-weiss":{"b":"vw/id-polo/vw-idpolo-gti-weiss.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-rot":{"b":"vw/id-polo/vw-idpolo-gti-rot.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-blau":{"b":"vw/id-polo/vw-idpolo-gti-blau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-schwarz":{"b":"vw/id-polo/vw-idpolo-gti-schwarz.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-grau":{"b":"vw/id-polo/vw-idpolo-gti-grau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-silber":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-foil":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti-foil_m.png"}});</script>
 <script>
 {
-const VERSION='0.43.0';
+const VERSION='0.43.1';
 const KEY0='ohnetitel.autohandel.v1',SLOTK='autohandel.slot';
 const slotKey=n=>n===1?KEY0:KEY0+'.s'+n;
 let SLOT=1;try{SLOT=Math.min(3,Math.max(1,+localStorage.getItem(SLOTK)||1))}catch(e){}
@@ -2655,7 +2655,7 @@ A.research=id=>{
 };
 function resTick(){if(!S||!S.res||!S.res.length)return 0;const now=Date.now();let k=0;for(const r of S.res){if(r.done||now<r.end)continue;r.done=1;k++;const l=resFind(r.id);if(!l){r.gone=1;note(`🔍 Recherche ${r.n}: Das Inserat ist nicht mehr da.`,'r');continue}resApply(l);r.v=estOf(l);note(`🔍 Recherche fertig: ${r.n} ≈ ${eur(r.v)}`,'g')}
  document.querySelectorAll('.rescd').forEach(e=>{e.textContent=mmss(+e.dataset.end-now)});document.querySelectorAll('.resbar').forEach(e=>{const d=+e.dataset.dur,en=+e.dataset.end;e.style.width=Math.min(100,Math.max(0,100-(en-now)/d*100))+'%'});return k}
-function chkBox(){const R=(S.chk||[]).filter(j=>!j.seen&&!j.gone);if(!isRT()||!R.length)return '';const now=Date.now();
+function chkBox(){const R=(S.chk||[]).filter(j=>!j.seen&&!j.gone&&S.cars.some(c=>c.id===j.id));if(!isRT()||!R.length)return '';const now=Date.now();
  return `<div class="card" style="padding:12px 14px;margin:0 0 12px"><b>🔎 Fahrzeugchecks</b>${R.map(j=>`<div data-a="check" data-x="${j.id}" style="margin-top:8px;cursor:pointer"><div class="row sp sm"><span style="min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(j.n)}</span><b class="${j.done?'gr':'ac'}" style="white-space:nowrap">${j.done?'✓ Befund da':`<span class="chkcd" data-end="${j.end}">${mmss(j.end-now)}</span>`}</b></div>${j.done?'':`<div class="bar" style="margin-top:4px"><b class="chkbar" data-end="${j.end}" data-dur="${j.dur}" style="width:${Math.min(100,Math.max(0,100-(j.end-now)/j.dur*100))}%"></b></div>`}</div>`).join('')}</div>`}
 function resBox(){const R=S.res||[];if(!R.length)return '';const now=Date.now(),run=resRun().length;
  return `<div class="card" style="padding:12px 14px;margin:0 0 12px"><div class="row sp"><b>🔍 Marktforschung${run?` · ${run} läuft`:''}</b>${R.some(r=>r.done)?'<button class="btn s" style="min-height:30px;padding:4px 10px;font-size:12px" data-a="resclr">Fertige ausblenden</button>':''}</div>
@@ -2736,14 +2736,14 @@ A.check=id=>{const c=S.cars.find(x=>x.id===id);if(!c)return;
   S.chk.push({id,n:c.b+' '+c.m,start:now,end:now+mins*60e3,dur:mins*60e3});U.chk={id,rt:1,step:0};
   toast(`🔎 Check gestartet – dauert ${mins} Min. Läuft im Hintergrund weiter.`,'g');done();openSheet('chk');return}
  if(!busy(1,1,4))return;const v0=value(c,true),hid=c.defects.filter(d=>!d.k).map(d=>d.n);const n=checkCar(c);U.chk={id,step:0,n,hid,dv:Math.round(value(c,true)-v0)};done();openSheet('chk');chkStep()};
-const chkRun=()=>(S.chk||[]).filter(j=>!j.done);
+const chkRun=()=>(S.chk||[]).filter(j=>!j.done&&S.cars.some(c=>c.id===j.id));
 const chkJob=id=>(S.chk||[]).find(j=>j.id===id&&!j.seen);
 function chkMin(c){const age=Math.max(0,curYear()-c.year),km=c.km||0,y=c.year;
  const ecu=y>=2018?10:y>=2012?7:y>=2005?4:1;const ev=/Elektro|Hybrid/.test(c.fuel||'')?4:0;
  let m=20+Math.min(15,age*.7)+Math.min(12,km/25000)+ecu+ev;if(staffOf('me').length)m*=.85;{const f=xpT(c);m*=f>1?1.05:1-(1-f)*.5}return Math.round(Math.max(20,Math.min(60,m)))}
 const chkWhy=c=>{const y=c.year;return `${Math.max(0,curYear()-y)} J. alt · ${Math.round((c.km||0)/1000)} Tsd. km · Elektronik: ${y>=2018?'viele Steuergeräte':y>=2012?'mittel':y>=2005?'wenig':'kaum'}`};
 const chkCap=()=>1+staffOf('me').length;
-function chkTick(){if(!S||!S.chk||!S.chk.length)return 0;const now=Date.now();let k=0;
+function chkTick(){if(!S||!S.chk||!S.chk.length)return 0;const now=Date.now();let k=0;{const n0=S.chk.length;S.chk=S.chk.filter(j=>S.cars.some(c=>c.id===j.id&&!['verkauft','beschlagnahmt'].includes(c.status)));if(S.chk.length!==n0&&U.tab==='cars')k++}
  for(const j of S.chk){if(j.done||now<j.end)continue;j.done=1;k++;const c=S.cars.find(x=>x.id===j.id);
   if(!c){j.gone=1;note(`🔎 Check ${j.n}: Das Auto ist nicht mehr da.`,'r');continue}
   const v0=value(c,true),hid=c.defects.filter(d=>!d.k).map(d=>d.n);const n=checkCar(c);j.res={n,hid,dv:Math.round(value(c,true)-v0)};
