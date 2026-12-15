@@ -1,5 +1,10 @@
 # Changelog – Autohändler
 
+## 0.38.0
+- **10 Designs zur Auswahl** unter Menü → 🎨 Design (mit Vorschau-Kacheln), jeweils mit eigenen Farben, Hintergrund und teils eigener Schrift und Form:
+  Showroom (Graphit & Gold, Standard) · Neon Limette (das Original) · Werkstatt (Carbon, Signal-Orange, kantig, Warnstreifen) · Rennsport (Rennrot, kursiv, Rennstreifen) · Ozean (Tiefblau & Türkis) · Retro 80er (Lila/Pink/Türkis mit Neon-Gitter) · Klar (neutral, iOS-Blau, ohne Effekte) · Elektro (Schwarzgrün & Strom-Grün) · Bordeaux (Weinrot & Roségold) · Schwarz-Weiß (minimal).
+- Hell/Dunkel/OLED funktioniert weiter zusätzlich zum Design.
+
 ## 0.37.3
 - **Eigenes Zahlenfeld beim Bieten und bei Gegenangeboten:** Die Handy-Tastatur geht dafür gar nicht mehr auf – also keine „IDs und Passwörter“-Leiste und nichts wird verdeckt. Betrag ist immer sichtbar, dazu Schnellwahl (z. B. −3 % / −7 % / −12 % beim Kauf, Inseratspreis / Mitte / −3 % beim Verkauf). Knopf „Bieten“ erst aktiv, wenn ein Betrag drinsteht.
 
