@@ -1,5 +1,13 @@
 # Changelog – Autohändler
 
+## 0.42.0
+- **Fix Realismus: Werkstattzeiten minutengenau.** Arbeiten starten jetzt zur echten aktuellen Uhrzeit statt zur abgerundeten vollen Stunde, und die Dauer ist nicht mehr auf ganze Stunden gerundet (z. B. Start 11:44 → fertig 13:08 statt 14:00). Gilt auch für Kundenaufträge; fertig wird sofort gemeldet, nicht erst zur nächsten vollen Stunde.
+- **Neu: Erfahrung mit Marken und Modellen.** Jede abgeschlossene Reparatur (und jeder Check, halb) zählt als Erfahrung für das Modell und die Marke.
+  - Modell-Erfahrung: bis −30 % Zeit und bis −10 % Kosten; Marken-Erfahrung: zusätzlich bis −20 % Zeit, −5 % Kosten (insgesamt höchstens −40 % / −15 %).
+  - Ganz neue Marke: Reparaturen dauern ca. 15 % länger und kosten ca. 8 % mehr.
+  - Auch der Fahrzeugcheck im Realismus wird mit Erfahrung kürzer (Minimum bleibt 20 Min.).
+  - Anzeige „🎓 Erfahrung …“ über den Mängeln im Fahrzeugblatt; die Reparaturknöpfe zeigen Preis und Dauer schon mit Erfahrung.
+
 ## 0.41.1
 - **Realismus: Fahrzeugcheck dauert echte Zeit** – 20 bis 60 Minuten, je nach Alter, Kilometerstand und Elektronik (Baujahr ≈ Anzahl Steuergeräte, Elektro/Hybrid etwas länger). Mit Mechaniker etwas schneller.
   - Fortschritt mit Countdown im Check-Fenster; die sechs Prüfpunkte haken sich nach und nach ab. Fenster kann geschlossen werden, der Check läuft weiter.
