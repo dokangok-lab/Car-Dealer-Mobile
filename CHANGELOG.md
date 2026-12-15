@@ -1,5 +1,8 @@
 # Changelog – Autohändler
 
+## 0.40.4
+- **Fix: Flackern beim Start.** Fertig eingefärbte Fahrzeugfotos haben bisher jedes Mal das ganze Spiel neu gezeichnet (inkl. Einblend-Animation). Mit den vielen neuen Marken flackerte es dadurch einige Sekunden. Jetzt wird nur noch das jeweilige Bild ausgetauscht.
+
 ## 0.40.3
 - **Neue Marken: Citroën und DS** – 32 Modelle mit Foto, umlackierbar mit Felgenmaske:
   Xsara Picasso, C1 (P, B4), C-Zero, C3 (SC, SX, ë-C3 2024), C3 Picasso, C3 Aircross (2021, 2024), C4 (I, II, III), C4 X, C4 Cactus, C4 Aircross, C4 Picasso und Grand C4 Picasso, C5 Limousine und Tourer, C5 X, C5 Aircross (beide Generationen), C-Crosser, Nemo, Berlingo (B9 Kasten, K9, K9 Facelift, K9 Kasten), SpaceTourer sowie DS 4 Crossback und DS 5.
