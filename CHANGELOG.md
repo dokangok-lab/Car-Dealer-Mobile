@@ -1,5 +1,12 @@
 # Changelog – Autohändler
 
+## 0.40.1
+- **Neue Marke: Alfa Romeo** mit 8 Modellen (ohne Bodenschatten freigestellt), alle mit Foto, umlackierbar und mit Felgenmaske:
+  147 (937 Facelift, 2004–2010), 159 Limousine und 159 Sportwagon (939), Giulietta (940), Giulia (952), Stelvio (949), Tonale (965) und Junior (seit 2024) – jeweils mit Bauzeit, Motoren und Neupreis.
+- **Audi stark ausgebaut:** 52 neue Audi-Modelle/Generationen, dazu Fotos für A4 Avant B9, A6 Avant C7 und Q5 FY – alle umlackierbar mit Felgenmaske:
+  A1 (8X, GB, allstreet), A3 (8P, 8Y Sportback/Limousine, S3, RS 3), A4 (B6 Avant, B7, B8, B9 Limousine, allroad), A5 (F5, S5, B10 Limousine/Avant), A6 (C6, C7, C8 inkl. allroad, C9 inkl. allroad, A6 e-tron Sportback/Avant), A7 (4G, 4K), A8 (D5), e-tron & e-tron Sportback, e-tron GT, Q2, Q3 (8U, F3, 3. Generation + Sportback), Q4 e-tron (+ Sportback), Q5 (8R, GU + Sportback), Q6 e-tron (+ Sportback), Q7 (4L, 4M), Q8, Q8 e-tron (+ Sportback).
+- Bildnachweis um Audi und Alfa Romeo ergänzt.
+
 ## 0.40.0
 - **Fix:** Der Knopf „Händler-Sofortankauf“ im Verkauf-Tab hat gestohlene Autos bisher ohne jede Prüfung angekauft. Jetzt prüft der Händler die FIN (Polizei in ca. 80–95 % der Fälle) und fragt bei heißer Ware einmal nach. Der doppelte zweite Händler-Knopf ist weg.
 - **Auffälligkeit verringern:**
