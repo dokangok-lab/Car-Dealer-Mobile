@@ -1,5 +1,10 @@
 # Changelog – Autohändler
 
+## 0.37.1
+- **Icons überarbeitet:** professionelles Icon-Set Lucide (64 Icons, ISC-Lizenz) statt selbst gezeichneter Linien – sauberer und einheitlicher.
+- **Verkaufs-Chats im Stil der jeweiligen Börse:** Logo und Farbleiste der Seite oben, Verkäufer-Avatar, eigene Schrift und Farben je Seite – fahrzeugbörse (Gelb, Inter), mobilkauf (Orange, Source Sans), eBuy (Türkis, runde Blasen, Nunito), Holland (Blau, Inter), Import (Lila, Figtree), darkweb (Terminal-Look in Grün, JetBrains Mono).
+- **Hersteller-Knopf auf der Startseite** öffnet jetzt eine Übersicht aller Hersteller (Anzahl Modelle, Preis ab, Kooperation) statt direkt VW. Neue Marken erscheinen dort automatisch; Platz für „Weitere Marken“.
+
 ## 0.37.0
 - **Eigene Icons statt Emojis:** einheitliche, feine Linien-Icons in Gold (Kalender, Uhr, Stress, Energie, Ruf, Überschriften, Knöpfe, Meldungen …) – über 100 Emojis werden automatisch ersetzt.
 - **Startseite als Dashboard:** große Kontostand-Kachel mit Verlauf (Mini-Grafik, Veränderung seit gestern), Kacheln für Gewinn, Fahrzeuge, Anfragen und Ruf, Schnellzugriffe (Autobörse, Neuwagen, Aufträge, Firma). Der Kontostand-Verlauf wird ab jetzt täglich gespeichert.
