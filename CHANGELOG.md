@@ -1,5 +1,9 @@
 # Changelog – Autohändler
 
+## 0.40.3
+- **Neue Marken: Citroën und DS** – 32 Modelle mit Foto, umlackierbar mit Felgenmaske:
+  Xsara Picasso, C1 (P, B4), C-Zero, C3 (SC, SX, ë-C3 2024), C3 Picasso, C3 Aircross (2021, 2024), C4 (I, II, III), C4 X, C4 Cactus, C4 Aircross, C4 Picasso und Grand C4 Picasso, C5 Limousine und Tourer, C5 X, C5 Aircross (beide Generationen), C-Crosser, Nemo, Berlingo (B9 Kasten, K9, K9 Facelift, K9 Kasten), SpaceTourer sowie DS 4 Crossback und DS 5.
+
 ## 0.40.2
 - **BMW stark ausgebaut:** 53 neue Modelle/Generationen, dazu Fotos für 1er F20, 3er F30 und 5er G30 – alle umlackierbar mit Felgenmaske:
   1er (E87, F21, F40, F70), 2er (Active Tourer U06, Coupé F22/G42, Gran Coupé F74, Gran Tourer F46), 3er (E46 + Touring, E92, F31 vor/nach LCI, F34 GT, G20), M3 Touring, 4er (Gran Coupé F36, Coupé G22), i4, 5er (E39, E61, F10, F07 GT, G31 vor/nach LCI, G60, G61), 6er GT, 7er E65, i7, 8er Coupé, M8 Gran Coupé, X1 (E84, U11, M35i), X2 (F39, U10), X3 (F25 vor/nach LCI, G45, X3 M), X4 (G02 vor/nach LCI), X5 (E70, F15, G05, X5 M), X6 (F16, G06), X7, iX und iX3 (Neue Klasse).
