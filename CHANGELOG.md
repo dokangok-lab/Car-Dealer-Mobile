@@ -1,5 +1,12 @@
 # Changelog – Autohändler
 
+## 0.41.1
+- **Realismus: Fahrzeugcheck dauert echte Zeit** – 20 bis 60 Minuten, je nach Alter, Kilometerstand und Elektronik (Baujahr ≈ Anzahl Steuergeräte, Elektro/Hybrid etwas länger). Mit Mechaniker etwas schneller.
+  - Fortschritt mit Countdown im Check-Fenster; die sechs Prüfpunkte haken sich nach und nach ab. Fenster kann geschlossen werden, der Check läuft weiter.
+  - Übersicht „Fahrzeugchecks“ im Autos-Tab, Countdown auch am Knopf im Fahrzeugblatt, Push-Benachrichtigung wenn der Befund da ist.
+  - Ein Check gleichzeitig, pro Mechaniker ein weiterer. „Überspringen“ gibt es im Realismus nicht mehr.
+- Im normalen Modus bleibt es bei 1 Spielstunde.
+
 ## 0.41.0
 - **Konfigurator im Stil der jeweiligen Marke.** Jede der 27 Marken hat jetzt im Hersteller-Portal ein eigenes Design mit eigener Schrift, Farben, Button- und Kartenform – angelehnt an den Online-Auftritt des Herstellers (z. B. Audi schwarz-weiß und eckig, BMW mit blauen Buttons, Citroën rund mit Rot, Alfa Romeo, Cadillac und DS dunkel mit Großbuchstaben, Chevrolet mit Gold und schmaler Titelschrift). Der Titel zeigt jetzt „<Marke> · Konfigurator“. Wechselt man im ersten Schritt die Marke, wechselt das Design mit.
 - Neue Schriften (SIL Open Font License, auf deutsche Zeichen verkleinert): Montserrat, Gelasio, DM Sans, Anton, Open Sans, Roboto. Lizenztexte in `FONTS-OFL.txt`.
