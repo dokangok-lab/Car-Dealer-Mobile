@@ -1,5 +1,16 @@
 # Changelog – Autohändler
 
+## 0.44.0
+- **Werkstatt-Steuerung:** Tipp auf die Werkstatt-Karte im Autos-Tab (oder unter Arbeitszeiten) öffnet die neue Werkstatt-Übersicht.
+  - **In Arbeit:** jedes Auto mit Arbeit, wer daran arbeitet und wann es fertig ist. Laufende Arbeit kann an einen freien Mitarbeiter oder dich übergeben werden.
+  - **Wartet:** Reihenfolge mit ↑/↓ ändern und festlegen, wer das Auto übernimmt (Auto / Du / bestimmter Mechaniker).
+  - **Priorität:** „Wie eingereiht“, „Kunden zuerst“ oder „Eigene zuerst“.
+  - Jede Arbeit ist jetzt einem Mitarbeiter fest zugeordnet; „Auto“ nimmt zuerst einen freien Mechaniker, sonst dich.
+- **Überstunden** (0–4 h nach Ladenschluss, getrennt für dich und die Mechaniker): Arbeiten laufen nach Feierabend weiter – nur, solange wirklich etwas in Arbeit ist.
+  - Mechaniker: Stundenlohn + 25 % Zuschlag pro tatsächlich gearbeiteter Überstunde.
+  - Du: statt Erholung kostet jede Überstunde Energie und Stress – mehr als eine normale Stunde und mit jeder weiteren Stunde mehr.
+- **Gesamtdauer:** Bei mehreren eingereihten Reparaturen bzw. Aufbereitung bis Zielwert zeigt das Fahrzeugblatt jetzt die gesamte verbleibende Arbeitszeit, die voraussichtliche Fertigstellung (inkl. Öffnungszeiten und Überstunden) und die noch anfallenden Kosten.
+
 ## 0.43.3
 - **Neu in Einstellungen → Darstellung: „Konfigurator & Verkaufs-Chats“** – Wie App / Hell (Original) / Dunkel. Im Dunkelmodus werden alle Hersteller-Portale und Börsen-Chats augenschonend dunkel, Markenfarben, Schriften und Buttonformen bleiben erhalten (sehr dunkle Markenfarben wie VW-Navy werden hell, damit man sie sieht). Standard: „Wie App“ – ist das Spiel dunkel, sind es auch Konfigurator und Chats.
 

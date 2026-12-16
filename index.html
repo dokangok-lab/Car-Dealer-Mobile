@@ -26,6 +26,8 @@
 @font-face{font-family:BAnton;src:url(f-anton.ttf) format("truetype");font-weight:400;font-display:swap}
 @font-face{font-family:BOpen;src:url(f-opensans.ttf) format("truetype");font-weight:300 800;font-display:swap}
 @font-face{font-family:BRoboto;src:url(f-roboto.ttf) format("truetype");font-weight:100 900;font-display:swap}
+.chip.on{background:var(--acg);color:var(--acx);border-color:transparent}
+.chip:disabled{opacity:.4}
 </style>
 <style>
 /* VOICE: Händler-Alltag auf dem Handy – schnell, knapp, ein bisschen Neon
@@ -552,7 +554,7 @@ try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',ap)}cat
 <script>Object.assign(window.PSET,{"vw-id-polo":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png"},"vw-idpolo-trend-weiss":{"b":"vw/id-polo/vw-idpolo-trend-weiss.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-rot":{"b":"vw/id-polo/vw-idpolo-trend-rot.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-blau":{"b":"vw/id-polo/vw-idpolo-trend-blau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-schwarz":{"b":"vw/id-polo/vw-idpolo-trend-schwarz.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-grau":{"b":"vw/id-polo/vw-idpolo-trend-grau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-silber":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-gelb":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-foil":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend-foil_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-gti-weiss":{"b":"vw/id-polo/vw-idpolo-gti-weiss.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-rot":{"b":"vw/id-polo/vw-idpolo-gti-rot.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-blau":{"b":"vw/id-polo/vw-idpolo-gti-blau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-schwarz":{"b":"vw/id-polo/vw-idpolo-gti-schwarz.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-grau":{"b":"vw/id-polo/vw-idpolo-gti-grau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-silber":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-foil":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti-foil_m.png"}});</script>
 <script>
 {
-const VERSION='0.43.3';
+const VERSION='0.44.0';
 const KEY0='ohnetitel.autohandel.v1',SLOTK='autohandel.slot';
 const slotKey=n=>n===1?KEY0:KEY0+'.s'+n;
 let SLOT=1;try{SLOT=Math.min(3,Math.max(1,+localStorage.getItem(SLOTK)||1))}catch(e){}
@@ -1413,7 +1415,7 @@ const bestTxt=()=>`${sgn(S.stats.best)} Gewinn${S.stats.bestCar?` <span class="m
 const nextOpen=()=>{let t=S.t+1;while(!isOpen(t)&&t<S.t+24*8)t++;return t};
 const isOpen=(t=S.t)=>{const h=hour(t);return !(S.burn>t)&&!(S.off>t)&&h>=S.wh[0]&&h<S.wh[1]};
 const eta=u=>{let t=S.t,rem=u-S.t,g=0;if(rem<=0)return u;while(rem>1e-9&&g<24*60){const op=isOpen(t);if(op&&rem<1)return t+rem;t++;g++;if(op)rem--}return t};
-const etaC=c=>c.status==='werkstatt'?eta(c.until):c.until;const etaO=o=>eta(o.until);
+const etaC=c=>c.status==='werkstatt'?(c.job&&c.job.ws?etaW(c.until,c.job.w||'me'):eta(c.until)):c.until;const etaO=o=>etaW(o.until,oW(o)||'me');
 const dist=(a,b)=>{if(a===b)return ri(6,28);const[p,q]=CITIES[a]||FOREIGN[a],[r,s]=CITIES[b]||FOREIGN[b],R=6371,dl=(r-p)*Math.PI/180,dn=(s-q)*Math.PI/180;const x=Math.sin(dl/2)**2+Math.cos(p*Math.PI/180)*Math.cos(r*Math.PI/180)*Math.sin(dn/2)**2;return Math.round(2*R*Math.asin(Math.sqrt(x))*1.22)};
 function log(x,k){S.log.unshift({t:S.t,x,k:k||''});if(S.log.length>80)S.log.length=80}
 
@@ -1669,13 +1671,17 @@ function advance(h,sum){
 function flushEV(){const e=EV;EV=[];const show=e.slice(-3);show.forEach(([x,k])=>toast(x,k));if(e.length>3)toast(`… und ${e.length-3} weitere Ereignisse (Handy → Verlauf)`)}
 function tick(){
  S.t++;ledM();{const dd=Math.floor(S.t/24);if(S.mhD!==dd){S.mhD=dd;(S.mh=S.mh||[]).push(Math.round(S.money));if(S.mh.length>60)S.mh.shift()}}const h=hour(),open=isOpen();
- if(!open){for(const c of S.cars)if(c.status==='werkstatt'&&c.until>S.t&&!(c.job&&c.job.wait))c.until++;for(const o of S.orders)if(o.st==='work'&&!o.wait&&o.until>S.t)o.until++}
+ let meOT=0;const mOT=new Set();
+ for(const c of S.cars)if(c.status==='werkstatt'&&c.until>S.t&&!(c.job&&c.job.wait)){const w=(c.job&&c.job.ws&&c.job.w)||'me';if(!isOpenW(S.t,w))c.until++;else if(!open){if(w==='me')meOT=1;else mOT.add(w)}}
+ for(const o of S.orders)if(o.st==='work'&&!o.wait&&o.until>S.t){const w=oW(o)||'me';if(!isOpenW(S.t,w))o.until++;else if(!open){if(w==='me')meOT=1;else mOT.add(w)}}
+ if(mOT.size){let pay_=0;for(const id of mOT){const m=S.staff.find(x=>x.id===id);if(m)pay_+=Math.round((m.sal||2400)/160*1.25)}if(pay_){S.money-=pay_;book('Überstunden Mechaniker',-pay_);S.otPaid=(S.otPaid||0)+pay_}}
  if(open)ekTick();
  // Mensch
  if(S.burn>S.t){S.energy+=4;S.stress-=1.2}
  else if(S.off>S.t){S.energy+=5;S.stress-=.7}
  else if(open&&S.idle){S.energy+=3;S.stress-=1}
  else if(open){const f=Math.max(.4,1-.12*S.staff.length);S.stress+=(.45+.1*S.cars.filter(c=>c.listed).length)*f*(S.energy<25?1.8:1)*DF().st;S.energy-=2.5}
+ else if(meOT){const k=((hour()-S.wh[1]+24)%24)+1;S.energy-=4.5+.5*k;S.stress+=1.4+.4*k}
  else{S.energy+=5.5;S.stress-=1.7}
  S.energy=clamp(S.energy,0,100);S.stress=clamp(S.stress,0,100);
  if(S.stress>=100&&!(S.burn>S.t)){S.burn=S.t+48;S.stress=45;note('Burnout! Du fällst zwei Tage aus – der Laden bleibt zu.','r');log('Burnout – 2 Tage Zwangspause','r')}
@@ -2063,6 +2069,7 @@ function vHome(){
  <div class="card"><div class="row sp"><h2 style="margin:0">🕗 Arbeitszeiten</h2><span class="mu sm nowrap">${hh(S.wh[0])} – ${hh(S.wh[1])} · ${S.wh[1]-S.wh[0]} Std</span></div>
  <div class="grid2" style="margin-top:12px"><div><div class="mu xs" style="text-align:center;font-weight:800;margin-bottom:6px">START</div><div class="stepper"><button data-a="wh" data-x="0,-1">−</button><b>${hh(S.wh[0])}</b><button data-a="wh" data-x="0,1">+</button></div></div>
  <div><div class="mu xs" style="text-align:center;font-weight:800;margin-bottom:6px">ENDE</div><div class="stepper"><button data-a="wh" data-x="1,-1">−</button><b>${hh(S.wh[1])}</b><button data-a="wh" data-x="1,1">+</button></div></div></div>
+ <button class="btn s o full" style="margin-top:10px" data-a="wsopen">⏰ Überstunden & Werkstatt-Reihenfolge${OT().me||OT().mech?` · du +${OT().me} h, Mechaniker +${OT().mech} h`:''}</button>
  <p class="mu xs" style="text-align:center;margin:10px 0 0">Längere Öffnungszeiten bringen mehr Kunden – aber mehr Stress. Über Nacht erholst du dich. ${isOpen()?'<b class="gr">Jetzt geöffnet</b>':'<b class="mu">Jetzt geschlossen</b>'}</p></div>
  ${isRT()?`<div class="card"><h2>⏱ Realismus</h2><p class="sm" style="margin:0">Die Zeit läuft echt weiter – auch wenn die App zu ist. Tempo: <b>${rtLab(S.rt.m)}</b> (${(RTS.find(r=>r[0]===S.rt.m)||[,,''])[2]}).</p><p class="mu xs" style="margin:6px 0 0">Vorspulen gibt es hier nicht. Arbeiten kosten keine Spielzeit, Werkstatt, Lieferungen und Kunden laufen nach der Uhr.</p></div>`:`<div class="card"><h2>Zeit überspringen</h2><div class="grid3"><button class="btn w" data-a="skip" data-x="1">+1 Stunde</button><button class="btn w" data-a="skip" data-x="24">+1 Tag</button><button class="btn w" data-a="skip" data-x="168">+1 Woche</button></div>
  <button class="btn w full" style="margin-top:8px" data-a="skip" data-x="open">Bis Arbeitsbeginn (${hh(S.wh[0])})</button>
@@ -2104,17 +2111,33 @@ function statusTag(c){
  return `<span class="tag mu">Auf dem Hof</span>`;
 }
 /* ---------- Werkstatt-Kapazität: ich + Mechaniker ---------- */
+const OT=()=>S.ot||(S.ot={me:0,mech:0});
+const isOpenW=(t,w)=>{if(isOpen(t))return true;if(S.burn>t||S.off>t)return false;const o=OT()[w==='me'?'me':'mech'];if(!o)return false;const h=hour(t),e=S.wh[1]+o;return (h>=S.wh[1]&&h<e)||(e>24&&h<e-24)};
+const etaW=(u,w)=>{let t=S.t,rem=u-S.t,g=0;if(rem<=0)return u;while(rem>1e-9&&g<24*60){const op=isOpenW(t,w||'me');if(op&&rem<1)return t+rem;t++;g++;if(op)rem--}return t};
+const wName=w=>!w?'–':w==='me'?'Du':((S.staff.find(x=>x.id===w)||{}).name||'Mechaniker');
+const oW=o=>o.self?'me':o.w;
 function wsWorkers(){const meAvail=!(S.burn>S.t)&&!(S.off>S.t);const mech=staffOf('me');const onOrd=mech.filter(w=>S.orders.some(o=>o.st==='work'&&!o.self&&o.w===w.id));const so=S.orders.filter(o=>o.st==='work'&&o.self&&!o.wait).length;return {total:(meAvail?1:0)+mech.length,me:meAvail,mech:mech.length,ord:onOrd.length,so,free:(meAvail?1:0)+mech.length-onOrd.length-so}}
 const wsJobs=()=>S.cars.filter(c=>c.status==='werkstatt'&&c.job&&c.job.ws);
-function wsRun(){const W=wsWorkers(),J=wsJobs(),run=J.filter(c=>!c.job.wait).length;let free=W.free-run;
- const Q=J.filter(c=>c.job.wait).map(c=>({c,qt:c.job.qt})).concat(S.orders.filter(o=>o.st==='work'&&o.self&&o.wait).map(o=>({o,qt:o.qt}))).sort((a,b)=>a.qt-b.qt);let started=0;
- for(const q of Q){if(free<=0)break;free--;started++;
-  if(q.c){const c=q.c;c.job.wait=false;c.until=isRT()?nowG()+rtDur(c.job.h):S.t+c.job.h;if(c.job.qt<S.t)note(`🔧 Freier Platz: Arbeit am ${c.b} ${c.m} beginnt`,'g')}
-  else{const o=q.o;o.wait=false;o.until=isRT()?nowG()+rtDur(o.h):S.t+o.h;if(o.qt<S.t)note(`🔧 Kundenauftrag startet jetzt: ${o.job} (${o.car.b} ${o.car.m})`,'g')}}
+function wsFree(){const meAvail=!(S.burn>S.t)&&!(S.off>S.t),busy=new Set();for(const c of wsJobs())if(!c.job.wait&&c.job.w)busy.add(c.job.w);for(const o of S.orders)if(o.st==='work'&&!o.wait){const w=oW(o);if(w)busy.add(w)}
+ const L=[];if(meAvail&&!busy.has('me'))L.push('me');for(const m of staffOf('me'))if(!busy.has(m.id))L.push(m.id);return L}
+function wsQ(){const J=wsJobs(),mode=S.wsp||'fifo';const Q=J.filter(c=>c.job.wait).map(c=>({c,qt:c.job.qt,pr:c.job.pr})).concat(S.orders.filter(o=>o.st==='work'&&o.self&&o.wait).map(o=>({o,qt:o.qt,pr:o.pr})));
+ const g=q=>mode==='ord'?(q.o?0:1):mode==='own'?(q.c?0:1):0;return Q.sort((a,b)=>g(a)-g(b)||((a.pr??a.qt)-(b.pr??b.qt)))}
+function wsRun(){let F=wsFree();for(const c of wsJobs())if(!c.job.wait&&!c.job.w){const m=F.find(x=>x!=='me')||F[0];if(m){c.job.w=m;F=F.filter(x=>x!==m)}else c.job.w='me'}
+ let started=0;
+ for(const q of wsQ()){if(!F.length)break;
+  if(q.o){if(!F.includes('me'))continue;F=F.filter(x=>x!=='me');const o=q.o;o.wait=false;o.until=isRT()?nowG()+rtDur(o.h):S.t+o.h;started++;if(o.qt<S.t)note(`🔧 Kundenauftrag startet jetzt: ${o.job} (${o.car.b} ${o.car.m})`,'g');continue}
+  const c=q.c,pw=c.job.pw;let w=null;if(pw){if(F.includes(pw))w=pw;else continue}else w=F.find(x=>x!=='me')||F[0];if(!w)continue;F=F.filter(x=>x!==w);
+  c.job.wait=false;c.job.w=w;c.until=isRT()?nowG()+rtDur(c.job.h):S.t+c.job.h;started++;if(c.job.qt<S.t)note(`🔧 ${wName(w)} ${w==='me'?'beginnst':'beginnt'} am ${c.b} ${c.m}`,'g')}
  return started}
+const JN={rep:'Reparatur',clean:'Aufbereitung',kit:'Nachrüstung',tune:'Tuning',foil:'Folierung',rim:'Felgen',tuv:'TÜV-Vorbereitung',priv:'Scheibentönung',batc:'Akku-Tausch',bats:'Akku-Service',hbc:'Hybrid-Service',cut:'Online-Modul stilllegen',treg:'Zulassung'};
+const jobLbl=c=>{const j=c.job||{};return j.t==='rep'&&j.n?j.n:j.t==='kit'&&j.n?j.n:JN[j.t]||'Arbeit'};
+function jqTotal(c){let h=0,k=0;const j=c.job;if(c.status==='werkstatt'&&j&&j.ws)h+=j.wait?j.h:Math.max(0,c.until-nowG());
+ let cond=c.cond+(j&&j.t==='clean'?(j.g||0):0);const ab=staffOf('ab').length,l=lv('af'),avg=([6,8,10,12,14][l-1]+[10,13,16,19,22][l-1])/2+(ab?bestSk('ab'):0);
+ for(const q of c.jq||[]){if(q.k==='rep'){const d=c.defects.find(x=>x.n===q.n);if(d){const r=repHC(c,d);k+=r[0];h+=r[1]}}else if(q.k==='clean'){const cap=ab?98:95,to=Math.min(q.to||cond+avg,cap);let n=0;while(cond<to-.5&&n<20){cond+=avg;n++}if(!q.to)n=Math.max(1,n);h+=n*3;k+=n*(ab?40:90)}}
+ return {h,k,eta:etaW(nowG()+h,(j&&j.w)||'me')}}
 function wsQueue(c,h,job){c.status='werkstatt';c.job=Object.assign(job,{ws:1,h,wait:true,qt:S.t});c.until=S.t+99999;c.listed=0;wsRun();return !c.job.wait}
 function wsBox(){const W=wsWorkers(),J=wsJobs();if(!J.length&&!W.mech)return '';const run=J.filter(c=>!c.job.wait).length,wt=J.filter(c=>c.job.wait).length;
- return `<div class="card" style="padding:10px 14px"><div class="row sp"><b class="sm">🔧 Werkstatt</b><span class="tag ${wt?'or':run?'ac':'gr'}">${run}/${Math.max(0,W.free)} belegt${wt?` · ${wt} wartet`:''}</span></div><div class="mu xs" style="margin-top:4px">${W.me?'Du':'<s>Du</s> (nicht da)'}${W.mech?` + ${W.mech} Mechaniker`:''}${W.ord?` · ${W.ord} davon an Kundenaufträgen`:''}${W.so?` · du selbst an einem Kundenauftrag`:''} → ${Math.max(0,W.free)} Arbeitsplätze frei für eigene Autos</div></div>`}
+ return `<div class="card" style="padding:10px 14px;cursor:pointer" data-a="wsopen"><div class="row sp"><b class="sm">🔧 Werkstatt <span class="mu xs" style="font-weight:600">› Reihenfolge & Mitarbeiter</span></b><span class="tag ${wt?'or':run?'ac':'gr'}">${run}/${Math.max(0,W.free)} belegt${wt?` · ${wt} wartet`:''}</span></div><div class="mu xs" style="margin-top:4px">${W.me?'Du':'<s>Du</s> (nicht da)'}${W.mech?` + ${W.mech} Mechaniker`:''}${W.ord?` · ${W.ord} davon an Kundenaufträgen`:''}${W.so?` · du selbst an einem Kundenauftrag`:''} → ${Math.max(0,W.free)} Arbeitsplätze frei für eigene Autos${OT().me||OT().mech?` · ⏰ Überstunden: ${OT().me?'du +'+OT().me+' h':''}${OT().me&&OT().mech?', ':''}${OT().mech?'Mechaniker +'+OT().mech+' h':''}`:''}</div></div>`}
 function vCars(){
  const C=S.cars;
  return `<div class="row sp" style="margin-bottom:12px"><h2 style="margin:0">Deine Fahrzeuge</h2><span class="tag mu">${C.length} / ${cap()} Plätze</span></div>${wsBox()}${chkBox()}
@@ -2355,7 +2378,7 @@ SH.car=id=>{
  ${c.gk&&S.t<c.gk.until?`<p class="or xs" style="margin:0 0 8px">🚗 Großkunden-Fahrzeug: Haltefrist bis ${dstr(c.gk.until).split(' ')[0]} – Verkauf vorher kostet ${eur(c.gk.amt)} Nachzahlung.</p>`:''}<h3>🔧 Mängel</h3><p class="mu xs" style="margin:-4px 0 8px">🎓 ${xpLbl(c)}</p><div class="card">${c.checked?'':`<p class="mu sm" style="margin-top:0">Noch nicht durchgecheckt – es können versteckte Mängel drin sein.</p>${(()=>{const j=isRT()&&chkJob(c.id);return j?`<button class="btn full" data-a="check" data-x="${c.id}">${j.done?'🔎 Befund ansehen':`⏳ Check läuft · <span class="chkcd" data-end="${j.end}">${mmss(j.end-Date.now())}</span>`}</button>`:`<button class="btn full" ${busyC?'disabled':''} data-a="check" data-x="${c.id}">Durchchecken · ${isRT()?chkMin(c)+' Min.':'1 h'}</button>`})()}`}
  ${c.defects.filter(d=>d.k).map(d=>{const i=c.defects.indexOf(d);return `<div class="li"><div><b>${d.n}</b>${d.tv?'<div class="or xs">TÜV-relevant</div>':''}</div><div class="xs" style="margin-top:2px"><span class="gr">+3 % Zustand</span> · ${plusV(vDelta(c,k=>{k.defects.splice(i,1);k.cond=Math.min(98,k.cond+3)}))}</div>${c.job&&c.job.t==='rep'&&c.job.n===d.n?`<span class="tag or">${c.job.wait?'⏳ wartet':'🔧 in Arbeit'}</span>`:(c.jq||[]).some(q=>q.k==='rep'&&q.n===d.n)?'<span class="tag vi">⏳ eingereiht</span>':`<button class="btn s ${busyC?'o':'p'}" ${busyC&&c.status!=='werkstatt'?'disabled':''} data-a="repair" data-x="${c.id},${i}">${busyC?'➕ Einreihen':'Reparieren'} · ${eur(repHC(c,d)[0])} · ${hFmt(repHC(c,d)[1])}</button>`}</div>`}).join('')||(c.checked?'<p class="gr sm" style="margin:0">Keine bekannten Mängel ✓</p>':'')}
  ${c.defects.filter(d=>d.k).length>=2&&(c.status==='hof'||c.status==='werkstatt')?`<button class="btn s o full" style="margin-top:8px" data-a="repall" data-x="${c.id}">🔧 Alle Mängel nacheinander reparieren</button>`:''}
- ${(c.jq||[]).length?`<div class="card" style="margin:8px 0 0;padding:8px 12px;background:var(--c2)"><div class="row sp"><b class="xs">⏳ Warteschlange</b><button class="btn s o" data-a="jqclr" data-x="${c.id}">Leeren</button></div><div class="mu xs">${c.jq.map((q,k)=>`${k+1}. ${q.k==='rep'?esc(q.n):q.to?`Aufbereitung bis ${q.to} %`:'Aufbereitung'}`).join('<br>')}</div><div class="mu xs" style="margin-top:4px">Startet automatisch nacheinander, nur zu Öffnungszeiten · bezahlt wird jeweils beim Start.</div></div>`:''}</div>
+ ${(c.jq||[]).length?`<div class="card" style="margin:8px 0 0;padding:8px 12px;background:var(--c2)"><div class="xs" style="margin-bottom:4px">${(()=>{const T=jqTotal(c);return `⏱️ Gesamt noch ca. <b>${hFmt(T.h)}</b> Arbeitszeit · fertig ca. <b>${dshort(T.eta)}</b>${T.k?` · noch ${eur(T.k)}`:''}`})()}</div><div class="row sp"><b class="xs">⏳ Warteschlange</b><button class="btn s o" data-a="jqclr" data-x="${c.id}">Leeren</button></div><div class="mu xs">${c.jq.map((q,k)=>`${k+1}. ${q.k==='rep'?esc(q.n):q.to?`Aufbereitung bis ${q.to} %`:'Aufbereitung'}`).join('<br>')}</div><div class="mu xs" style="margin-top:4px">Startet automatisch nacheinander, zu Öffnungszeiten und in eingestellten Überstunden · bezahlt wird jeweils beim Start.</div></div>`:''}</div>
  <h3>✨ Aufbereitung & TÜV</h3><div class="card"><div class="li"><div><b>Aufbereitung innen & außen</b><div class="mu xs">${ab?'Durch deinen Aufbereiter':'Machst du selbst · −15 % Energie'} · +${[6,8,10,12,14][lv('af')-1]+(ab?bestSk('ab'):0)}–${[10,13,16,19,22][lv('af')-1]+(ab?bestSk('ab'):0)} % Zustand · ${plusV(vDelta(c,k=>{k.cond=Math.min(98,k.cond+([8,10.5,13,15.5,18][lv('af')-1]+(ab?bestSk('ab'):0)))}))}</div></div><button class="btn s ${busyC?'o':'p'}" ${(busyC&&c.status!=='werkstatt')||c.cond>=(ab?98:95)?'disabled':''} data-a="clean" data-x="${c.id}">${busyC?'➕ ':''}${eur(ab?40:90)} · 3 h</button></div>
  ${c.cond<(ab?97:94)?`<div class="row wr" style="gap:6px;margin:-2px 0 8px;align-items:center"><span class="mu xs">Bis Zielwert aufbereiten:</span>${[80,85,90,95].filter(v=>v>c.cond+1).map(v=>{const on=(c.jq||[]).some(q=>q.k==='clean'&&q.to===v);return `<button class="btn s ${on?'v':'o'}" ${busyC&&c.status!=='werkstatt'?'disabled':''} data-a="clean" data-x="${c.id},${v}">${on?'✓ ':''}${v} %</button>`}).join('')}</div>`:''}
  <div class="li"><div><b>Hauptuntersuchung (TÜV)</b><div class="mu xs">Besteht nur ohne TÜV-relevante Mängel · danach 24 Monate${c.tuv<3?` · ${plusV(vDelta(c,k=>{k.tuv=24}))}`:''}</div></div><button class="btn s p" ${busyC?'disabled':''} data-a="tuvs" data-x="${c.id}">Termin</button></div></div>
@@ -2713,6 +2736,28 @@ A.trcut=id=>{const c=S.cars.find(x=>x.id===id);if(!c||!c.trace||!c.trace.on||c.t
  if(!pay(250))return;c.costs+=250;
  if(Math.random()<.22){closeSheet();seize(c,'Der Hersteller hatte die letzte Position schon an die Polizei gemeldet');U.tab='home';done();setTimeout(()=>toast('🚔 Zu spät – die Polizei kannte den Standort schon','r'),50);return}
  c.status='werkstatt';c.until=S.t+4;c.job={t:'cut'};c.listed=0;log(`Online-Modul ${c.b} ${c.m} wird stillgelegt`);toast(`Läuft – fertig ${dshort(etaC(c))}`);done()};
+A.wsopen=()=>openSheet('ws');
+A.wsp=x=>{S.wsp=x;wsRun();if(U.sheet)renderSheet();render()};
+A.ot=x=>{const[k,d]=x.split(',');const o=OT();o[k]=Math.max(0,Math.min(4,o[k]+(+d)));save();if(U.sheet)renderSheet();render()};
+function wsKey(q){return q.c?'c:'+q.c.id:'o:'+q.o.id}
+A.wsmv=x=>{const[key,d]=x.split('|');const Q=wsQ();Q.forEach((q,i)=>{(q.c?q.c.job:q.o).pr=i*10});const i=Q.findIndex(q=>wsKey(q)===key),j=i+(+d);if(i<0||j<0||j>=Q.length)return;const A_=Q[i].c?Q[i].c.job:Q[i].o,B_=Q[j].c?Q[j].c.job:Q[j].o;[A_.pr,B_.pr]=[B_.pr,A_.pr];S.wsp='fifo';wsRun();save();if(U.sheet)renderSheet();render()};
+A.wsw=x=>{const[id,w]=x.split('|');const c=S.cars.find(y=>y.id===id);if(!c||!c.job)return;
+ if(c.job.wait){c.job.pw=w==='auto'?null:w;wsRun();toast(w==='auto'?'Wird vom nächsten freien Mitarbeiter übernommen':`${wName(w)} ${w==='me'?'übernimmst':'übernimmt'} das als Nächstes`,'g')}
+ else{if(w==='auto'||w===c.job.w)return;if(!wsFree().includes(w)){toast(`${wName(w)} ist gerade beschäftigt.`,'r');return}const old=c.job.w;c.job.w=w;c.job.pw=w;wsRun();toast(`${wName(w)} ${w==='me'?'machst':'macht'} jetzt weiter${old?` (statt ${wName(old)})`:''}`,'g')}
+ save();if(U.sheet)renderSheet();render()};
+SH.ws=()=>{const R=wsJobs().filter(c=>!c.job.wait),O=S.orders.filter(o=>o.st==='work'&&!o.wait),Q=wsQ(),mech=staffOf('me'),o=OT(),F=wsFree(),now=nowG();
+ const wl=c=>{const opts=[['auto','Auto'],['me','Du'],...mech.map(m=>[m.id,m.name.split(' ')[0]])];const cur=c.job.wait?(c.job.pw||'auto'):c.job.w;return `<div class="chips" style="margin-top:6px;flex-wrap:wrap">${opts.filter(([k])=>!(!c.job.wait&&k==='auto')).map(([k,n])=>`<button class="chip ${cur===k?'on':''}" ${!c.job.wait&&k!==cur&&!F.includes(k)?'disabled':''} data-a="wsw" data-x="${c.id}|${k}">${k==='me'?'👤 ':k==='auto'?'':'🔧 '}${esc(n)}</button>`).join('')}</div>`};
+ const mechSal=mech.reduce((a,m)=>a+Math.round((m.sal||2400)/160*1.25),0);
+ return {title:'Werkstatt',body:`<div class="card"><h2>⏰ Überstunden</h2><p class="mu xs" style="margin-top:0">Wird nach Ladenschluss (${hh(S.wh[1])}) weitergearbeitet – aber nur, wenn wirklich etwas in Arbeit ist.</p>
+ <div class="li"><span><b class="sm">Du selbst</b><div class="mu xs">bis ${hh((S.wh[1]+o.me)%24)} · kostet extra Energie und Stress, je später desto mehr</div></span><div class="stepper"><button data-a="ot" data-x="me,-1">−</button><b style="white-space:nowrap;min-width:46px;text-align:center">+${o.me} h</b><button data-a="ot" data-x="me,1">+</button></div></div>
+ <div class="li"><span><b class="sm">Mechaniker</b><div class="mu xs">${mech.length?`bis ${hh((S.wh[1]+o.mech)%24)} · Zuschlag 25 % · ca. ${eur(mechSal)} pro Stunde, wenn alle arbeiten`:'Noch keine Mechaniker eingestellt'}</div></span><div class="stepper"><button data-a="ot" data-x="mech,-1" ${mech.length?'':'disabled'}>−</button><b style="white-space:nowrap;min-width:46px;text-align:center">+${o.mech} h</b><button data-a="ot" data-x="mech,1" ${mech.length?'':'disabled'}>+</button></div></div>
+ ${S.otPaid?`<p class="mu xs" style="margin:6px 0 0">Bisher an Überstunden gezahlt: ${eur(S.otPaid)}</p>`:''}</div>
+ <div class="card"><h2>📋 Reihenfolge</h2><div class="seg">${[['fifo','Wie eingereiht'],['ord','Kunden zuerst'],['own','Eigene zuerst']].map(([k,n])=>`<button class="${(S.wsp||'fifo')===k?'on':''}" data-a="wsp" data-x="${k}">${n}</button>`).join('')}</div>
+ <h3 style="margin-top:14px">🔧 In Arbeit</h3>${R.map(c=>`<div class="li" style="display:block"><div class="row sp"><span><b class="sm">${esc(c.b+' '+c.m)}</b><div class="mu xs">${esc(jobLbl(c))} · ${wName(c.job.w)}</div></span><span class="tag ac">fertig ${dshort(etaC(c))}</span></div>${wl(c)}</div>`).join('')}
+ ${O.map(x=>`<div class="li"><span><b class="sm">📋 ${esc(x.job)}</b><div class="mu xs">Kundenauftrag · ${esc(x.car.b+' '+x.car.m)} · ${wName(oW(x))}</div></span><span class="tag ac">fertig ${dshort(etaO(x))}</span></div>`).join('')}
+ ${!R.length&&!O.length?'<p class="mu sm">Gerade läuft nichts.</p>':''}
+ <h3 style="margin-top:14px">⏳ Wartet</h3>${Q.map((q,i)=>`<div class="li" style="display:block"><div class="row sp"><span><b class="sm">${i+1}. ${q.c?esc(q.c.b+' '+q.c.m):'📋 '+esc(q.o.job)}</b><div class="mu xs">${q.c?esc(jobLbl(q.c))+' · '+hFmt(q.c.job.h):'Kundenauftrag · nur du · '+hFmt(q.o.h)}</div></span><span class="row" style="gap:4px"><button class="btn s o" ${i?'':'disabled'} data-a="wsmv" data-x="${wsKey(q)}|-1">↑</button><button class="btn s o" ${i<Q.length-1?'':'disabled'} data-a="wsmv" data-x="${wsKey(q)}|1">↓</button></span></div>${q.c?wl(q.c):''}</div>`).join('')||'<p class="mu sm">Nichts in der Warteschlange.</p>'}
+ </div><p class="mu xs">Tipp: Wer bei einem wartenden Auto eingetragen ist, übernimmt es, sobald er frei ist. „Auto“ nimmt den nächsten freien Mechaniker, sonst dich.</p>`,foot:`<button class="btn full" data-a="close">Schließen</button>`}};
 A.goalshide=()=>{S.goalsHide=1;toast('Ziele ausgeblendet','g');done()};
 A.resclr=()=>{S.res=(S.res||[]).filter(r=>!r.done);done()};
 A.reg=id=>{const l=S.listings.find(x=>x.id===id)||S.cars.find(x=>x.id===id);if(!l||!pay(50))return;l.reg=true;if(l.hot&&l.hot.type==='stolen'){l.hotKnown=true;toast('🚨 Register: Fahrzeug ist als GESTOHLEN gemeldet!','r');log(`Register: ${l.b} ${l.m} als gestohlen gemeldet`,'r');if(S.cars.includes(l))hotCheck(l,'Registerabfrage löste Alarm aus',.25);done();return}if(l.costs!=null)l.costs+=wk(50);goal('register');toast(l.accident?(l.claim?'Achtung: Unfallschaden registriert – der Verkäufer hat gelogen!':'Unfallschaden bestätigt.'):'Register: unfallfrei ✓',l.accident&&l.claim?'r':'g');done()};
@@ -3767,7 +3812,7 @@ S.orders=S.orders||[];S.xp=S.xp||{};if(S.score==null)S.score=60;S.negDays=S.negD
 if(S&&S.cars.concat(S.listings).some(c=>!c.mid)){S.listings=[];}
 if(S){refreshMarket(false)}
 render();warmPics();
-window.__game={get S(){return S},get U(){return U},sell,A,ekTick,eta,tick,value,genListing,genOrder,wsWorkers,wsRun,nextQ,jobLock,wearF,lnRate,towCheck,pickOpts,nextEvT,isOpen,genCar,genDark,genCands,workers,effSk,saList,applySA,get MODELS(){return MODELS},zbList,zbBlock,FELGEN,KITS,colsOf,STDX,trF,finP,dlrP,tMis,chkMin,repHC,xpT,xpAdd,ncDisc,ctOf,gkRate,coopYear,kitH};
+window.__game={get S(){return S},get U(){return U},sell,A,ekTick,eta,tick,value,genListing,genOrder,wsWorkers,wsRun,nextQ,jobLock,wearF,lnRate,towCheck,pickOpts,nextEvT,isOpen,genCar,genDark,genCands,workers,effSk,saList,applySA,get MODELS(){return MODELS},zbList,zbBlock,FELGEN,KITS,colsOf,STDX,trF,finP,dlrP,tMis,chkMin,repHC,xpT,xpAdd,ncDisc,ctOf,gkRate,coopYear,kitH,wsQ,wsFree,wsRun,jqTotal,isOpenW,etaW};
 }
 </script>
 <script>try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude\.ai|claudeusercontent/.test(location.host))navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}</script>
