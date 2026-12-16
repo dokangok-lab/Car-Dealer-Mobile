@@ -1,5 +1,11 @@
 # Changelog – Autohändler
 
+## 0.43.2
+- **Fix: Fahrzeugfotos fehlten auf dem iPhone** (leer oder nur die Scheiben zu sehen). Safari begrenzt den Speicher für Zeichenflächen; das Spiel hielt pro Modell eine Zeichenfläche fest und lief mit den vielen neuen Marken ins Limit. Danach kamen leere Bilder heraus, die auch noch im Foto-Cache landeten.
+  - Zeichenflächen werden sofort wieder freigegeben, höchstens 24 Modelle bleiben im Speicher, höchstens 2 Fotos werden gleichzeitig eingefärbt.
+  - Leere oder kaputte Ergebnisse werden erkannt, nicht gespeichert und nach 15 s neu versucht – bis dahin zeigt das Spiel das Originalfoto.
+  - Der Foto-Cache wird mit dem Update geleert, kaputte Bilder verschwinden.
+
 ## 0.43.1
 - **Fix:** Wird ein Auto verkauft (oder beschlagnahmt), während es durchgecheckt wird, endet der Check sofort – er lief bisher weiter, inklusive Countdown und Push-Benachrichtigung.
 
