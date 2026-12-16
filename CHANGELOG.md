@@ -1,5 +1,8 @@
 # Changelog – Autohändler
 
+## 0.43.3
+- **Neu in Einstellungen → Darstellung: „Konfigurator & Verkaufs-Chats“** – Wie App / Hell (Original) / Dunkel. Im Dunkelmodus werden alle Hersteller-Portale und Börsen-Chats augenschonend dunkel, Markenfarben, Schriften und Buttonformen bleiben erhalten (sehr dunkle Markenfarben wie VW-Navy werden hell, damit man sie sieht). Standard: „Wie App“ – ist das Spiel dunkel, sind es auch Konfigurator und Chats.
+
 ## 0.43.2
 - **Fix: Fahrzeugfotos fehlten auf dem iPhone** (leer oder nur die Scheiben zu sehen). Safari begrenzt den Speicher für Zeichenflächen; das Spiel hielt pro Modell eine Zeichenfläche fest und lief mit den vielen neuen Marken ins Limit. Danach kamen leere Bilder heraus, die auch noch im Foto-Cache landeten.
   - Zeichenflächen werden sofort wieder freigegeben, höchstens 24 Modelle bleiben im Speicher, höchstens 2 Fotos werden gleichzeitig eingefärbt.
