@@ -1,5 +1,13 @@
 # Changelog – Autohändler
 
+## 0.46.0
+- **Neues Fotosystem mit drei Stufen** statt sofortiger Fotos:
+  - 📱 **Schnellfotos** (★☆☆): du selbst mit dem Handy, ca. 5 Min., kostenlos – wirkt unprofessionell, deutlich weniger Online-Anfragen.
+  - 🤖 **Seriöse Fotos** (★★☆): Fotograf mit KI-Unterstützung, 20–30 Min., 50–350 € je nach Auto – normale Nachfrage.
+  - 🎬 **Profi-Shooting** (★★★): 2–3-köpfiges Team inkl. Editing, 1–2 Std., 500–1.250 € – spürbar mehr Anfragen.
+- Im Realismus-Modus läuft die Wartezeit in Echtzeit mit Countdown und Balken – im Auto-Blatt und als „📸 Fotoshootings“-Box unter Autos, wie beim Fahrzeugcheck. Im normalen Modus sind die Fotos nach der Spielzeit fertig.
+- Vorhandene Fotos zeigen ihre Sterne; schwächere Fotos lassen sich jederzeit durch bessere ersetzen. Fotos aus älteren Spielständen zählen als ★★☆.
+
 ## 0.45.1
 - Einzahl und Mehrzahl stimmen jetzt: „1 Auto“ statt „1 Autos“, ebenso bei Tag/Tage, Monat/Monate, Woche/Wochen, Inserat/Inserate und Angebot/Angebote.
 
