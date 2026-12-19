@@ -1,5 +1,8 @@
 # Changelog – Autohändler
 
+## 0.45.1
+- Einzahl und Mehrzahl stimmen jetzt: „1 Auto“ statt „1 Autos“, ebenso bei Tag/Tage, Monat/Monate, Woche/Wochen, Inserat/Inserate und Angebot/Angebote.
+
 ## 0.45.0
 - **Ruhetage (Mo–So):** Unter Arbeitszeiten legst du fest, an welchen Wochentagen geöffnet ist. An Ruhetagen kommen keine Kunden, und du erholst dich wie nach Feierabend. Mindestens ein Tag muss offen bleiben.
 - **Arbeiten am Ruhetag:** In der Werkstatt-Übersicht kannst du getrennt für dich und die Mechaniker einschalten, dass an Ruhetagen trotzdem gearbeitet wird – zu den normalen Arbeitszeiten (plus eingestellte Überstunden). Jede dieser Stunden zählt als Überstunde: Mechaniker bekommen 25 % Zuschlag, dich kostet jede Stunde doppelt so viel Energie wie ein normaler Arbeitstag und deutlich mehr Stress. Wie bei Überstunden nur, wenn wirklich etwas in Arbeit ist.
