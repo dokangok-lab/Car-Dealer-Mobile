@@ -1,5 +1,8 @@
 # Changelog – Autohändler
 
+## 0.46.1
+- Fotos im normalen Modus: Schnellfotos 1 Std. (du selbst), Seriöse Fotos 2 Std., Profi-Shooting 3 Std. Spielzeit. Im Realismus-Modus bleibt es bei 5 Min. / 20–30 Min. / 1–2 Std. in Echtzeit.
+
 ## 0.46.0
 - **Neues Fotosystem mit drei Stufen** statt sofortiger Fotos:
   - 📱 **Schnellfotos** (★☆☆): du selbst mit dem Handy, ca. 5 Min., kostenlos – wirkt unprofessionell, deutlich weniger Online-Anfragen.
