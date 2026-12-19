@@ -554,7 +554,7 @@ try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',ap)}cat
 <script>Object.assign(window.PSET,{"vw-id-polo":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png"},"vw-idpolo-trend-weiss":{"b":"vw/id-polo/vw-idpolo-trend-weiss.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-rot":{"b":"vw/id-polo/vw-idpolo-trend-rot.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-blau":{"b":"vw/id-polo/vw-idpolo-trend-blau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-schwarz":{"b":"vw/id-polo/vw-idpolo-trend-schwarz.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-grau":{"b":"vw/id-polo/vw-idpolo-trend-grau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-silber":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-gelb":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-foil":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend-foil_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-gti-weiss":{"b":"vw/id-polo/vw-idpolo-gti-weiss.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-rot":{"b":"vw/id-polo/vw-idpolo-gti-rot.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-blau":{"b":"vw/id-polo/vw-idpolo-gti-blau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-schwarz":{"b":"vw/id-polo/vw-idpolo-gti-schwarz.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-grau":{"b":"vw/id-polo/vw-idpolo-gti-grau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-silber":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-foil":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti-foil_m.png"}});</script>
 <script>
 {
-const VERSION='0.44.0';
+const VERSION='0.45.0';
 const KEY0='ohnetitel.autohandel.v1',SLOTK='autohandel.slot';
 const slotKey=n=>n===1?KEY0:KEY0+'.s'+n;
 let SLOT=1;try{SLOT=Math.min(3,Math.max(1,+localStorage.getItem(SLOTK)||1))}catch(e){}
@@ -1413,7 +1413,8 @@ const handTxt=c=>c.isNew&&!c.zul?'Neuwagen (nicht zugelassen)':c.own===1&&c.isNe
 const sgn=v=>`<span style="color:var(${v>=0?'--gr':'--rd'})">${v>0?'+':v<0?'−':''}${eur(Math.abs(v))}</span>`;
 const bestTxt=()=>`${sgn(S.stats.best)} Gewinn${S.stats.bestCar?` <span class="mu xs" style="font-weight:600">(${esc(S.stats.bestCar)}${S.stats.bestSell?`: ${eur(S.stats.bestBuy)} → ${eur(S.stats.bestSell)}`:''})</span>`:''}`;
 const nextOpen=()=>{let t=S.t+1;while(!isOpen(t)&&t<S.t+24*8)t++;return t};
-const isOpen=(t=S.t)=>{const h=hour(t);return !(S.burn>t)&&!(S.off>t)&&h>=S.wh[0]&&h<S.wh[1]};
+const dayOff=(t=S.t)=>(S.cd||[]).includes(dt(t).getUTCDay());
+const isOpen=(t=S.t)=>{const h=hour(t);return !(S.burn>t)&&!(S.off>t)&&!dayOff(t)&&h>=S.wh[0]&&h<S.wh[1]};
 const eta=u=>{let t=S.t,rem=u-S.t,g=0;if(rem<=0)return u;while(rem>1e-9&&g<24*60){const op=isOpen(t);if(op&&rem<1)return t+rem;t++;g++;if(op)rem--}return t};
 const etaC=c=>c.status==='werkstatt'?(c.job&&c.job.ws?etaW(c.until,c.job.w||'me'):eta(c.until)):c.until;const etaO=o=>etaW(o.until,oW(o)||'me');
 const dist=(a,b)=>{if(a===b)return ri(6,28);const[p,q]=CITIES[a]||FOREIGN[a],[r,s]=CITIES[b]||FOREIGN[b],R=6371,dl=(r-p)*Math.PI/180,dn=(s-q)*Math.PI/180;const x=Math.sin(dl/2)**2+Math.cos(p*Math.PI/180)*Math.cos(r*Math.PI/180)*Math.sin(dn/2)**2;return Math.round(2*R*Math.asin(Math.sqrt(x))*1.22)};
@@ -1681,7 +1682,7 @@ function tick(){
  else if(S.off>S.t){S.energy+=5;S.stress-=.7}
  else if(open&&S.idle){S.energy+=3;S.stress-=1}
  else if(open){const f=Math.max(.4,1-.12*S.staff.length);S.stress+=(.45+.1*S.cars.filter(c=>c.listed).length)*f*(S.energy<25?1.8:1)*DF().st;S.energy-=2.5}
- else if(meOT){const k=((hour()-S.wh[1]+24)%24)+1;S.energy-=4.5+.5*k;S.stress+=1.4+.4*k}
+ else if(meOT){const k=dayOff()&&hour()<S.wh[1]?1:((hour()-S.wh[1]+24)%24)+1;S.energy-=4.5+.5*k;S.stress+=1.4+.4*k}
  else{S.energy+=5.5;S.stress-=1.7}
  S.energy=clamp(S.energy,0,100);S.stress=clamp(S.stress,0,100);
  if(S.stress>=100&&!(S.burn>S.t)){S.burn=S.t+48;S.stress=45;note('Burnout! Du fällst zwei Tage aus – der Laden bleibt zu.','r');log('Burnout – 2 Tage Zwangspause','r')}
@@ -2069,6 +2070,7 @@ function vHome(){
  <div class="card"><div class="row sp"><h2 style="margin:0">🕗 Arbeitszeiten</h2><span class="mu sm nowrap">${hh(S.wh[0])} – ${hh(S.wh[1])} · ${S.wh[1]-S.wh[0]} Std</span></div>
  <div class="grid2" style="margin-top:12px"><div><div class="mu xs" style="text-align:center;font-weight:800;margin-bottom:6px">START</div><div class="stepper"><button data-a="wh" data-x="0,-1">−</button><b>${hh(S.wh[0])}</b><button data-a="wh" data-x="0,1">+</button></div></div>
  <div><div class="mu xs" style="text-align:center;font-weight:800;margin-bottom:6px">ENDE</div><div class="stepper"><button data-a="wh" data-x="1,-1">−</button><b>${hh(S.wh[1])}</b><button data-a="wh" data-x="1,1">+</button></div></div></div>
+ <div class="mu xs" style="text-align:center;font-weight:800;margin:14px 0 6px">GEÖFFNET AN</div><div class="chips" style="justify-content:center;flex-wrap:wrap">${[1,2,3,4,5,6,0].map(d=>`<button class="chip ${(S.cd||[]).includes(d)?'':'on'}" data-a="cday" data-x="${d}">${['So','Mo','Di','Mi','Do','Fr','Sa'][d]}</button>`).join('')}</div><p class="mu xs" style="text-align:center;margin:6px 0 0">${(S.cd||[]).length?`Ruhetag${S.cd.length>1?'e':''}: ${[1,2,3,4,5,6,0].filter(d=>S.cd.includes(d)).map(d=>['So','Mo','Di','Mi','Do','Fr','Sa'][d]).join(', ')} – keine Kunden, du erholst dich. Werkstatt-Arbeit an Ruhetagen geht als Überstunden.`:'Jeden Tag geöffnet. Tippe auf einen Tag, um ihn zum Ruhetag zu machen.'}</p>
  <button class="btn s o full" style="margin-top:10px" data-a="wsopen">⏰ Überstunden & Werkstatt-Reihenfolge${OT().me||OT().mech?` · du +${OT().me} h, Mechaniker +${OT().mech} h`:''}</button>
  <p class="mu xs" style="text-align:center;margin:10px 0 0">Längere Öffnungszeiten bringen mehr Kunden – aber mehr Stress. Über Nacht erholst du dich. ${isOpen()?'<b class="gr">Jetzt geöffnet</b>':'<b class="mu">Jetzt geschlossen</b>'}</p></div>
  ${isRT()?`<div class="card"><h2>⏱ Realismus</h2><p class="sm" style="margin:0">Die Zeit läuft echt weiter – auch wenn die App zu ist. Tempo: <b>${rtLab(S.rt.m)}</b> (${(RTS.find(r=>r[0]===S.rt.m)||[,,''])[2]}).</p><p class="mu xs" style="margin:6px 0 0">Vorspulen gibt es hier nicht. Arbeiten kosten keine Spielzeit, Werkstatt, Lieferungen und Kunden laufen nach der Uhr.</p></div>`:`<div class="card"><h2>Zeit überspringen</h2><div class="grid3"><button class="btn w" data-a="skip" data-x="1">+1 Stunde</button><button class="btn w" data-a="skip" data-x="24">+1 Tag</button><button class="btn w" data-a="skip" data-x="168">+1 Woche</button></div>
@@ -2112,7 +2114,7 @@ function statusTag(c){
 }
 /* ---------- Werkstatt-Kapazität: ich + Mechaniker ---------- */
 const OT=()=>S.ot||(S.ot={me:0,mech:0});
-const isOpenW=(t,w)=>{if(isOpen(t))return true;if(S.burn>t||S.off>t)return false;const o=OT()[w==='me'?'me':'mech'];if(!o)return false;const h=hour(t),e=S.wh[1]+o;return (h>=S.wh[1]&&h<e)||(e>24&&h<e-24)};
+const isOpenW=(t,w)=>{if(isOpen(t))return true;if(S.burn>t||S.off>t)return false;const me=w==='me';if(dayOff(t)){if(!OT()[me?'dme':'dmech'])return false;const h=hour(t),o=OT()[me?'me':'mech']||0;return h>=S.wh[0]&&h<S.wh[1]+o}const o=OT()[me?'me':'mech'];if(!o)return false;const h=hour(t),e=S.wh[1]+o;return (h>=S.wh[1]&&h<e)||(e>24&&h<e-24)};
 const etaW=(u,w)=>{let t=S.t,rem=u-S.t,g=0;if(rem<=0)return u;while(rem>1e-9&&g<24*60){const op=isOpenW(t,w||'me');if(op&&rem<1)return t+rem;t++;g++;if(op)rem--}return t};
 const wName=w=>!w?'–':w==='me'?'Du':((S.staff.find(x=>x.id===w)||{}).name||'Mechaniker');
 const oW=o=>o.self?'me':o.w;
@@ -2737,6 +2739,8 @@ A.trcut=id=>{const c=S.cars.find(x=>x.id===id);if(!c||!c.trace||!c.trace.on||c.t
  if(Math.random()<.22){closeSheet();seize(c,'Der Hersteller hatte die letzte Position schon an die Polizei gemeldet');U.tab='home';done();setTimeout(()=>toast('🚔 Zu spät – die Polizei kannte den Standort schon','r'),50);return}
  c.status='werkstatt';c.until=S.t+4;c.job={t:'cut'};c.listed=0;log(`Online-Modul ${c.b} ${c.m} wird stillgelegt`);toast(`Läuft – fertig ${dshort(etaC(c))}`);done()};
 A.wsopen=()=>openSheet('ws');
+A.cday=x=>{const d=+x;let L=(S.cd||[]).slice();L=L.includes(d)?L.filter(y=>y!==d):L.concat(d);if(L.length>=7){toast('Mindestens ein Tag muss geöffnet sein.','r');return}S.cd=L;save();render();if(U.sheet)renderSheet()};
+A.otd=k=>{const o=OT();o[k]=!o[k];save();if(U.sheet)renderSheet();render()};
 A.wsp=x=>{S.wsp=x;wsRun();if(U.sheet)renderSheet();render()};
 A.ot=x=>{const[k,d]=x.split(',');const o=OT();o[k]=Math.max(0,Math.min(4,o[k]+(+d)));save();if(U.sheet)renderSheet();render()};
 function wsKey(q){return q.c?'c:'+q.c.id:'o:'+q.o.id}
@@ -2751,6 +2755,9 @@ SH.ws=()=>{const R=wsJobs().filter(c=>!c.job.wait),O=S.orders.filter(o=>o.st==='
  return {title:'Werkstatt',body:`<div class="card"><h2>⏰ Überstunden</h2><p class="mu xs" style="margin-top:0">Wird nach Ladenschluss (${hh(S.wh[1])}) weitergearbeitet – aber nur, wenn wirklich etwas in Arbeit ist.</p>
  <div class="li"><span><b class="sm">Du selbst</b><div class="mu xs">bis ${hh((S.wh[1]+o.me)%24)} · kostet extra Energie und Stress, je später desto mehr</div></span><div class="stepper"><button data-a="ot" data-x="me,-1">−</button><b style="white-space:nowrap;min-width:46px;text-align:center">+${o.me} h</b><button data-a="ot" data-x="me,1">+</button></div></div>
  <div class="li"><span><b class="sm">Mechaniker</b><div class="mu xs">${mech.length?`bis ${hh((S.wh[1]+o.mech)%24)} · Zuschlag 25 % · ca. ${eur(mechSal)} pro Stunde, wenn alle arbeiten`:'Noch keine Mechaniker eingestellt'}</div></span><div class="stepper"><button data-a="ot" data-x="mech,-1" ${mech.length?'':'disabled'}>−</button><b style="white-space:nowrap;min-width:46px;text-align:center">+${o.mech} h</b><button data-a="ot" data-x="mech,1" ${mech.length?'':'disabled'}>+</button></div></div>
+ ${(S.cd||[]).length?`<div class="mu xs" style="margin:10px 0 4px;font-weight:800">AN RUHETAGEN (${[1,2,3,4,5,6,0].filter(d=>S.cd.includes(d)).map(d=>['So','Mo','Di','Mi','Do','Fr','Sa'][d]).join(', ')}) ARBEITEN</div>
+ <div class="li"><span><b class="sm">Du selbst</b><div class="mu xs">${hh(S.wh[0])}–${hh(S.wh[1]+o.me)} · zählt komplett als Überstunden</div></span><button class="chip ${o.dme?'on':''}" data-a="otd" data-x="dme">${o.dme?'Ja':'Nein'}</button></div>
+ <div class="li"><span><b class="sm">Mechaniker</b><div class="mu xs">${mech.length?`${hh(S.wh[0])}–${hh(S.wh[1]+o.mech)} · jede Stunde mit 25 % Zuschlag`:'Noch keine Mechaniker eingestellt'}</div></span><button class="chip ${o.dmech?'on':''}" ${mech.length?'':'disabled'} data-a="otd" data-x="dmech">${o.dmech?'Ja':'Nein'}</button></div>`:`<p class="mu xs" style="margin:8px 0 0">Ruhetage stellst du unter Firma → Arbeitszeiten ein.</p>`}
  ${S.otPaid?`<p class="mu xs" style="margin:6px 0 0">Bisher an Überstunden gezahlt: ${eur(S.otPaid)}</p>`:''}</div>
  <div class="card"><h2>📋 Reihenfolge</h2><div class="seg">${[['fifo','Wie eingereiht'],['ord','Kunden zuerst'],['own','Eigene zuerst']].map(([k,n])=>`<button class="${(S.wsp||'fifo')===k?'on':''}" data-a="wsp" data-x="${k}">${n}</button>`).join('')}</div>
  <h3 style="margin-top:14px">🔧 In Arbeit</h3>${R.map(c=>`<div class="li" style="display:block"><div class="row sp"><span><b class="sm">${esc(c.b+' '+c.m)}</b><div class="mu xs">${esc(jobLbl(c))} · ${wName(c.job.w)}</div></span><span class="tag ac">fertig ${dshort(etaC(c))}</span></div>${wl(c)}</div>`).join('')}
@@ -3812,7 +3819,7 @@ S.orders=S.orders||[];S.xp=S.xp||{};if(S.score==null)S.score=60;S.negDays=S.negD
 if(S&&S.cars.concat(S.listings).some(c=>!c.mid)){S.listings=[];}
 if(S){refreshMarket(false)}
 render();warmPics();
-window.__game={get S(){return S},get U(){return U},sell,A,ekTick,eta,tick,value,genListing,genOrder,wsWorkers,wsRun,nextQ,jobLock,wearF,lnRate,towCheck,pickOpts,nextEvT,isOpen,genCar,genDark,genCands,workers,effSk,saList,applySA,get MODELS(){return MODELS},zbList,zbBlock,FELGEN,KITS,colsOf,STDX,trF,finP,dlrP,tMis,chkMin,repHC,xpT,xpAdd,ncDisc,ctOf,gkRate,coopYear,kitH,wsQ,wsFree,wsRun,jqTotal,isOpenW,etaW};
+window.__game={get S(){return S},get U(){return U},sell,A,ekTick,eta,tick,value,genListing,genOrder,wsWorkers,wsRun,nextQ,jobLock,wearF,lnRate,towCheck,pickOpts,nextEvT,isOpen,genCar,genDark,genCands,workers,effSk,saList,applySA,get MODELS(){return MODELS},zbList,zbBlock,FELGEN,KITS,colsOf,STDX,trF,finP,dlrP,tMis,chkMin,repHC,xpT,xpAdd,ncDisc,ctOf,gkRate,coopYear,kitH,wsQ,wsFree,wsRun,jqTotal,isOpenW,etaW,dayOff,dt};
 }
 </script>
 <script>try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude\.ai|claudeusercontent/.test(location.host))navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}</script>
