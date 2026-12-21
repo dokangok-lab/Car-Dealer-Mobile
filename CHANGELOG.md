@@ -1,5 +1,13 @@
 # Changelog – Autohändler
 
+## 0.46.3
+- **Fiat erweitert** – 19 Modelle mit Foto, umlackierbar mit Felgenmaske: 500L Living, 500X Cross, 600, Doblò Cargo und Doblò II, Doblò III, Ducato (2014 und 2024), Qubo, Fullback, Freemont, Grande Panda, Panda III, Punto Evo, Punto (2012), Talento, Tipo 5-Türer und Limousine, Ulysse.
+- **Ford mit Fotos** – 40 Bilder: B-MAX, C-MAX, Grand C-MAX, Capri, EcoSport, Fiesta (3 Generationen), Focus Mk2 bis Mk4 samt Turnier und Limousinen, Fusion (US), Galaxy, S-MAX I und II, Ka+, Kuga I bis III, Mondeo Mk4 und Mk5, Puma Gen-E, Ranger, Tourneo/Transit Connect, Courier und Custom, Transit.
+- **43 Schwestermodelle:** Baugleiche Autos anderer Marken nutzen jetzt dieselben Fotos, z. B. SEAT Alhambra (Sharan), SEAT Mii und Škoda Citigo (up!), MAN TGE (Crafter), Peugeot Boxer und Citroën Jumper (Ducato), Renault Trafic (Talento), Mitsubishi L200 (Fullback).
+- **Neue Marken:** MAN (auch als Neuwagen, mit eigenem Konfigurator-Design), Mitsubishi und Lancia (nur gebraucht).
+- Der Fiat Freemont ist das Schwestermodell des Dodge Journey und nutzt dasselbe Foto.
+- **Neue Datei `bilder2.js`:** Die Bilder sind jetzt auf zwei Dateien verteilt, weil eine allein fast zu groß für Cloudflare war. Beim Hochladen beide Dateien mitnehmen.
+
 ## 0.46.2
 - **Neue Marken: Cupra, Daihatsu und Dodge**, dazu Dacia, DS und Citroën erweitert – 25 Modelle mit Foto, umlackierbar mit Felgenmaske:
   - Cupra: Ateca, Born, Formentor, Leon, Leon Sportstourer, Raval, Tavascan, Terramar

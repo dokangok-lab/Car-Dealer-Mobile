@@ -1,6 +1,6 @@
 <p align="center"><img src="icon-180.png" width="128" alt="Autohändler-Icon"></p>
 
-# Autohändler · v0.46.2
+# Autohändler · v0.46.3
 
 Autohändler-Tycoon im Browser, gemacht fürs Handy. Kauf Gebrauchtwagen, verhandle, schraub, tune und verkauf mit Gewinn – und bau dein Unternehmen vom Hinterhof bis zum Showroom aus. Läuft komplett offline, ohne Anmeldung und ohne Server.
 
@@ -37,7 +37,7 @@ Du brauchst nur ein kostenloses GitHub-Konto. Es gibt zwei Wege:
    Der Ordner `cloudflare/` ist nur für Push-Benachrichtigungen nötig und kann weggelassen werden.
 4. **Settings → Pages** einschalten wie bei Weg A, Schritt 2–4.
 
-> Tipp: Beim Hochladen am iPhone dürfen mehrere Dateien auf einmal markiert werden. `bilder.js` ist groß (ca. 15 MB) – bei schlechtem Netz kann das etwas dauern.
+> Tipp: Beim Hochladen am iPhone dürfen mehrere Dateien auf einmal markiert werden. `bilder.js` und `bilder2.js` sind groß (ca. 13 und 15 MB) – bei schlechtem Netz kann das etwas dauern.
 
 ---
 
@@ -45,9 +45,9 @@ Du brauchst nur ein kostenloses GitHub-Konto. Es gibt zwei Wege:
 
 1. Datei bearbeiten (am Computer mit einem Texteditor oder direkt auf GitHub über das ✏️-Symbol).
 2. **Ganz wichtig – Versionsnummer erhöhen**, sonst zeigen bereits installierte Apps weiter die alte Version (Offline-Cache):
-   - in `index.html` die Zeile `const VERSION='0.46.2';`
-   - in `sw.js` die Zeile `const VERSION = 'autohaendler-0.46.2';`
-   Beide auf dieselbe neue Nummer setzen, z. B. `0.34.4`.
+   - in `index.html` die Zeile `const VERSION='0.46.3';`
+   - in `sw.js` die Zeile `const VERSION = 'autohaendler-0.46.3';`
+   Beide auf dieselbe neue Nummer setzen, z. B. `0.46.4`.
 3. Geänderte Dateien hochladen (**Add file → Upload files**, gleichnamige Dateien werden ersetzt) → **Commit changes**.
 4. Nach 1–2 Minuten ist die neue Version online. Die App holt sie beim nächsten Start (eventuell einmal schließen und neu öffnen).
 
@@ -55,12 +55,13 @@ Du brauchst nur ein kostenloses GitHub-Konto. Es gibt zwei Wege:
 | Datei | Inhalt |
 |---|---|
 | `index.html` | Das komplette Spiel: Regeln, Fahrzeugdaten, Preise, Oberfläche |
-| `bilder.js` | Alle Fahrzeug- und Felgenbilder (als Daten in `window.IMG`, Schlüssel = ursprünglicher Dateipfad) |
+| `bilder.js` | VW-Fotos (als Daten in `window.IMG`, Schlüssel = ursprünglicher Dateipfad) |
+| `bilder2.js` | Fotos aller anderen Marken und Felgenbilder |
 | `sw.js` | Offline-Cache und Push-Empfang |
 | `manifest.webmanifest` | App-Name, Farben und Icons für die Installation |
 | `CHANGELOG.md` | Was sich in welcher Version geändert hat |
 
-Für reine Spieländerungen reichen meist `index.html` + `sw.js`. `bilder.js` nur ersetzen, wenn neue Fotos dazukommen.
+Für reine Spieländerungen reichen meist `index.html` + `sw.js`. `bilder.js` und `bilder2.js` nur ersetzen, wenn neue Fotos dazukommen.
 
 **Eigenes App-Icon:** iPhone: `icon-180.png` (+ 192/512/1024) quadratisch, **ohne** durchsichtige Ecken und **ohne** eigene Abrundung. Android: `icon-any-192.png` / `icon-any-512.png` abgerundet mit durchsichtigen Ecken, dazu `icon-maskable-512.png` (Motiv mit viel Rand). Danach in `index.html` die Zahl bei `icon-180.png?v=3` erhöhen und die App vom Home-Bildschirm löschen und neu hinzufügen.
 
@@ -101,7 +102,8 @@ Auf dem iPhone funktioniert Push nur, wenn das Spiel vom Home-Bildschirm gestart
 
 ```
 index.html            Das Spiel
-bilder.js             Alle Fahrzeug- und Felgenbilder (ca. 15 MB)
+bilder.js             VW-Fotos
+bilder2.js            Fotos aller anderen Marken + Felgenbilder
 sw.js                 Offline-Cache + Push
 manifest.webmanifest  App-Installation
 manrope.ttf           Schrift fürs Spiel (lokal, offline)
@@ -134,7 +136,7 @@ Alles liegt im Hauptordner – es gibt keine weiteren Unterordner. Alte Ordner `
 **Herkunft der Fotos:** Fahrzeugfotos © Volkswagen AG
 - **Volkswagen Online-Konfigurator** (https://www.volkswagen.de) – Fahrzeugansichten in den einzelnen Lackfarben, Felgen, Ausstattungslinien und Pakete (z. B. T-Roc Cabrio, ID.7 Tourer)
 - **Volkswagen Newsroom** – Pressebilder (https://www.volkswagen-newsroom.com/de/bilder/alben)
- Schriften Montserrat, Gelasio, DM Sans, Anton, Open Sans und Roboto unter SIL Open Font License (siehe `FONTS-OFL.txt`). Audi-Fotos © AUDI AG, BMW-Fotos © BMW AG, BYD/Cadillac/Chevrolet/Chrysler/Citroën/Cupra/Dacia/Daihatsu/Dodge/DS-Fotos © jeweilige Hersteller, Alfa-Romeo-Fotos © Alfa Romeo (Stellantis), Fahrzeugansichten der Hersteller.
+ Schriften Montserrat, Gelasio, DM Sans, Anton, Open Sans und Roboto unter SIL Open Font License (siehe `FONTS-OFL.txt`). Audi-Fotos © AUDI AG, BMW-Fotos © BMW AG, BYD/Cadillac/Chevrolet/Chrysler/Citroën/Cupra/Dacia/Daihatsu/Dodge/DS/Fiat/Ford-Fotos © jeweilige Hersteller, Alfa-Romeo-Fotos © Alfa Romeo (Stellantis), Fahrzeugansichten der Hersteller.
  Alle Rechte an Fotos, Marken, Modellnamen und Logos liegen bei der Volkswagen AG bzw. den jeweiligen Inhabern.
 
 **Bearbeitung:** Für das Spiel freigestellt, teilweise gespiegelt, verkleinert und zum Umlackieren eingefärbt; Ausstattungs-Varianten (z. B. Bodykit, LED-Scheinwerfer) teilweise aus mehreren Fotos zusammengesetzt.
