@@ -1,5 +1,13 @@
 # Changelog – Autohändler
 
+## 0.46.4
+- **Bildschirmform überarbeitet:** Spiel, Menüs und Fenster nutzen jetzt alle dieselbe feste Höhe. Der schwarze Balken unten, an dem Menüs abgeschnitten waren, ist weg. Das Spiel erkennt die volle Höhe auf dem iPhone selbst; der Schalter bleibt für Notfälle.
+- **Oben mehr Abstand** auf dem iPhone, damit iOS Firmenname, Kontostand und Fenstertitel nicht mehr verwischt.
+- Jedes Fenster hat unten genug Platz, damit die letzte Karte über dem Home-Balken endet.
+- Lange Firmennamen werden kleiner und zweizeilig statt mit „…“ gekürzt, die Chip-Leiste läuft bis zum Bildschirmrand.
+- **Designs im hellen Modus:** Neon, Werkstatt, Rennsport, Ozean, Retro, Klar, Elektro, Bordeaux und Schwarz-Weiß haben jetzt eigene helle Farben. Vorher war Schrift teils nicht lesbar.
+- **Fotos:** Ausgefranste helle Ränder an den Scheiben bei gehobenen VW-Linien (z. B. Polo Highline) entfernt.
+
 ## 0.46.3
 - **Fiat erweitert** – 19 Modelle mit Foto, umlackierbar mit Felgenmaske: 500L Living, 500X Cross, 600, Doblò Cargo und Doblò II, Doblò III, Ducato (2014 und 2024), Qubo, Fullback, Freemont, Grande Panda, Panda III, Punto Evo, Punto (2012), Talento, Tipo 5-Türer und Limousine, Ulysse.
 - **Ford mit Fotos** – 40 Bilder: B-MAX, C-MAX, Grand C-MAX, Capri, EcoSport, Fiesta (3 Generationen), Focus Mk2 bis Mk4 samt Turnier und Limousinen, Fusion (US), Galaxy, S-MAX I und II, Ka+, Kuga I bis III, Mondeo Mk4 und Mk5, Puma Gen-E, Ranger, Tourneo/Transit Connect, Courier und Custom, Transit.
