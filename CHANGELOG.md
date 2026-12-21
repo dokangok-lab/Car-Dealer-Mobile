@@ -1,5 +1,13 @@
 # Changelog – Autohändler
 
+## 0.46.2
+- **Neue Marken: Cupra, Daihatsu und Dodge**, dazu Dacia, DS und Citroën erweitert – 25 Modelle mit Foto, umlackierbar mit Felgenmaske:
+  - Cupra: Ateca, Born, Formentor, Leon, Leon Sportstourer, Raval, Tavascan, Terramar
+  - DS: DS 3, DS 4 (2021), DS 7, DS N°8 · Citroën: DS5 (2011)
+  - Dacia: Bigster, Duster II, Dokker Express, Lodgy Stepway, Logan II, Logan MCV II, Sandero I, Sandero Stepway II und III, Spring
+  - Daihatsu Terios II · Dodge Journey
+- **Scheiben korrigiert:** Bei 176 älteren Fotos fehlte die Glastönung (die Fenster waren komplett durchsichtig). Sie ist jetzt wieder wie im Originalfoto.
+
 ## 0.46.1
 - Fotos im normalen Modus: Schnellfotos 1 Std. (du selbst), Seriöse Fotos 2 Std., Profi-Shooting 3 Std. Spielzeit. Im Realismus-Modus bleibt es bei 5 Min. / 20–30 Min. / 1–2 Std. in Echtzeit.
 
