@@ -1,5 +1,10 @@
 # Changelog – Autohändler
 
+## 0.50.10 – Volvo
+- **21 neue Volvo-Fotos** für 24 Modelle, vom XC90 I bis zum ES90.
+- XC60 II hat jetzt ein eigenes Foto und mehr Motoren.
+- C40 Recharge und XC40 Recharge nutzen die Fotos von EC40 und EX40, weil es dieselben Autos unter altem Namen sind.
+
 ## 0.50.9 – Toyota
 - **37 neue Toyota-Fotos:** vom Yaris I bis zum bZ4X Facelift, 34 davon sind neue Modelle.
 - Yaris IV, RAV4 V und Corolla (E21) haben jetzt eigene Fotos.
