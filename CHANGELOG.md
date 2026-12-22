@@ -1,5 +1,11 @@
 # Changelog – Autohändler
 
+## 0.47.0
+- **Fahrzeuge sortieren sich selbst:** Unter „Autos“ sind sie jetzt in Gruppen geteilt – Im Hof (steht frei), 🔧 In Werkstatt (Check, Reparatur, Aufbereitung), 🏷️ Inseriert (zum Verkauf) und 🚚 Unterwegs. Wechselt ein Auto den Zustand, wandert es von allein in die richtige Gruppe.
+- Oben lässt sich mit einem Tipp eine einzelne Gruppe anzeigen, mit Anzahl der Autos.
+- In der Werkstatt steht oben, was zuerst fertig wird; bei den Inseraten stehen Autos mit offenen Anfragen oben („💬 2 Anfragen“).
+- Läuft gerade ein Check oder Fotoshooting, steht das jetzt direkt am Auto.
+
 ## 0.46.4
 - **Bildschirmform überarbeitet:** Spiel, Menüs und Fenster nutzen jetzt alle dieselbe feste Höhe. Der schwarze Balken unten, an dem Menüs abgeschnitten waren, ist weg. Das Spiel erkennt die volle Höhe auf dem iPhone selbst; der Schalter bleibt für Notfälle.
 - **Oben mehr Abstand** auf dem iPhone, damit iOS Firmenname, Kontostand und Fenstertitel nicht mehr verwischt.

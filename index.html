@@ -522,6 +522,9 @@ html.kbd .sheet .shh{padding-top:calc(var(--sa) + 10px + var(--edge))}html.kbd .
 .co{line-height:1.18}
 .co.lg{font-size:18px;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow-wrap:anywhere}
 .seg button{white-space:nowrap}
+.cgh{display:flex;align-items:center;gap:8px;margin:20px 2px 10px;flex-wrap:wrap}.cgh b{font-size:17px;font-weight:800}.cgn{min-width:24px;padding:1px 8px;border-radius:99px;background:rgba(var(--acr),.16);color:var(--ac);font-weight:800;font-size:13px;text-align:center}
+.cgt{gap:5px}.cgt button{flex:1 0 auto;padding:6px 9px;font-size:13px;white-space:nowrap}
+.cgc{opacity:.7;font-weight:800;margin-left:2px}
 @media (max-height:700px){.hd{padding-top:calc(var(--sa) + 6px)}.co.lg{font-size:16px}}
 @media (max-width:360px){.co.lg{font-size:16px}.chips{gap:5px}.seg button{font-size:12.5px}}
 /* v0.43.2: Nachtmodus für Konfigurator & Chats */
@@ -606,7 +609,7 @@ try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',ap)}cat
 <script>Object.assign(window.PSET,{"vw-id-polo":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png"},"vw-idpolo-trend-weiss":{"b":"vw/id-polo/vw-idpolo-trend-weiss.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-rot":{"b":"vw/id-polo/vw-idpolo-trend-rot.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-blau":{"b":"vw/id-polo/vw-idpolo-trend-blau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-schwarz":{"b":"vw/id-polo/vw-idpolo-trend-schwarz.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-grau":{"b":"vw/id-polo/vw-idpolo-trend-grau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-silber":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-gelb":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-foil":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend-foil_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-gti-weiss":{"b":"vw/id-polo/vw-idpolo-gti-weiss.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-rot":{"b":"vw/id-polo/vw-idpolo-gti-rot.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-blau":{"b":"vw/id-polo/vw-idpolo-gti-blau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-schwarz":{"b":"vw/id-polo/vw-idpolo-gti-schwarz.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-grau":{"b":"vw/id-polo/vw-idpolo-gti-grau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-silber":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-foil":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti-foil_m.png"}});</script>
 <script>
 {
-const VERSION='0.46.4';
+const VERSION='0.47.0';
 const KEY0='ohnetitel.autohandel.v1',SLOTK='autohandel.slot';
 const slotKey=n=>n===1?KEY0:KEY0+'.s'+n;
 let SLOT=1;try{SLOT=Math.min(3,Math.max(1,+localStorage.getItem(SLOTK)||1))}catch(e){}
@@ -2283,10 +2286,12 @@ function vWeb(){
 }
 
 function statusTag(c){
- if(c.kom&&c.status==='hof'&&!c.listed)return `<span class="tag vi">Kommission</span>`;
+ if(c.kom&&c.status==='hof'&&!c.listed&&!chkOn(c)&&!phJob(c.id))return `<span class="tag vi">Kommission</span>`;
  if(c.status==='unterwegs')return `<span class="tag vi">Ankunft ${dshort(etaC(c))}</span>`;
  if(c.status==='werkstatt')return c.job&&c.job.wait?`<span class="tag or">⏳ Wartet auf freien Mitarbeiter</span>`:`<span class="tag or">${c.job&&c.job.t==='tuv'?'Beim TÜV':'In Arbeit'} bis ${dshort(etaC(c))}</span>`;
- if(c.listed)return `<span class="tag ac">${c.hofOnly?'Auf dem Hof':'Inseriert'} ${eur(c.listed)}</span>`;
+ if(c.listed)return `<span class="tag ac">${c.hofOnly?'Hofverkauf':'Inseriert'} ${eur(c.listed)}</span>`;
+ if(chkOn(c))return `<span class="tag or">🔎 Wird durchgecheckt</span>`;
+ if(phJob(c.id))return `<span class="tag vi">📸 Fotoshooting läuft</span>`;
  return `<span class="tag mu">Auf dem Hof</span>`;
 }
 /* ---------- Werkstatt-Kapazität: ich + Mechaniker ---------- */
@@ -2316,11 +2321,24 @@ function jqTotal(c){let h=0,k=0;const j=c.job;if(c.status==='werkstatt'&&j&&j.ws
  return {h,k,eta:etaW(nowG()+h,(j&&j.w)||'me')}}
 function wsQueue(c,h,job){c.status='werkstatt';c.job=Object.assign(job,{ws:1,h,wait:true,qt:S.t});c.until=S.t+99999;c.listed=0;wsRun();return !c.job.wait}
 function wsBox(){const W=wsWorkers(),J=wsJobs();if(!J.length&&!W.mech)return '';const run=J.filter(c=>!c.job.wait).length,wt=J.filter(c=>c.job.wait).length;
- return `<div class="card" style="padding:10px 14px;cursor:pointer" data-a="wsopen"><div class="row sp"><b class="sm">🔧 Werkstatt <span class="mu xs" style="font-weight:600">› Reihenfolge & Mitarbeiter</span></b><span class="tag ${wt?'or':run?'ac':'gr'}">${run}/${Math.max(0,W.free)} belegt${wt?` · ${wt} wartet`:''}</span></div><div class="mu xs" style="margin-top:4px">${W.me?'Du':'<s>Du</s> (nicht da)'}${W.mech?` + ${W.mech} Mechaniker`:''}${W.ord?` · ${W.ord} davon an Kundenaufträgen`:''}${W.so?` · du selbst an einem Kundenauftrag`:''} → ${Math.max(0,W.free)} Arbeitsplätze frei für eigene Autos${OT().me||OT().mech?` · ⏰ Überstunden: ${OT().me?'du +'+OT().me+' h':''}${OT().me&&OT().mech?', ':''}${OT().mech?'Mechaniker +'+OT().mech+' h':''}`:''}</div></div>`}
+ return `<div class="card" style="padding:10px 14px;cursor:pointer" data-a="wsopen"><div class="row sp"><b class="sm">🔧 Werkstatt <span class="mu xs" style="font-weight:600">› Reihenfolge & Mitarbeiter</span></b><span class="tag nowrap" style="flex:none"><span class="${wt?'or':run?'ac':'gr'}">${run}/${Math.max(0,W.free)} belegt${wt?` · ${wt} ${wt===1?'wartet':'warten'}`:''}</span></span></div><div class="mu xs" style="margin-top:4px">${W.me?'Du':'<s>Du</s> (nicht da)'}${W.mech?` + ${W.mech} Mechaniker`:''}${W.ord?` · ${W.ord} davon an Kundenaufträgen`:''}${W.so?` · du selbst an einem Kundenauftrag`:''} → ${pn(Math.max(0,W.free),'Arbeitsplatz','Arbeitsplätze')} für eigene Autos${OT().me||OT().mech?` · ⏰ Überstunden: ${OT().me?'du +'+OT().me+' h':''}${OT().me&&OT().mech?', ':''}${OT().mech?'Mechaniker +'+OT().mech+' h':''}`:''}</div></div>`}
+/* Fahrzeuge automatisch nach Zustand einsortieren */
+const CGR=[['hof','🚗','Im Hof','steht gerade frei rum'],['ws','🔧','In Werkstatt','Check, Reparatur, Pflege'],['ins','🏷️','Inseriert','fertig und zum Verkauf angeboten'],['weg','🚚','Unterwegs','kommt noch zu dir']];
+const chkOn=c=>(S.chk||[]).some(j=>j.id===c.id&&!j.done);
+const carGrp=c=>c.status==='unterwegs'?'weg':c.status==='werkstatt'||chkOn(c)?'ws':c.listed?'ins':'hof';
+const carAsk=c=>S.chats.filter(x=>x.open&&x.car===c.id).length;
+function carGroups(){const G={hof:[],ws:[],ins:[],weg:[]};for(const c of S.cars)G[carGrp(c)].push(c);
+ const e=c=>c.status!=='werkstatt'?0:c.job&&c.job.wait?1e9:(etaC(c)||0);
+ G.ws.sort((a,b)=>e(a)-e(b));G.weg.sort((a,b)=>(etaC(a)||0)-(etaC(b)||0));G.ins.sort((a,b)=>carAsk(b)-carAsk(a));return G}
+function carCard(c){const n=carAsk(c);return `<button class="lc" data-a="car" data-x="${c.id}"><div class="pic">${pic(c)}</div><div><div class="tt">${c.b} ${c.m}</div>${carLines(c,true)}</div><div class="pr"><b>${eur(c.buy+c.costs)}</b><span class="mu xs">investiert</span><br>${condTag(c.cond)}</div><div class="ft"><span>${statusTag(c)}${n?` <span class="tag gr">💬 ${pn(n,'Anfrage','Anfragen')}</span>`:''}</span><span class="nowrap">Wert ≈ ${c.est?eur(estOf(c)):'?'}</span></div></button>`}
 function vCars(){
- const C=S.cars;
- return `<div class="row sp" style="margin-bottom:12px"><h2 style="margin:0">Deine Fahrzeuge</h2><span class="tag mu">${C.length} / ${cap()} Plätze</span></div>${wsBox()}${chkBox()}${phBox()}
- ${C.map(c=>{const v=value(c,true);return `<button class="lc" data-a="car" data-x="${c.id}"><div class="pic">${pic(c)}</div><div><div class="tt">${c.b} ${c.m}</div>${carLines(c,true)}</div><div class="pr"><b>${eur(c.buy+c.costs)}</b><span class="mu xs">investiert</span><br>${condTag(c.cond)}</div><div class="ft"><span>${statusTag(c)}</span><span class="nowrap">Wert ≈ ${c.est?eur(estOf(c)):'?'}</span></div></button>`}).join('')||`<div class="card empty">Noch keine Autos.<br><br><button class="btn p" data-a="tab" data-x="web">Zur Autobörse</button></div>`}
+ const C=S.cars,G=carGroups(),vis=CGR.filter(g=>g[0]!=='weg'||G.weg.length);let t=U.carTab;if(t!=='alle'&&!vis.some(g=>g[0]===t))t=U.carTab='alle';
+ const sec=([k,ic,n,d])=>G[k].length?`<div class="cgh"><b>${ic} ${n}</b><span class="cgn">${G[k].length}</span><span class="mu xs">${d}</span></div>${G[k].map(carCard).join('')}`:'';
+ const E={hof:'Kein Auto steht gerade frei auf dem Hof.',ws:'In der Werkstatt ist gerade kein Auto.',ins:'Noch kein Auto inseriert. Mach Fotos und stell ein fertiges Auto online.'};
+ return `<div class="row sp" style="margin-bottom:12px"><h2 style="margin:0">Deine Fahrzeuge</h2><span class="tag mu">${C.length} / ${cap()} Plätze</span></div>
+ ${C.length?`<div class="fchips cgt">${[['alle','','Alle'],...vis].map(([k,ic,n])=>`<button class="${t===k?'on':''}" data-a="cartab" data-x="${k}">${n.replace(/^I[mn] /,'')} <span class="cgc">${k==='alle'?C.length:G[k].length}</span></button>`).join('')}</div>`:''}
+ ${t==='alle'||t==='ws'?wsBox()+chkBox():''}${t==='alle'||t==='hof'?phBox():''}
+ ${!C.length?`<div class="card empty">Noch keine Autos.<br><br><button class="btn p" data-a="tab" data-x="web">Zur Autobörse</button></div>`:t==='alle'?vis.map(sec).join(''):sec(vis.find(g=>g[0]===t))||`<div class="card empty">${E[t]}</div>`}
  ${S.stats.sold?`<p class="mu sm">Bisher verkauft: ${nA(S.stats.sold)} · bester Deal ${bestTxt()}</p>`:''}`;
 }
 function vHandy(){
@@ -2849,7 +2867,7 @@ A.dyno=id=>{const c=S.cars.find(y=>y.id===id);if(!c||c.status!=='hof')return;con
 A.mgdyno=()=>{const g=U.mg;if(!g||!g.car)return;startDyno(g.car)};
 A.mgclose=()=>{U.mg=null;closeSheet();render()};
 
-A.tab=x=>{U.tab=x;if(x==='hr')U.hrRole=U.hrRole||null;$('#main').scrollTop=0;render()};
+A.cartab=x=>{U.carTab=x;render()};A.tab=x=>{U.tab=x;if(x==='hr')U.hrRole=U.hrRole||null;$('#main').scrollTop=0;render()};
 A.close=()=>{if(U.mg&&!U.mg.fin&&U.sheet&&U.sheet.fn==='mg')toast('Abgebrochen – nichts berechnet.');U.mg=null;closeSheet();render()};
 A.menu=()=>{U.confirmNew=false;openSheet('menu')};
 A.info=x=>openSheet('info',x);
