@@ -1,5 +1,11 @@
 # Changelog – Autohändler
 
+## 0.50.7 – Renault
+- **Renault** mit 42 Fotos: Twingo II, III und E-Tech, Clio III bis VI (auch Grandtour), Captur I und II, Mégane III und IV (auch Coupé und Grandtour), Laguna III, Talisman, Kadjar, Koleos I und II, Arkana, Austral, Rafale, Espace IV und VI, Scénic III, Grand Scénic III und IV, Kangoo II und III, Trafic, Master, 4 E-Tech und 5 E-Tech.
+- **Dacia Duster III** ist neu dabei.
+- Clio IV und Trafic Combi haben jetzt eigene Fotos und passende Baujahre.
+- Die Bilder sind auf vier Dateien verteilt (`bilder4.js` ist neu), damit keine zu groß wird.
+
 ## 0.50.6 – Polestar und Porsche
 - **Porsche** mit 10 Fotos: Cayenne II, Cayenne Coupé, Cayenne Coupé Electric (ab 2026), Panamera II und III, Panamera Sport Turismo, Macan, Macan Electric, Taycan und Taycan Sport Turismo.
 - **Polestar** ist neu dabei: 2, 3 und 4 Coupé, mit eigenem Konfigurator-Design.
