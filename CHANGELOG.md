@@ -1,5 +1,10 @@
 # Changelog – Autohändler
 
+## 0.49.5 – Schwestermodelle nur noch bei reiner Umbenennung
+- Ein Foto wird nur noch geteilt, wenn sich die Autos allein durch Logo/Grill unterscheiden (z. B. Ducato, Boxer und Jumper).
+- 26 Modelle mit eigenen Karosserieteilen werden nicht mehr angeboten, bis es ein eigenes Foto gibt: SEAT Alhambra, Mii, Exeo, Ateca, Leon; Škoda Citigo; VW Caddy Maxi, Caravelle (2025); Peugeot 107, 4007, Partner, Rifter; Opel Combo D und E; Toyota Aygo, Proace City Verso, Proace Verso; Dodge Hornet; Acura CSX und TSX; Hyundai Entourage.
+- Fahrzeuge, die du schon besitzt, bleiben unverändert.
+
 ## 0.49.4 – Kia, Jeep, Land Rover, Lexus und mehr
 - **Kia** mit 40 Fotos: Picanto (3×), Rio (4×), Ceed (3×), XCeed, Optima (2×), Stinger, Venga, Soul (3×), Stonic, e-Niro, Niro, Seltos, Sportage (4×), Sorento (5×), Carens (2×), Carnival, EV3, EV4, EV5, EV6, EV9, PV5.
 - **Land Rover** mit 11 weiteren Fotos: Defender 110, Discovery IV und V, Discovery Sport, Freelander II, Range Rover IV Facelift, Range Rover Sport (2×), Evoque (2×), Velar.
