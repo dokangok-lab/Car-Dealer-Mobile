@@ -1,5 +1,13 @@
 # Changelog – Autohändler
 
+## 0.49.0 – Jede Marke mit eigenem Konfigurator
+- Keine Markenauswahl mehr im Konfigurator: Jede Marke zeigt nur ihre eigenen Modelle. **Volkswagen** und **Volkswagen Nutzfahrzeuge** sind komplett getrennt.
+- Erste Seite ist jetzt eine Modellübersicht mit Foto, Filter (Kleinwagen, SUV, Kombi …) und Ab-Preis.
+- Eigener Auftritt je Marke: Farben, Ecken, Schriftstil, Schrittnamen, Navigation und Auswahlform. Schritte bei VW heißen wie auf volkswagen.de.
+- Nachtmodus in den Farben der Marke statt überall gleich grau.
+- Unsaubere Schrift bei SEAT, Peugeot, Fiat, MINI, Alfa Romeo, Cadillac ersetzt; passendere freie Schriften für VW, Audi, BMW, Porsche, Škoda u. a.
+- Behoben: Preis sprang beim Antippen, Modellname stand doppelt („Multivan Multivan“), Titel lief unter das Schließen-Kreuz.
+
 ## 0.48.0 – Fahrten nacheinander, Azubis & Praktikanten
 - **Nur eine Fahrt zur Zeit:** Du und jeder Fahrer könnt immer nur ein Auto gleichzeitig holen. Ist jemand unterwegs und in weniger als 12 Stunden zurück, wird die nächste Abholung angereiht – mit Abfahrts- und Ankunftszeit. Ab 12 Stunden kommt eine Meldung.
 - Neue Übersicht „Fahrten“ unter Autos.

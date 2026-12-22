@@ -566,3 +566,28 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
+===== albert-sans (woff2) =====
+Copyright 2021 The Albert Sans Project Authors (https://github.com/usted/Albert-Sans) AlbertSans-Italic[wght].ttf: Copyright 2021 The Albert Sans Project Authors (https://github.com/usted/Albert-Sans)
+"Font Software" refers to the set of files released by the Copyright
+SIL Open Font License 1.1, Text siehe oben.
+
+===== outfit (woff2) =====
+Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)
+"Font Software" refers to the set of files released by the Copyright
+SIL Open Font License 1.1, Text siehe oben.
+
+===== hanken-grotesk (woff2) =====
+Copyright 2021 The Hanken Grotesk Project Authors (https://github.com/marcologous/hanken-grotesk) HankenGrotesk-Italic[wght].ttf: Copyright 2021 The Hanken Grotesk Project Authors (https://github.com/marcologous/hanken-grotesk)
+"Font Software" refers to the set of files released by the Copyright
+SIL Open Font License 1.1, Text siehe oben.
+
+===== archivo (woff2) =====
+Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo) Archivo-Italic[wdth,wght].ttf: Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+"Font Software" refers to the set of files released by the Copyright
+SIL Open Font License 1.1, Text siehe oben.
+
+===== montserrat (woff2) =====
+Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat) Montserrat-Italic[wght].ttf: Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)
+"Font Software" refers to the set of files released by the Copyright
+SIL Open Font License 1.1, Text siehe oben.
+
