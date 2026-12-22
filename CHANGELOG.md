@@ -1,5 +1,8 @@
 # Changelog – Autohändler
 
+## 0.47.2
+- **Realismus-Modus:** Kunden schreiben etwa 35 % häufiger an, tagsüber wie nachts. Der normale Modus bleibt unverändert.
+
 ## 0.47.1
 - **Anfragen außerhalb der Öffnungszeiten:** Kunden schreiben weiterhin nachts und an Ruhetagen, warten dann aber geduldig bis zur Öffnung und danach noch 8 bis 14 Stunden. Sie sind etwas entspannter und verhandeln eine Runde länger.
 - Ein kleiner Teil (6 bis 14 %, je nach Wartezeit) springt vor der Öffnung ab.
