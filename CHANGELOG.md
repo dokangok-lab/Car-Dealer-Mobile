@@ -1,5 +1,9 @@
 # Changelog – Autohändler
 
+## 0.50.6 – Polestar und Porsche
+- **Porsche** mit 10 Fotos: Cayenne II, Cayenne Coupé, Cayenne Coupé Electric (ab 2026), Panamera II und III, Panamera Sport Turismo, Macan, Macan Electric, Taycan und Taycan Sport Turismo.
+- **Polestar** ist neu dabei: 2, 3 und 4 Coupé, mit eigenem Konfigurator-Design.
+
 ## 0.50.5 – Peugeot
 - **Peugeot** mit 33 Fotos: 1007, 107, 108, 207, 208 I und II, 2008 I und II, e-2008, 3008 I und III, 307 (auch SW), 308 I, II und III (auch SW), 4007, 4008, 407 (auch SW), 408, 5008 I, II und III, 508 (auch SW), Traveller, iOn und Rifter.
 - 4007 und Rifter sind mit eigenem Foto wieder dabei. Der 208 II zeigt das Facelift und wird deshalb ab Baujahr 2023 angeboten.
