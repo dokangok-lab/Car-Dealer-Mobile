@@ -1,5 +1,12 @@
 # Changelog – Autohändler
 
+## 0.48.0 – Fahrten nacheinander, Azubis & Praktikanten
+- **Nur eine Fahrt zur Zeit:** Du und jeder Fahrer könnt immer nur ein Auto gleichzeitig holen. Ist jemand unterwegs und in weniger als 12 Stunden zurück, wird die nächste Abholung angereiht – mit Abfahrts- und Ankunftszeit. Ab 12 Stunden kommt eine Meldung.
+- Neue Übersicht „Fahrten“ unter Autos.
+- **Unterwegs heißt unterwegs:** Eigene Reparaturen, Aufbereitungen, Checks und Handyfotos pausieren bis zur Rückkehr. Mechaniker arbeiten weiter.
+- **Azubis & Praktikanten** (HR → 🎓 Azubis) ab Spielstart: Praktikanten sind unbezahlt, Azubis bekommen Azubi-Lohn. Alle Bereiche möglich, langsamer und fehleranfälliger, lernen dazu (Tempo, Sorgfalt, Fachwissen, Lernpunkte) bis höchstens 80 % eines 1-Stern-Mitarbeiters. Vorerfahrung bringt bessere Startwerte.
+- Eigene Plätze je Standort: 1 / 2 / 4 / 6. Am Ende der Zeit ist eine Übernahme möglich.
+
 ## 0.47.2
 - **Realismus-Modus:** Kunden schreiben etwa 35 % häufiger an, tagsüber wie nachts. Der normale Modus bleibt unverändert.
 
