@@ -1,5 +1,9 @@
 # Changelog – Autohändler
 
+## 0.50.5 – Peugeot
+- **Peugeot** mit 33 Fotos: 1007, 107, 108, 207, 208 I und II, 2008 I und II, e-2008, 3008 I und III, 307 (auch SW), 308 I, II und III (auch SW), 4007, 4008, 407 (auch SW), 408, 5008 I, II und III, 508 (auch SW), Traveller, iOn und Rifter.
+- 4007 und Rifter sind mit eigenem Foto wieder dabei. Der 208 II zeigt das Facelift und wird deshalb ab Baujahr 2023 angeboten.
+
 ## 0.50.4 – Opel
 - **Opel** mit 34 Fotos: Adam Rocks, Agila, Karl, Corsa D (vor und nach Facelift), E und F, Astra J, K und L (auch Sports Tourer und GTC), Insignia A und B, Ampera, Ampera-e, Meriva (vor und nach Facelift), Zafira B, Tourer und Life, Combo D und E, Vivaro B und C, Mokka A und B, Crossland X, Grandland I und II, Antara.
 - Combo D ist mit eigenem Foto wieder dabei. Vivaro und Zafira Life haben jetzt eigene Opel-Fotos.
