@@ -1,5 +1,13 @@
 # Changelog – Autohändler
 
+## 0.49.4 – Kia, Jeep, Land Rover, Lexus und mehr
+- **Kia** mit 40 Fotos: Picanto (3×), Rio (4×), Ceed (3×), XCeed, Optima (2×), Stinger, Venga, Soul (3×), Stonic, e-Niro, Niro, Seltos, Sportage (4×), Sorento (5×), Carens (2×), Carnival, EV3, EV4, EV5, EV6, EV9, PV5.
+- **Land Rover** mit 11 weiteren Fotos: Defender 110, Discovery IV und V, Discovery Sport, Freelander II, Range Rover IV Facelift, Range Rover Sport (2×), Evoque (2×), Velar.
+- **Neue Marken:** Jeep (9), Lexus (13), KGM, SsangYong und Lynk & Co – jede mit eigenem Konfigurator.
+- **Außerdem:** Lancia Ypsilon III und Toyota RAV4 III.
+- **Schwestermodelle:** KGM Korando und Rexton, SsangYong Torres EVX, Chrysler Ypsilon, Hyundai Entourage.
+- Fotos auf drei Bilddateien verteilt (`bilder3.js` ist neu und muss mit hochgeladen werden).
+
 ## 0.49.3 – Hyundai, Jaguar, Infiniti und mehr
 - **Hyundai** mit 32 Fotos: i10 (3×), i20 (2×) und i20 Coupe, i30 (3 Generationen) samt Kombi und i30 N, i40 Kombi, ix20, ix35, Bayon, Inster, IONIQ, IONIQ 5, IONIQ 9, Kona (4×), Tucson (3×, auch der neue 2027er), Santa Fe (4×), H-1.
 - **Neue Marken:** Jaguar (E-PACE, F-PACE, I-PACE, X-Type, XE, XF, XF Sportbrake), Infiniti (Q30, QX30, Q50, M, QX50, QX70), Land Rover (Range Rover IV), Iveco (Daily) und Jaecoo (5 und 7).
