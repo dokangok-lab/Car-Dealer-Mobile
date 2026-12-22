@@ -1,5 +1,9 @@
 # Changelog – Autohändler
 
+## 0.50.1 – MINI
+- **MINI** mit 8 Fotos: 3-Türer, 5-Türer, Aceman, Clubman I und II, Countryman I, II und III.
+- Der 3-Türer (F56) hat jetzt ein Foto; Bauzeit (2021–2024) und Motoren passen dazu, neu ist der elektrische Cooper SE.
+
 ## 0.50.0 – Durchschnittspreise und Gesamtdauer
 - **Ø-Verkaufspreis:** Zu jedem gebrauchten Auto siehst du, für wie viel vergleichbare Autos im Schnitt verkauft werden – nach Modell, Motor, Ausstattungslinie, Baujahr, Kilometerstand und Zustand. Aufgeklappt mit Vergleich nach Zustand, Kilometern und Linien. Bei Inseraten, Auktionen und deinen eigenen Autos.
 - **Deine Verkäufe** werden ab jetzt mitgezählt und als eigener Durchschnitt angezeigt.
