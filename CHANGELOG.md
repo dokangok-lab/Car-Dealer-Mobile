@@ -1,5 +1,13 @@
 # Changelog – Autohändler
 
+## 0.50.3 – Nissan
+- **Nissan** mit 22 Fotos: Micra IV (vor und nach Facelift), V und E-Micra, Note I und II, Juke, Qashqai II und III, X-Trail I, III und IV, Leaf II (vor und nach Facelift), Ariya, Pulsar, Almera Classic, Murano, Pathfinder, NV200, NV400 und Primastar.
+- Der Qashqai II zeigt das Facelift und wird deshalb erst ab Baujahr 2017 angeboten.
+
+## 0.50.2 – Mitsubishi und NIO
+- **Mitsubishi** mit 11 Fotos: Colt, ASX I und II, Eclipse Cross, Grandis, L200, Outlander II, III und IV, Pajero und i-MiEV (jetzt mit eigenem Foto).
+- **NIO** ist neu dabei: EL6 und EL7, mit eigenem Konfigurator-Design.
+
 ## 0.50.1 – MINI
 - **MINI** mit 8 Fotos: 3-Türer, 5-Türer, Aceman, Clubman I und II, Countryman I, II und III.
 - Der 3-Türer (F56) hat jetzt ein Foto; Bauzeit (2021–2024) und Motoren passen dazu, neu ist der elektrische Cooper SE.
