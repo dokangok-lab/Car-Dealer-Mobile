@@ -1,5 +1,14 @@
 # Changelog – Autohändler
 
+## 0.49.6 – Mercedes-Benz, Mazda und Maserati
+- **Mercedes-Benz** mit 75 Fotos: A- bis S-Klasse, CLA, CLS, GLA bis GLS, G-, R- und X-Klasse, EQ-Modelle, zwei Maybach, V-Klasse, Vito, Viano, Citan und Sprinter.
+- **Mercedes-Benz Vans** ist im Konfigurator eine eigene Marke, getrennt von den Pkw.
+- **Mazda** mit 21 Fotos: 2 (3×), 3 (5×), 5 (2×), 6 (3×), CX-3, CX-30, CX-5 (2×), CX-60, CX-7, CX-80, MX-30.
+- **Maserati** neu: Levante.
+- **Reine Umbenennungen:** Toyota Yaris IV (= Mazda2 Hybrid), Freightliner Sprinter (US).
+- Flottenautos zählen jetzt auch bei Nutzfahrzeug-Marken für den richtigen Vertrag.
+- A-Klasse W176, C-Klasse W205, E-Klasse W212 und GLC X253 haben jetzt Fotos; Bauzeit und Motoren passen zum Foto.
+
 ## 0.49.5 – Schwestermodelle nur noch bei reiner Umbenennung
 - Ein Foto wird nur noch geteilt, wenn sich die Autos allein durch Logo/Grill unterscheiden (z. B. Ducato, Boxer und Jumper).
 - 26 Modelle mit eigenen Karosserieteilen werden nicht mehr angeboten, bis es ein eigenes Foto gibt: SEAT Alhambra, Mii, Exeo, Ateca, Leon; Škoda Citigo; VW Caddy Maxi, Caravelle (2025); Peugeot 107, 4007, Partner, Rifter; Opel Combo D und E; Toyota Aygo, Proace City Verso, Proace Verso; Dodge Hornet; Acura CSX und TSX; Hyundai Entourage.
