@@ -1,5 +1,12 @@
 # Changelog – Autohändler
 
+## 0.50.0 – Durchschnittspreise und Gesamtdauer
+- **Ø-Verkaufspreis:** Zu jedem gebrauchten Auto siehst du, für wie viel vergleichbare Autos im Schnitt verkauft werden – nach Modell, Motor, Ausstattungslinie, Baujahr, Kilometerstand und Zustand. Aufgeklappt mit Vergleich nach Zustand, Kilometern und Linien. Bei Inseraten, Auktionen und deinen eigenen Autos.
+- **Deine Verkäufe** werden ab jetzt mitgezählt und als eigener Durchschnitt angezeigt.
+- **Gesamtdauer der Reparaturen:** Unter den Mängeln steht, wie lange alle Reparaturen zusammen dauern, was sie kosten und wann das Auto fertig ist – schon bevor du startest.
+- **Werkstatt-Fenster:** Gesamtdauer für alle Autos und pro Auto.
+- Endzeiten berücksichtigen jetzt wartende Autos, mehrere Mechaniker und langsamere Azubis.
+
 ## 0.49.6 – Mercedes-Benz, Mazda und Maserati
 - **Mercedes-Benz** mit 75 Fotos: A- bis S-Klasse, CLA, CLS, GLA bis GLS, G-, R- und X-Klasse, EQ-Modelle, zwei Maybach, V-Klasse, Vito, Viano, Citan und Sprinter.
 - **Mercedes-Benz Vans** ist im Konfigurator eine eigene Marke, getrennt von den Pkw.
