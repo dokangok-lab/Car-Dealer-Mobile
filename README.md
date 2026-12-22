@@ -1,6 +1,6 @@
 <p align="center"><img src="icon-180.png" width="128" alt="Autohändler-Icon"></p>
 
-# Autohändler · v0.49.1
+# Autohändler · v0.49.2
 
 Autohändler-Tycoon im Browser, gemacht fürs Handy. Kauf Gebrauchtwagen, verhandle, schraub, tune und verkauf mit Gewinn – und bau dein Unternehmen vom Hinterhof bis zum Showroom aus. Läuft komplett offline, ohne Anmeldung und ohne Server.
 
@@ -37,7 +37,7 @@ Du brauchst nur ein kostenloses GitHub-Konto. Es gibt zwei Wege:
    Der Ordner `cloudflare/` ist nur für Push-Benachrichtigungen nötig und kann weggelassen werden.
 4. **Settings → Pages** einschalten wie bei Weg A, Schritt 2–4.
 
-> Tipp: Beim Hochladen am iPhone dürfen mehrere Dateien auf einmal markiert werden. `bilder.js` und `bilder2.js` sind groß (ca. 13 und 15 MB) – bei schlechtem Netz kann das etwas dauern.
+> Tipp: Beim Hochladen am iPhone dürfen mehrere Dateien auf einmal markiert werden. `bilder.js` und `bilder2.js` sind groß (ca. 13 und 17 MB) – bei schlechtem Netz kann das etwas dauern.
 
 ---
 
@@ -45,8 +45,8 @@ Du brauchst nur ein kostenloses GitHub-Konto. Es gibt zwei Wege:
 
 1. Datei bearbeiten (am Computer mit einem Texteditor oder direkt auf GitHub über das ✏️-Symbol).
 2. **Ganz wichtig – Versionsnummer erhöhen**, sonst zeigen bereits installierte Apps weiter die alte Version (Offline-Cache):
-   - in `index.html` die Zeile `const VERSION='0.49.1';`
-   - in `sw.js` die Zeile `const VERSION = 'autohaendler-0.49.1';`
+   - in `index.html` die Zeile `const VERSION='0.49.2';`
+   - in `sw.js` die Zeile `const VERSION = 'autohaendler-0.49.2';`
    Beide auf dieselbe neue Nummer setzen, z. B. `0.47.3`.
 3. Geänderte Dateien hochladen (**Add file → Upload files**, gleichnamige Dateien werden ersetzt) → **Commit changes**.
 4. Nach 1–2 Minuten ist die neue Version online. Die App holt sie beim nächsten Start (eventuell einmal schließen und neu öffnen).
@@ -136,7 +136,7 @@ Alles liegt im Hauptordner – es gibt keine weiteren Unterordner. Alte Ordner `
 **Herkunft der Fotos:** Fahrzeugfotos © Volkswagen AG
 - **Volkswagen Online-Konfigurator** (https://www.volkswagen.de) – Fahrzeugansichten in den einzelnen Lackfarben, Felgen, Ausstattungslinien und Pakete (z. B. T-Roc Cabrio, ID.7 Tourer)
 - **Volkswagen Newsroom** – Pressebilder (https://www.volkswagen-newsroom.com/de/bilder/alben)
- Schriften Montserrat, Gelasio, DM Sans, Anton, Open Sans und Roboto unter SIL Open Font License (siehe `FONTS-OFL.txt`). Audi-Fotos © AUDI AG, BMW-Fotos © BMW AG, BYD/Cadillac/Chevrolet/Chrysler/Citroën/Cupra/Dacia/Daihatsu/Dodge/DS/Fiat/Ford-Fotos © jeweilige Hersteller, Alfa-Romeo-Fotos © Alfa Romeo (Stellantis), Fahrzeugansichten der Hersteller.
+ Schriften Montserrat, Gelasio, DM Sans, Anton, Open Sans und Roboto unter SIL Open Font License (siehe `FONTS-OFL.txt`). Audi-Fotos © AUDI AG, BMW-Fotos © BMW AG, BYD/Cadillac/Chevrolet/Chrysler/Citroën/Cupra/Dacia/Daihatsu/Dodge/DS/Fiat/Ford/Honda/Genesis-Fotos © jeweilige Hersteller, Alfa-Romeo-Fotos © Alfa Romeo (Stellantis), Fahrzeugansichten der Hersteller.
  Alle Rechte an Fotos, Marken, Modellnamen und Logos liegen bei der Volkswagen AG bzw. den jeweiligen Inhabern.
 
 **Bearbeitung:** Für das Spiel freigestellt, teilweise gespiegelt, verkleinert und zum Umlackieren eingefärbt; Ausstattungs-Varianten (z. B. Bodykit, LED-Scheinwerfer) teilweise aus mehreren Fotos zusammengesetzt.

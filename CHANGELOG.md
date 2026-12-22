@@ -1,5 +1,11 @@
 # Changelog – Autohändler
 
+## 0.49.2 – Honda, Genesis und weitere Ford
+- **Neue Marke Honda** mit 19 Fotos: Jazz (3 Generationen), Civic IX, Civic Tourer, Civic Limousine (VIII und X), Civic Type R FL5, Accord Tourer (VII und VIII), HR-V II und III, ZR-V, CR-V II bis VI, FR-V.
+- **Neue Marke Genesis:** G70 Shooting Brake, GV60, GV70, GV80 (Facelift).
+- **Ford:** Edge, Explorer (US), Explorer Elektro, Mustang Mach-E GT.
+- **Schwestermodelle:** Acura TSX Sport Wagon (Accord Tourer) und Acura CSX (Civic Limousine).
+
 ## 0.49.1 – Hersteller-Seite, Update-Hinweis
 - Caravelle steht jetzt bei VW Nutzfahrzeuge statt bei VW.
 - Hersteller-Seite neu: Auto-Foto, Schriftstil und Farbe der Marke statt Kreise mit Buchstaben. Ab-Preis passt jetzt zum Konfigurator.
