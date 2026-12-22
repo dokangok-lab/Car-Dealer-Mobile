@@ -1,5 +1,11 @@
 # Changelog – Autohändler
 
+## 0.50.9 – Toyota
+- **37 neue Toyota-Fotos:** vom Yaris I bis zum bZ4X Facelift, 34 davon sind neue Modelle.
+- Yaris IV, RAV4 V und Corolla (E21) haben jetzt eigene Fotos.
+- RAV4 als Plug-in Hybrid und die aktuellen Corolla-Hybride (140 und 196 PS) ergänzt.
+- bZ4X Facelift und Urban Cruiser gibt es ab dem Spieljahr 2026.
+
 ## 0.50.8 – Von Saab bis Zeekr
 - **95 neue Fotos:** Saab (3), SEAT (17), Škoda (29), smart (1), SsangYong (5), Subaru (18), Suzuki (16), Tesla (4), XPeng (1), Zeekr (1).
 - **Neue Marken:** Saab, smart, Subaru, Suzuki, Tesla, XPeng und Zeekr mit eigenem Konfigurator-Design.

@@ -1,6 +1,6 @@
 <p align="center"><img src="icon-180.png" width="128" alt="Autohändler-Icon"></p>
 
-# Autohändler · v0.50.8
+# Autohändler · v0.50.9
 
 Autohändler-Tycoon im Browser, gemacht fürs Handy. Kauf Gebrauchtwagen, verhandle, schraub, tune und verkauf mit Gewinn – und bau dein Unternehmen vom Hinterhof bis zum Showroom aus. Läuft komplett offline, ohne Anmeldung und ohne Server.
 
@@ -37,7 +37,7 @@ Du brauchst nur ein kostenloses GitHub-Konto. Es gibt zwei Wege:
    Der Ordner `cloudflare/` ist nur für Push-Benachrichtigungen nötig und kann weggelassen werden.
 4. **Settings → Pages** einschalten wie bei Weg A, Schritt 2–4.
 
-> Tipp: Beim Hochladen am iPhone dürfen mehrere Dateien auf einmal markiert werden. `bilder.js`, `bilder2.js`, `bilder3.js` und `bilder4.js` sind groß (ca. 13, 18, 13 und 10 MB) – bei schlechtem Netz kann das etwas dauern.
+> Tipp: Beim Hochladen am iPhone dürfen mehrere Dateien auf einmal markiert werden. `bilder.js`, `bilder2.js`, `bilder3.js` und `bilder4.js` sind groß (ca. 13, 18, 13 und 11 MB) – bei schlechtem Netz kann das etwas dauern.
 
 ---
 
@@ -45,8 +45,8 @@ Du brauchst nur ein kostenloses GitHub-Konto. Es gibt zwei Wege:
 
 1. Datei bearbeiten (am Computer mit einem Texteditor oder direkt auf GitHub über das ✏️-Symbol).
 2. **Ganz wichtig – Versionsnummer erhöhen**, sonst zeigen bereits installierte Apps weiter die alte Version (Offline-Cache):
-   - in `index.html` die Zeile `const VERSION='0.50.8';`
-   - in `sw.js` die Zeile `const VERSION = 'autohaendler-0.50.8';`
+   - in `index.html` die Zeile `const VERSION='0.50.9';`
+   - in `sw.js` die Zeile `const VERSION = 'autohaendler-0.50.9';`
    Beide auf dieselbe neue Nummer setzen, z. B. `0.47.3`.
 3. Geänderte Dateien hochladen (**Add file → Upload files**, gleichnamige Dateien werden ersetzt) → **Commit changes**.
 4. Nach 1–2 Minuten ist die neue Version online. Die App holt sie beim nächsten Start (eventuell einmal schließen und neu öffnen).
