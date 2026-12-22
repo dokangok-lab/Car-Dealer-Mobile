@@ -1,5 +1,11 @@
 # Changelog – Autohändler
 
+## 0.50.11 – Fehlende Bilder behoben
+- **Fragezeichen statt Autos** nach einem Update sind weg: Neue Spielseite und alte Bilderpakete können nicht mehr gemischt werden.
+- Updates laden nur noch die Bilderpakete, die sich geändert haben, und machen nach einem Abbruch dort weiter.
+- Fehlt ein Bild trotzdem, zeigt das Spiel eine Silhouette und lädt das Paket automatisch nach.
+- Die Bilderdateien heißen jetzt `bilder-1-….js` bis `bilder-4-….js`.
+
 ## 0.50.10 – Volvo
 - **21 neue Volvo-Fotos** für 24 Modelle, vom XC90 I bis zum ES90.
 - XC60 II hat jetzt ein eigenes Foto und mehr Motoren.

@@ -1,10 +1,24 @@
 // Offline-Cache. Bei jedem Update VERSION erhöhen.
 // Alles, was das Spiel braucht, wird beim Installieren lokal gespeichert – danach läuft es komplett ohne Internet.
-const VERSION = 'autohaendler-0.50.10';
-const FILES = ['./', './index.html', './bilder.js', './bilder2.js', './bilder3.js', './bilder4.js', './manrope.ttf', './figtree.ttf', './f-inter.ttf', './f-nunito.ttf', './f-jbmono.ttf', './f-source.ttf', './f-montserrat.woff2', './f-gelasio.ttf', './f-dmsans.ttf', './f-anton.ttf', './f-opensans.ttf', './f-roboto.ttf', './f-archivo.woff2', './f-albert.woff2', './f-hanken.woff2', './f-outfit.woff2', './f-outfit-ext.woff2', './manifest.webmanifest', './favicon.svg', './logo.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png', './icon-180.png', './icon-1024.png', './icon-any-192.png', './icon-any-512.png'];
+const VERSION = 'autohaendler-0.50.11';
+// Bilderpakete tragen einen Fingerabdruck im Namen (schreibt mk_bilder.py). Gleicher Name = gleicher Inhalt.
+const BILDER = ['./bilder-1-b20d58b4.js', './bilder-2-32d1e888.js', './bilder-3-c71dd71b.js', './bilder-4-627e19f1.js'];
+const FILES = ['./', './index.html', './manrope.ttf', './figtree.ttf', './f-inter.ttf', './f-nunito.ttf', './f-jbmono.ttf', './f-source.ttf', './f-montserrat.woff2', './f-gelasio.ttf', './f-dmsans.ttf', './f-anton.ttf', './f-opensans.ttf', './f-roboto.ttf', './f-archivo.woff2', './f-albert.woff2', './f-hanken.woff2', './f-outfit.woff2', './f-outfit-ext.woff2', './manifest.webmanifest', './favicon.svg', './logo.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png', './icon-180.png', './icon-1024.png', './icon-any-192.png', './icon-any-512.png'];
 
+// Unveränderte Bilderpakete werden aus dem alten Speicher übernommen statt neu geladen.
+// Jede fertige Datei bleibt liegen: Bricht das Laden ab, geht es beim nächsten Mal dort weiter.
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
+  e.waitUntil((async () => {
+    const c = await caches.open(VERSION);
+    await c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })));
+    for (const f of BILDER) {
+      if (await c.match(f)) continue;
+      const r = await caches.match(f) || await fetch(f);
+      if (!r.ok) throw new Error(f);
+      await c.put(f, r);
+    }
+    await self.skipWaiting();
+  })());
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== VERSION).map(x => caches.delete(x)))).then(() => self.clients.claim()));
@@ -29,7 +43,11 @@ self.addEventListener('fetch', e => {
     }));
     return;
   }
-  // Alles andere (Bilder, Schrift, Icons, bilder.js): zuerst lokal, sonst laden und merken
+  if (/\/bilder-\d-[0-9a-f]+\.js$/.test(url.pathname)) {
+    e.respondWith(caches.match(e.request, { ignoreSearch: true }).then(hit => hit || fetch(e.request).then(r => store(e.request, r))));
+    return;
+  }
+  // Alles andere (Schrift, Icons): zuerst lokal, sonst laden und merken
   e.respondWith(fromCache(e.request).then(hit => hit || fetch(e.request).then(r => store(e.request, r))));
 });
 

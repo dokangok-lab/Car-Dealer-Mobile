@@ -1,6 +1,6 @@
 <p align="center"><img src="icon-180.png" width="128" alt="Autohändler-Icon"></p>
 
-# Autohändler · v0.50.10
+# Autohändler · v0.50.11
 
 Autohändler-Tycoon im Browser, gemacht fürs Handy. Kauf Gebrauchtwagen, verhandle, schraub, tune und verkauf mit Gewinn – und bau dein Unternehmen vom Hinterhof bis zum Showroom aus. Läuft komplett offline, ohne Anmeldung und ohne Server.
 
@@ -37,7 +37,7 @@ Du brauchst nur ein kostenloses GitHub-Konto. Es gibt zwei Wege:
    Der Ordner `cloudflare/` ist nur für Push-Benachrichtigungen nötig und kann weggelassen werden.
 4. **Settings → Pages** einschalten wie bei Weg A, Schritt 2–4.
 
-> Tipp: Beim Hochladen am iPhone dürfen mehrere Dateien auf einmal markiert werden. `bilder.js`, `bilder2.js`, `bilder3.js` und `bilder4.js` sind groß (ca. 13, 18, 13 und 12 MB) – bei schlechtem Netz kann das etwas dauern.
+> Tipp: Beim Hochladen am iPhone dürfen mehrere Dateien auf einmal markiert werden. Die vier Dateien `bilder-1-….js` bis `bilder-4-….js` sind groß (ca. 13, 18, 13 und 12 MB) – bei schlechtem Netz kann das etwas dauern.
 
 ---
 
@@ -45,8 +45,8 @@ Du brauchst nur ein kostenloses GitHub-Konto. Es gibt zwei Wege:
 
 1. Datei bearbeiten (am Computer mit einem Texteditor oder direkt auf GitHub über das ✏️-Symbol).
 2. **Ganz wichtig – Versionsnummer erhöhen**, sonst zeigen bereits installierte Apps weiter die alte Version (Offline-Cache):
-   - in `index.html` die Zeile `const VERSION='0.50.10';`
-   - in `sw.js` die Zeile `const VERSION = 'autohaendler-0.50.10';`
+   - in `index.html` die Zeile `const VERSION='0.50.11';`
+   - in `sw.js` die Zeile `const VERSION = 'autohaendler-0.50.11';`
    Beide auf dieselbe neue Nummer setzen, z. B. `0.47.3`.
 3. Geänderte Dateien hochladen (**Add file → Upload files**, gleichnamige Dateien werden ersetzt) → **Commit changes**.
 4. Nach 1–2 Minuten ist die neue Version online. Die App holt sie beim nächsten Start (eventuell einmal schließen und neu öffnen).
@@ -55,15 +55,15 @@ Du brauchst nur ein kostenloses GitHub-Konto. Es gibt zwei Wege:
 | Datei | Inhalt |
 |---|---|
 | `index.html` | Das komplette Spiel: Regeln, Fahrzeugdaten, Preise, Oberfläche |
-| `bilder.js` | VW-Fotos (als Daten in `window.IMG`, Schlüssel = ursprünglicher Dateipfad) |
-| `bilder2.js` | Fotos der Marken A bis H und Felgenbilder |
-| `bilder3.js` | Fotos der Marken I bis O |
-| `bilder4.js` | Fotos der Marken P bis Z (ohne VW) |
+| `bilder-1-….js` | VW-Fotos (als Daten in `window.IMG`, Schlüssel = ursprünglicher Dateipfad) |
+| `bilder-2-….js` | Fotos der Marken A bis H und Felgenbilder |
+| `bilder-3-….js` | Fotos der Marken I bis O |
+| `bilder-4-….js` | Fotos der Marken P bis Z (ohne VW) |
 | `sw.js` | Offline-Cache und Push-Empfang |
 | `manifest.webmanifest` | App-Name, Farben und Icons für die Installation |
 | `CHANGELOG.md` | Was sich in welcher Version geändert hat |
 
-Für reine Spieländerungen reichen meist `index.html` + `sw.js`. `bilder.js`, `bilder2.js`, `bilder3.js` und `bilder4.js` nur ersetzen, wenn neue Fotos dazukommen.
+Für reine Spieländerungen reichen meist `index.html` + `sw.js`. Die Bilderpakete `bilder-1-….js` bis `bilder-4-….js` nur hochladen, wenn sich ihr Name geändert hat (der Zusatz ist ein Fingerabdruck des Inhalts). Die alten Dateien mit anderem Zusatz und die früheren `bilder.js` bis `bilder4.js` kannst du dann löschen.
 
 **Eigenes App-Icon:** iPhone: `icon-180.png` (+ 192/512/1024) quadratisch, **ohne** durchsichtige Ecken und **ohne** eigene Abrundung. Android: `icon-any-192.png` / `icon-any-512.png` abgerundet mit durchsichtigen Ecken, dazu `icon-maskable-512.png` (Motiv mit viel Rand). Danach in `index.html` die Zahl bei `icon-180.png?v=3` erhöhen und die App vom Home-Bildschirm löschen und neu hinzufügen.
 
@@ -104,10 +104,10 @@ Auf dem iPhone funktioniert Push nur, wenn das Spiel vom Home-Bildschirm gestart
 
 ```
 index.html            Das Spiel
-bilder.js             VW-Fotos
-bilder2.js            Fotos der Marken A–H + Felgenbilder
-bilder3.js            Fotos der Marken I–O
-bilder4.js            Fotos der Marken P–Z (ohne VW)
+bilder-1-….js         VW-Fotos
+bilder-2-….js         Fotos der Marken A–H + Felgenbilder
+bilder-3-….js         Fotos der Marken I–O
+bilder-4-….js         Fotos der Marken P–Z (ohne VW)
 sw.js                 Offline-Cache + Push
 manifest.webmanifest  App-Installation
 manrope.ttf           Schrift fürs Spiel (lokal, offline)
