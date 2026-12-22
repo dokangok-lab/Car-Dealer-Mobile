@@ -1,5 +1,12 @@
 # Changelog – Autohändler
 
+## 0.50.8 – Von Saab bis Zeekr
+- **95 neue Fotos:** Saab (3), SEAT (17), Škoda (29), smart (1), SsangYong (5), Subaru (18), Suzuki (16), Tesla (4), XPeng (1), Zeekr (1).
+- **Neue Marken:** Saab, smart, Subaru, Suzuki, Tesla, XPeng und Zeekr mit eigenem Konfigurator-Design.
+- **KGM Torres** nutzt das Foto des baugleichen SsangYong Torres.
+- SEAT Mii, Alhambra, Exeo ST, Ateca, Leon und Škoda Citigo sind mit eigenen Fotos wieder dabei.
+- STI und Aero zählen jetzt als Sportmodelle.
+
 ## 0.50.7 – Renault
 - **Renault** mit 42 Fotos: Twingo II, III und E-Tech, Clio III bis VI (auch Grandtour), Captur I und II, Mégane III und IV (auch Coupé und Grandtour), Laguna III, Talisman, Kadjar, Koleos I und II, Arkana, Austral, Rafale, Espace IV und VI, Scénic III, Grand Scénic III und IV, Kangoo II und III, Trafic, Master, 4 E-Tech und 5 E-Tech.
 - **Dacia Duster III** ist neu dabei.
