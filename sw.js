@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jedem Update VERSION erhöhen.
 // Alles, was das Spiel braucht, wird beim Installieren lokal gespeichert – danach läuft es komplett ohne Internet.
-const VERSION = 'autohaendler-0.49.0';
+const VERSION = 'autohaendler-0.49.1';
 const FILES = ['./', './index.html', './bilder.js', './bilder2.js', './manrope.ttf', './figtree.ttf', './f-inter.ttf', './f-nunito.ttf', './f-jbmono.ttf', './f-source.ttf', './f-montserrat.woff2', './f-gelasio.ttf', './f-dmsans.ttf', './f-anton.ttf', './f-opensans.ttf', './f-roboto.ttf', './f-archivo.woff2', './f-albert.woff2', './f-hanken.woff2', './f-outfit.woff2', './f-outfit-ext.woff2', './manifest.webmanifest', './favicon.svg', './logo.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png', './icon-180.png', './icon-1024.png', './icon-any-192.png', './icon-any-512.png'];
 
 self.addEventListener('install', e => {
@@ -16,7 +16,7 @@ const store = (req, r) => { if (r && r.ok) { const c = r.clone(); caches.open(VE
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET') return;
   const url = new URL(e.request.url);
-  if (url.origin !== location.origin) return;
+  if (url.origin !== location.origin || url.searchParams.has('u')) return;
   const page = e.request.mode === 'navigate' || /\/(index\.html)?$/.test(url.pathname);
   if (page) {
     // Seite: kurz im Netz nach einem Update schauen (max. 2,5 s), sonst sofort die lokale Kopie
@@ -24,7 +24,7 @@ self.addEventListener('fetch', e => {
       let done = false;
       const fallback = () => fromCache('./index.html').then(r => { if (!done && r) { done = true; res(r); } });
       const t = setTimeout(fallback, 2500);
-      fetch(e.request).then(r => { clearTimeout(t); store('./index.html', r); if (!done) { done = true; res(r); } })
+      fetch(new Request(e.request.url, { cache: 'no-cache', credentials: 'same-origin' })).then(r => { clearTimeout(t); store('./index.html', r); if (!done) { done = true; res(r); } })
         .catch(() => { clearTimeout(t); fromCache('./index.html').then(r => { if (!done) { done = true; res(r || Response.error()); } }); });
     }));
     return;

@@ -401,11 +401,80 @@ html[data-th=light] .lc2 .pic{background:radial-gradient(60% 70% at 50% 38%,#fff
 /* --- Icons feiner --- */
 svg.ic{stroke-width:1.75}
 /* --- Hersteller-Auswahl --- */
-.mfg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.mfc{display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;padding:16px 14px;border-radius:20px;background:var(--gl);border:1px solid var(--glb);color:var(--ink);min-height:150px}
-.mfc b{font-size:17px;font-weight:700;margin-top:8px}
-.mfl{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:16px;letter-spacing:.02em;background:var(--acg);color:var(--acx);box-shadow:0 6px 18px rgba(var(--acr),.25)}
-.mfx{opacity:.55;border-style:dashed}.mfx .mfl{background:transparent;border:1.5px dashed var(--mu);color:var(--mu);box-shadow:none}
+.mfg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.mfc{position:relative;overflow:hidden;display:flex;flex-direction:column;text-align:left;padding:10px 14px 15px;border-radius:18px;background:var(--mb);color:var(--mi);min-width:0}
+.mfc::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--ma)}
+.mfc .p{height:84px;display:flex;align-items:center;justify-content:center;margin:0 -4px 8px}.mfc .p img{max-width:100%;max-height:82px;width:auto!important;height:auto;margin:0!important;filter:drop-shadow(0 8px 6px rgba(0,0,0,.28))}.mfc .p svg{max-width:92%;max-height:80px;height:auto}
+.mfc b{font-family:inherit!important;font-size:20px;line-height:1.12;font-weight:var(--mw);text-transform:var(--mt);letter-spacing:var(--ml);font-stretch:var(--ms);overflow-wrap:break-word;hyphens:auto}
+.mfc small{font-family:Manrope,sans-serif!important;font-size:12px;letter-spacing:-.01em;color:var(--mm);margin-top:4px}.mfc .co{margin-top:6px;font-size:12px;font-weight:600}
+.mf-vw{--mb:#eef1f5;--mi:#001e50;--mm:#5f6f8a;--ma:#001e50;font-family:BAlbert,Manrope,sans-serif;--mw:400;--mt:none;--ml:-.015em;--ms:100%}
+html[data-nd="1"] .mf-vw{--mb:#0a2147;--mi:#fff;--mm:#b4bec8;--ma:#fff}
+.mf-vwnutzfahrzeuge{--mb:#dfe8f1;--mi:#001e50;--mm:#5f6f8a;--ma:#001e50;font-family:BAlbert,Manrope,sans-serif;--mw:700;--mt:none;--ml:-.01em;--ms:100%}
+html[data-nd="1"] .mf-vwnutzfahrzeuge{--mb:#10293f;--mi:#fff;--mm:#b4bec8;--ma:#fff}
+.mf-audi{--mb:#f2f2f2;--mi:#000;--mm:#666;--ma:#000;font-family:BArch,Manrope,sans-serif;--mw:400;--mt:none;--ml:-.01em;--ms:125%}
+html[data-nd="1"] .mf-audi{--mb:#191919;--mi:#fff;--mm:#b4bec8;--ma:#fff}
+.mf-bmw{--mb:#f0f0f0;--mi:#262626;--mm:#6b6b6b;--ma:#1c69d4;font-family:BHanken,Manrope,sans-serif;--mw:700;--mt:none;--ml:0;--ms:100%}
+html[data-nd="1"] .mf-bmw{--mb:#1a2128;--mi:#fff;--mm:#b4bec8;--ma:#1c69d4}
+.mf-mercedesbenz{--mb:#1c1c1c;--mi:#fff;--mm:#9f9f9f;--ma:#0078d6;font-family:BGelasio,Georgia,serif;--mw:400;--mt:none;--ml:0;--ms:100%}
+html[data-nd="1"] .mf-mercedesbenz{--mb:#1a1a1a;--mi:#fff;--mm:#b4bec8;--ma:#0078d6}
+.mf-porsche{--mb:#eeeff2;--mi:#010205;--mm:#626669;--ma:#010205;font-family:BHanken,Manrope,sans-serif;--mw:400;--mt:none;--ml:-.005em;--ms:100%}
+html[data-nd="1"] .mf-porsche{--mb:#1c1c22;--mi:#fff;--mm:#b4bec8;--ma:#fbfcff}
+.mf-skoda{--mb:#dff3e8;--mi:#0e3a2f;--mm:#5a6b66;--ma:#78faae;font-family:BOutfit,Manrope,sans-serif;--mw:400;--mt:none;--ml:-.01em;--ms:100%}
+html[data-nd="1"] .mf-skoda{--mb:#14493c;--mi:#fff;--mm:#b4bec8;--ma:#78faae}
+.mf-seat{--mb:#f6f2ee;--mi:#1b1b1b;--mm:#6b6b6b;--ma:#ea5d1a;font-family:BMont,Manrope,sans-serif;--mw:600;--mt:none;--ml:-.02em;--ms:100%}
+html[data-nd="1"] .mf-seat{--mb:#251d18;--mi:#fff;--mm:#b4bec8;--ma:#ea5d1a}
+.mf-cupra{--mb:#1d2d32;--mi:#eef1f1;--mm:#95a3a7;--ma:#c58a66;font-family:BArch,Manrope,sans-serif;--mw:600;--mt:uppercase;--ml:.02em;--ms:112%}
+html[data-nd="1"] .mf-cupra{--mb:#162124;--mi:#fff;--mm:#b4bec8;--ma:#c58a66}
+.mf-opel{--mb:#f4f4f4;--mi:#1d1d1b;--mm:#6b6b6b;--ma:#f7ff14;font-family:BHanken,Manrope,sans-serif;--mw:800;--mt:none;--ml:-.02em;--ms:100%}
+html[data-nd="1"] .mf-opel{--mb:#27292c;--mi:#fff;--mm:#b4bec8;--ma:#f7ff14}
+.mf-ford{--mb:#e6eefa;--mi:#00095b;--mm:#4d4d6a;--ma:#066fef;font-family:BHanken,Manrope,sans-serif;--mw:600;--mt:none;--ml:-.01em;--ms:100%}
+html[data-nd="1"] .mf-ford{--mb:#0b1450;--mi:#fff;--mm:#b4bec8;--ma:#066fef}
+.mf-toyota{--mb:#f0f0f1;--mi:#282830;--mm:#6a6b70;--ma:#eb0a1e;font-family:BRoboto,Manrope,sans-serif;--mw:700;--mt:none;--ml:0;--ms:100%}
+html[data-nd="1"] .mf-toyota{--mb:#25252c;--mi:#fff;--mm:#b4bec8;--ma:#eb0a1e}
+.mf-hyundai{--mb:#e9e1d8;--mi:#002c5f;--mm:#5f6b7a;--ma:#002c5f;font-family:BOpen,Manrope,sans-serif;--mw:500;--mt:none;--ml:-.02em;--ms:100%}
+html[data-nd="1"] .mf-hyundai{--mb:#0d2747;--mi:#fff;--mm:#b4bec8;--ma:#e4dcd3}
+.mf-kia{--mb:#e9edf0;--mi:#05141f;--mm:#697279;--ma:#05141f;font-family:BOutfit,Manrope,sans-serif;--mw:600;--mt:none;--ml:-.01em;--ms:100%}
+html[data-nd="1"] .mf-kia{--mb:#10232f;--mi:#fff;--mm:#b4bec8;--ma:#fff}
+.mf-renault{--mb:#f2f2f2;--mi:#000;--mm:#666;--ma:#000;font-family:BOutfit,Manrope,sans-serif;--mw:700;--mt:none;--ml:-.02em;--ms:100%}
+html[data-nd="1"] .mf-renault{--mb:#1a1a1a;--mi:#fff;--mm:#b4bec8;--ma:#efdf00}
+.mf-mazda{--mb:#ececec;--mi:#101010;--mm:#707070;--ma:#101010;font-family:BHanken,Manrope,sans-serif;--mw:400;--mt:uppercase;--ml:.08em;--ms:100%}
+html[data-nd="1"] .mf-mazda{--mb:#1b1b1d;--mi:#fff;--mm:#b4bec8;--ma:#f2f2f2}
+.mf-citroen{--mb:#f6eae3;--mi:#2b2320;--mm:#75696a;--ma:#da291c;font-family:SiteNunito,Manrope,sans-serif;--mw:800;--mt:none;--ml:-.01em;--ms:100%}
+html[data-nd="1"] .mf-citroen{--mb:#33261f;--mi:#fff;--mm:#b4bec8;--ma:#da291c}
+.mf-peugeot{--mb:#e9ecef;--mi:#000;--mm:#6b6b6b;--ma:#0074e8;font-family:BMont,Manrope,sans-serif;--mw:600;--mt:uppercase;--ml:.05em;--ms:100%}
+html[data-nd="1"] .mf-peugeot{--mb:#171b20;--mi:#fff;--mm:#b4bec8;--ma:#0074e8}
+.mf-dsautomobiles{--mb:#26231f;--mi:#ece7df;--mm:#a39d94;--ma:#b39a6b;font-family:BGelasio,Georgia,serif;--mw:400;--mt:none;--ml:.01em;--ms:100%}
+html[data-nd="1"] .mf-dsautomobiles{--mb:#1b1a18;--mi:#fff;--mm:#b4bec8;--ma:#b39a6b}
+.mf-dacia{--mb:#e6e8df;--mi:#1f2a22;--mm:#5f6b62;--ma:#646b52;font-family:BArch,Manrope,sans-serif;--mw:800;--mt:uppercase;--ml:0;--ms:118%}
+html[data-nd="1"] .mf-dacia{--mb:#2a3126;--mi:#fff;--mm:#b4bec8;--ma:#a9b38a}
+.mf-fiat{--mb:#f9e9d9;--mi:#1b1b1b;--mm:#6b6b6b;--ma:#b0002f;font-family:BMont,Manrope,sans-serif;--mw:700;--mt:none;--ml:-.02em;--ms:100%}
+html[data-nd="1"] .mf-fiat{--mb:#2d221d;--mi:#fff;--mm:#b4bec8;--ma:#d4214f}
+.mf-mini{--mb:#e8ecea;--mi:#000;--mm:#666;--ma:#000;font-family:BMont,Manrope,sans-serif;--mw:600;--mt:none;--ml:-.03em;--ms:100%}
+html[data-nd="1"] .mf-mini{--mb:#191d1b;--mi:#fff;--mm:#b4bec8;--ma:#fff}
+.mf-nissan{--mb:#efefef;--mi:#000;--mm:#666;--ma:#c3002f;font-family:BRoboto,Manrope,sans-serif;--mw:400;--mt:none;--ml:0;--ms:100%}
+html[data-nd="1"] .mf-nissan{--mb:#1e1e1e;--mi:#fff;--mm:#b4bec8;--ma:#c3002f}
+.mf-volvo{--mb:#e9edf0;--mi:#141414;--mm:#707070;--ma:#141414;font-family:BHanken,Manrope,sans-serif;--mw:400;--mt:none;--ml:-.015em;--ms:100%}
+html[data-nd="1"] .mf-volvo{--mb:#212121;--mi:#fff;--mm:#b4bec8;--ma:#fafafa}
+.mf-byd{--mb:#e8edf2;--mi:#0d1a26;--mm:#66707a;--ma:#0d1a26;font-family:BRoboto,Manrope,sans-serif;--mw:500;--mt:none;--ml:-.01em;--ms:100%}
+html[data-nd="1"] .mf-byd{--mb:#16212c;--mi:#fff;--mm:#b4bec8;--ma:#fff}
+.mf-cadillac{--mb:#1d1d1d;--mi:#fff;--mm:#a8a8a8;--ma:#fff;font-family:BMont,Manrope,sans-serif;--mw:400;--mt:uppercase;--ml:.12em;--ms:100%}
+html[data-nd="1"] .mf-cadillac{--mb:#141414;--mi:#fff;--mm:#b4bec8;--ma:#fff}
+.mf-chevrolet{--mb:#eee;--mi:#000;--mm:#5f5f5f;--ma:#cd9834;font-family:BAnton,Manrope,sans-serif;--mw:400;--mt:uppercase;--ml:.02em;--ms:100%}
+html[data-nd="1"] .mf-chevrolet{--mb:#1f1f1f;--mi:#fff;--mm:#b4bec8;--ma:#cd9834}
+.mf-chrysler{--mb:#e6e9ef;--mi:#0b1c3d;--mm:#5c6577;--ma:#0b1c3d;font-family:BGelasio,Georgia,serif;--mw:600;--mt:none;--ml:0;--ms:100%}
+html[data-nd="1"] .mf-chrysler{--mb:#14233f;--mi:#fff;--mm:#b4bec8;--ma:#e6ebf5}
+.mf-dodge{--mb:#242424;--mi:#f2f2f2;--mm:#a6a6a6;--ma:#d0021b;font-family:BAnton,Manrope,sans-serif;--mw:400;--mt:uppercase;--ml:.02em;--ms:100%}
+html[data-nd="1"] .mf-dodge{--mb:#1d1d1d;--mi:#fff;--mm:#b4bec8;--ma:#d0021b}
+.mf-daihatsu{--mb:#f0f0f0;--mi:#1d1d1b;--mm:#6e6e6e;--ma:#c8102e;font-family:BOpen,Manrope,sans-serif;--mw:700;--mt:none;--ml:-.01em;--ms:100%}
+html[data-nd="1"] .mf-daihatsu{--mb:#242424;--mi:#fff;--mm:#b4bec8;--ma:#c8102e}
+.mf-mitsubishi{--mb:#efefef;--mi:#1d1d1b;--mm:#6e6e6e;--ma:#e60012;font-family:BRoboto,Manrope,sans-serif;--mw:700;--mt:none;--ml:0;--ms:100%}
+html[data-nd="1"] .mf-mitsubishi{--mb:#222;--mi:#fff;--mm:#b4bec8;--ma:#e60012}
+.mf-man{--mb:#e4e8ec;--mi:#303c49;--mm:#6b7680;--ma:#e40045;font-family:BOpen,Manrope,sans-serif;--mw:700;--mt:none;--ml:-.01em;--ms:100%}
+html[data-nd="1"] .mf-man{--mb:#28333e;--mi:#fff;--mm:#b4bec8;--ma:#e40045}
+.mf-lancia{--mb:#1a2b44;--mi:#eef2f8;--mm:#94a2b8;--ma:#8fb0dc;font-family:BGelasio,Georgia,serif;--mw:400;--mt:none;--ml:.02em;--ms:100%}
+html[data-nd="1"] .mf-lancia{--mb:#132033;--mi:#fff;--mm:#b4bec8;--ma:#8fb0dc}
+.mf-alfaromeo{--mb:#222;--mi:#f2f2f2;--mm:#9a9a9a;--ma:#ba0816;font-family:BMont,Manrope,sans-serif;--mw:500;--mt:none;--ml:0;--ms:100%}
+html[data-nd="1"] .mf-alfaromeo{--mb:#181818;--mi:#fff;--mm:#b4bec8;--ma:#ba0816}
 @media (min-width:600px){.mfg{grid-template-columns:repeat(3,minmax(0,1fr))}}
 /* --- Chats im Stil der Börse --- */
 .sheet:has(.cs){--ink:#1c1e22;--mu:#6b7078;--ln:#e3e5e8;--c1:#fff;--c2:#eef0f2;--c3:#e2e5e8;--gl:#fff;--glb:#e3e5e8;--bg:#f3f4f6;--acg:var(--sc);--acx:var(--sct);background:#f3f4f6;color:#1c1e22;border-top:0}
@@ -645,7 +714,7 @@ try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',ap)}cat
 <script>Object.assign(window.PSET,{"vw-id-polo":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png"},"vw-idpolo-trend-weiss":{"b":"vw/id-polo/vw-idpolo-trend-weiss.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-rot":{"b":"vw/id-polo/vw-idpolo-trend-rot.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-blau":{"b":"vw/id-polo/vw-idpolo-trend-blau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-schwarz":{"b":"vw/id-polo/vw-idpolo-trend-schwarz.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-grau":{"b":"vw/id-polo/vw-idpolo-trend-grau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-silber":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-gelb":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-foil":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend-foil_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-gti-weiss":{"b":"vw/id-polo/vw-idpolo-gti-weiss.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-rot":{"b":"vw/id-polo/vw-idpolo-gti-rot.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-blau":{"b":"vw/id-polo/vw-idpolo-gti-blau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-schwarz":{"b":"vw/id-polo/vw-idpolo-gti-schwarz.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-grau":{"b":"vw/id-polo/vw-idpolo-gti-grau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-silber":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-foil":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti-foil_m.png"}});</script>
 <script>
 {
-const VERSION='0.49.0';
+const VERSION='0.49.1';
 const KEY0='ohnetitel.autohandel.v1',SLOTK='autohandel.slot';
 const slotKey=n=>n===1?KEY0:KEY0+'.s'+n;
 let SLOT=1;try{SLOT=Math.min(3,Math.max(1,+localStorage.getItem(SLOTK)||1))}catch(e){}
@@ -3583,7 +3652,7 @@ A.race=x=>{const [id,kind]=x.split(',');const c=allDrivers().find(y=>y.id===id);
 
 /* Neuwagen & Kooperation */
 const newModels=b=>MODELS.filter(m=>brandLab(m)===b&&m.y0<=curYear()&&m.y1>=curYear());
-const NFZ_RE=/^vw-(caddy|t5|t6|t7|crafter|amarok|id-buzz|california)/,brandLab=m=>m.b==='VW'&&NFZ_RE.test(m.id)?'VW Nutzfahrzeuge':m.b,
+const NFZ_RE=/^vw-(caddy|caravelle|t5|t6|t7|crafter|amarok|id-buzz|california)/,brandLab=m=>m.b==='VW'&&NFZ_RE.test(m.id)?'VW Nutzfahrzeuge':m.b,
 brandsNew=()=>[...new Set(MODELS.filter(m=>m.y0<=curYear()&&m.y1>=curYear()).map(brandLab))];
 const SPRX=/\b(GTI|GTX|R32|Cupra|John Cooper Works|SQ5|TTS|S3)\b|^(R|ST|N|RS) /;const spTrim=E=>{const m=SPRX.exec(E[0]);return m?[(m[1]||m[2]),1,['LED-Scheinwerfer','Sitzheizung'],0,9999]:null};
 const INT0="Schwarz";let mkNew=function(M,E,tr,color){const cy=curYear();const t=spTrim(E)||tr||[M.trims[0]?M.trims[0][0]:'',1,[]];return {gear:E[5]||undefined,trim:t[0],tf:t[1],rim:'normal',inter:INT0,mid:M.id,b:M.b,m:M.m,cat:M.cat,base:M.base,bps:Math.min(...M.eng.map(e=>e[1])),year:cy,gen:M.gen,disp:E[0],km:ri(5,30),fuel:E[2],ps:E[1],color,cond:100,defects:[],accident:false,claim:false,tuv:0,feats:(t[2]||[]).slice(),isNew:true,zul:false,own:0}}
@@ -4025,9 +4094,10 @@ const tc19=(w,id)=>{const R=w&&felgeById(w);return id==='bsty'&&R&&R.in===19&&/^
 A.newcar=()=>openSheet('mfr');
 A.mfr=()=>openSheet('mfr');
 A.mfrgo=b=>{const u=U.nc||(U.nc={});if(u.b!==b){u.b=b;u.mid='';u.ti=u.ei=0;u.w='';u.sa=[];u.zb=[]}U.ncStep=1;U.ncF='';openSheet('newcar')};
-SH.mfr=()=>{const B=brandsNew(),e=X();return {title:'Hersteller',body:`<p class="mu sm" style="margin-top:0">Neuwagen direkt beim Hersteller bestellen. Wähle eine Marke – jede hat ihren eigenen Konfigurator, nur mit den eigenen Modellen. Weitere Hersteller kommen mit späteren Updates dazu.</p>
- <div class="mfg">${B.map(b=>{const ms=newModels(b),co=e.coop&&e.coop[b];return `<button class="mfc" data-a="mfrgo" data-x="${esc(b)}"><span class="mfl">${esc(b.length<=3?b:b.split(' ').map(w=>w.length<=3?w:w[0]).join('').slice(0,3))}</span><b>${esc(b)}</b><span class="mu xs">${ms.length} Modell${ms.length===1?'':'e'} · ab ${eur(Math.min(...ms.map(m=>m.base||0).filter(x=>x>0))||0)}</span>${co?`<span class="tag gr" style="margin-top:6px">🤝 Kooperation −${Math.round(co.d*100)} %</span>`:''}</button>`}).join('')}
- <div class="mfc mfx"><span class="mfl">+</span><b>Weitere Marken</b><span class="mu xs">folgen bald</span></div></div>`}};
+const MFP={'VW':/^vw-golf-8/,'VW Nutzfahrzeuge':/multivan|t7/,'Audi':/^audi-(a5|a6)/,'BMW':/^bmw-5/,'Citroën':/c5/,'Fiat':/600|panda/,'Cupra':/formentor/};
+const mfPick=(b,ms)=>(MFP[b]&&ms.find(m=>MFP[b].test(m.id)))||ms.find(m=>m.cat!=='Transporter')||ms[0];
+SH.mfr=()=>{const B=brandsNew(),e=X();return {title:'Hersteller',body:`<p class="mu sm" style="margin-top:0">Neuwagen direkt beim Hersteller bestellen. Jede Marke hat ihren eigenen Konfigurator, nur mit den eigenen Modellen.</p>
+ <div class="mfg" lang="de">${B.map(b=>{const ms=newModels(b),co=e.coop&&e.coop[b];return `<button class="mfc mf-${brandSlug(b)}" data-a="mfrgo" data-x="${esc(b)}"><span class="p">${pic(ncCard(mfPick(b,ms)).c)}</span><b>${esc(cfb(b).h)}</b><small>${pn(ms.length,'Modell','Modelle')} · ab ${eur(Math.min(...ms.map(m=>ncCard(m).p)))}</small>${co?`<span class="co">🤝 Kooperation −${Math.round(co.d*100)} %</span>`:''}</button>`}).join('')}</div><p class="mu xs" style="text-align:center;margin:16px 0 0">Weitere Marken folgen.</p>`}};
 function deliver(list,days,why){for(const c of list){c.id='A'+(S.nid++);c.costs=0;c.status='unterwegs';c.until=S.t+24*days;c.job='arrive';c.listed=0;c.checked=true;c.boughtT=S.t;S.cars.push(c)}S.stats.bought+=list.length;log(why,'g')}
 A.ncbuy=()=>{const {u,M,EE,TT}=ncState(),e=X(),co=e.coop[u.b]||(e.gk||{})[gkKey(u.b)],q=co?u.q:1;if(S.cars.length+q>cap()){toast(`Zu wenig Stellplätze frei (${Math.max(0,cap()-S.cars.length)}).`,'r');return}
  const FGn=felgenFor({mid:M.id}),c0=ncWheel(mkNew(M,EE[u.ei],TT[u.ti],ncCol(u)),FGn&&u.w),_o=ncOpt(c0),_s=applySA(c0,u,M),lp=msrp(c0)+(c0.rimPr||0)+(c0.paintPr||0)+(c0.saPr||0)+(c0.zbPr||0),DD=ncDisc(u.b,q),unit=DD.d?r50(lp*(1-DD.d)):lp;if(!pay(unit*q))return;const list=[];for(let i=0;i<q;i++){const c=ncWheel(mkNew(M,EE[u.ei],TT[u.ti],ncCol(u)),FGn&&u.w);applySA(c,u,M);c.buy=unit;c.nb=M.b;c.nlp=lp;if(DD.k==='gk')c.gk={until:S.t+24*182,amt:Math.round(lp-unit)};list.push(c)}
@@ -4175,8 +4245,20 @@ S.orders=S.orders||[];S.xp=S.xp||{};if(S.score==null)S.score=60;S.negDays=S.negD
 if(S&&S.cars.concat(S.listings).some(c=>!c.mid)){S.listings=[];}
 if(S){refreshMarket(false)}
 render();warmPics();
+window.__ah={v:VERSION,save:()=>save()};
 window.__game={get S(){return S},get U(){return U},sell,A,ekTick,eta,tick,value,genListing,genOrder,wsWorkers,wsRun,nextQ,jobLock,wearF,lnRate,towCheck,pickOpts,nextEvT,isOpen,genCar,genDark,genCands,workers,effSk,saList,applySA,get MODELS(){return MODELS},zbList,zbBlock,FELGEN,KITS,colsOf,STDX,trF,finP,dlrP,tMis,chkMin,repHC,xpT,xpAdd,ncDisc,ctOf,gkRate,coopYear,kitH,wsQ,wsFree,wsRun,jqTotal,isOpenW,etaW,dayOff,dt,phTick,phStars,phCost,phMin,newCustomer,nextOpen,canReply,tripSlot,tripsOf,onTrip,drvPick,trn,genTr,trLearn,trCan,wSpd,etaC,nowG,wsFree,rtRun};
 }
+</script>
+<script>
+/* Neue Version suchen: beim Öffnen, beim Zurückkommen und alle 10 Minuten */
+(function(){if(location.protocol!=='https:'&&!window.__updTest||/claude\.ai|claudeusercontent/.test(location.host))return;let last=0,shown=false;
+ const nw=(a,b)=>{a=a.split('.').map(Number);b=b.split('.').map(Number);for(let i=0;i<3;i++)if(a[i]!==b[i])return a[i]>b[i];return false};
+ async function chk(){if(shown||document.hidden||Date.now()-last<60e3)return;last=Date.now();try{const t=await(await fetch('sw.js?u='+Date.now(),{cache:'no-store'})).text(),m=t.match(/autohaendler-(\d+\.\d+\.\d+)/);if(m&&window.__ah&&nw(m[1],window.__ah.v))bar(m[1])}catch(e){}}
+ function bar(v){shown=true;const d=document.createElement('button');d.id='updb';d.textContent='🔄 Update '+v+' ist da – antippen';d.style.cssText='position:fixed;z-index:9999;left:16px;right:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 92px);min-height:52px;border:0;border-radius:16px;background:#1f7a4d;color:#fff;font:700 15px Manrope,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.45)';
+  d.onclick=async()=>{d.disabled=true;d.textContent='Update wird geladen …';try{window.__ah.save()}catch(e){}
+   try{const r=navigator.serviceWorker&&await navigator.serviceWorker.getRegistration();if(r){const ok=new Promise(z=>navigator.serviceWorker.addEventListener('controllerchange',z,{once:true}));await r.update();if(r.installing||r.waiting)await Promise.race([ok,new Promise(z=>setTimeout(z,60e3))])}}catch(e){}
+   location.reload()};document.body.appendChild(d)}
+ setTimeout(chk,4000);setInterval(chk,600e3);document.addEventListener('visibilitychange',()=>{if(!document.hidden)setTimeout(chk,800)});window.__updChk=()=>{last=0;return chk()}})();
 </script>
 <script>try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude\.ai|claudeusercontent/.test(location.host))navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}</script>
 </body>

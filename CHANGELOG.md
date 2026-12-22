@@ -1,5 +1,10 @@
 # Changelog – Autohändler
 
+## 0.49.1 – Hersteller-Seite, Update-Hinweis
+- Caravelle steht jetzt bei VW Nutzfahrzeuge statt bei VW.
+- Hersteller-Seite neu: Auto-Foto, Schriftstil und Farbe der Marke statt Kreise mit Buchstaben. Ab-Preis passt jetzt zum Konfigurator.
+- Neuer Hinweis „Update ist da“: Das Spiel sucht beim Öffnen und Zurückkommen selbst nach einer neuen Version.
+
 ## 0.49.0 – Jede Marke mit eigenem Konfigurator
 - Keine Markenauswahl mehr im Konfigurator: Jede Marke zeigt nur ihre eigenen Modelle. **Volkswagen** und **Volkswagen Nutzfahrzeuge** sind komplett getrennt.
 - Erste Seite ist jetzt eine Modellübersicht mit Foto, Filter (Kleinwagen, SUV, Kombi …) und Ab-Preis.
