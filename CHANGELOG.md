@@ -1,5 +1,10 @@
 # Changelog – Autohändler
 
+## 0.50.4 – Opel
+- **Opel** mit 34 Fotos: Adam Rocks, Agila, Karl, Corsa D (vor und nach Facelift), E und F, Astra J, K und L (auch Sports Tourer und GTC), Insignia A und B, Ampera, Ampera-e, Meriva (vor und nach Facelift), Zafira B, Tourer und Life, Combo D und E, Vivaro B und C, Mokka A und B, Crossland X, Grandland I und II, Antara.
+- Combo D ist mit eigenem Foto wieder dabei. Vivaro und Zafira Life haben jetzt eigene Opel-Fotos.
+- OPC, GSi, GSe und Nismo zählen jetzt als Sportmodelle.
+
 ## 0.50.3 – Nissan
 - **Nissan** mit 22 Fotos: Micra IV (vor und nach Facelift), V und E-Micra, Note I und II, Juke, Qashqai II und III, X-Trail I, III und IV, Leaf II (vor und nach Facelift), Ariya, Pulsar, Almera Classic, Murano, Pathfinder, NV200, NV400 und Primastar.
 - Der Qashqai II zeigt das Facelift und wird deshalb erst ab Baujahr 2017 angeboten.
