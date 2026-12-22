@@ -1,6 +1,6 @@
 <p align="center"><img src="icon-180.png" width="128" alt="Autohändler-Icon"></p>
 
-# Autohändler · v0.47.0
+# Autohändler · v0.47.1
 
 Autohändler-Tycoon im Browser, gemacht fürs Handy. Kauf Gebrauchtwagen, verhandle, schraub, tune und verkauf mit Gewinn – und bau dein Unternehmen vom Hinterhof bis zum Showroom aus. Läuft komplett offline, ohne Anmeldung und ohne Server.
 
@@ -45,9 +45,9 @@ Du brauchst nur ein kostenloses GitHub-Konto. Es gibt zwei Wege:
 
 1. Datei bearbeiten (am Computer mit einem Texteditor oder direkt auf GitHub über das ✏️-Symbol).
 2. **Ganz wichtig – Versionsnummer erhöhen**, sonst zeigen bereits installierte Apps weiter die alte Version (Offline-Cache):
-   - in `index.html` die Zeile `const VERSION='0.47.0';`
-   - in `sw.js` die Zeile `const VERSION = 'autohaendler-0.47.0';`
-   Beide auf dieselbe neue Nummer setzen, z. B. `0.47.1`.
+   - in `index.html` die Zeile `const VERSION='0.47.1';`
+   - in `sw.js` die Zeile `const VERSION = 'autohaendler-0.47.1';`
+   Beide auf dieselbe neue Nummer setzen, z. B. `0.47.2`.
 3. Geänderte Dateien hochladen (**Add file → Upload files**, gleichnamige Dateien werden ersetzt) → **Commit changes**.
 4. Nach 1–2 Minuten ist die neue Version online. Die App holt sie beim nächsten Start (eventuell einmal schließen und neu öffnen).
 

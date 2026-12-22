@@ -1,5 +1,12 @@
 # Changelog – Autohändler
 
+## 0.47.1
+- **Anfragen außerhalb der Öffnungszeiten:** Kunden schreiben weiterhin nachts und an Ruhetagen, warten dann aber geduldig bis zur Öffnung und danach noch 8 bis 14 Stunden. Sie sind etwas entspannter und verhandeln eine Runde länger.
+- Ein kleiner Teil (6 bis 14 %, je nach Wartezeit) springt vor der Öffnung ab.
+- Im normalen Modus antwortest du erst, wenn geöffnet ist oder du Überstunden machst. Ablehnen geht jederzeit. Im Chat steht, ab wann du antworten kannst, mit Knopf zum Vorspulen. Laufkunden auf dem Hof und der Realismus-Modus sind davon nicht betroffen.
+- Keine Online-Anfrage läuft mehr ab, während geschlossen ist.
+- „Bis zur Öffnung“ überspringt jetzt auch Ruhetage.
+
 ## 0.47.0
 - **Fahrzeuge sortieren sich selbst:** Unter „Autos“ sind sie jetzt in Gruppen geteilt – Im Hof (steht frei), 🔧 In Werkstatt (Check, Reparatur, Aufbereitung), 🏷️ Inseriert (zum Verkauf) und 🚚 Unterwegs. Wechselt ein Auto den Zustand, wandert es von allein in die richtige Gruppe.
 - Oben lässt sich mit einem Tipp eine einzelne Gruppe anzeigen, mit Anzahl der Autos.

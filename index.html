@@ -609,7 +609,7 @@ try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',ap)}cat
 <script>Object.assign(window.PSET,{"vw-id-polo":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png"},"vw-idpolo-trend-weiss":{"b":"vw/id-polo/vw-idpolo-trend-weiss.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-rot":{"b":"vw/id-polo/vw-idpolo-trend-rot.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-blau":{"b":"vw/id-polo/vw-idpolo-trend-blau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-schwarz":{"b":"vw/id-polo/vw-idpolo-trend-schwarz.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-grau":{"b":"vw/id-polo/vw-idpolo-trend-grau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-silber":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-gelb":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-foil":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend-foil_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-gti-weiss":{"b":"vw/id-polo/vw-idpolo-gti-weiss.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-rot":{"b":"vw/id-polo/vw-idpolo-gti-rot.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-blau":{"b":"vw/id-polo/vw-idpolo-gti-blau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-schwarz":{"b":"vw/id-polo/vw-idpolo-gti-schwarz.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-grau":{"b":"vw/id-polo/vw-idpolo-gti-grau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-silber":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-foil":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti-foil_m.png"}});</script>
 <script>
 {
-const VERSION='0.47.0';
+const VERSION='0.47.1';
 const KEY0='ohnetitel.autohandel.v1',SLOTK='autohandel.slot';
 const slotKey=n=>n===1?KEY0:KEY0+'.s'+n;
 let SLOT=1;try{SLOT=Math.min(3,Math.max(1,+localStorage.getItem(SLOTK)||1))}catch(e){}
@@ -1881,7 +1881,9 @@ function tick(){
   else if(open&&loc().walk&&Math.random()<.011*loc().walk*(1+S.rep/60)*mk*att*db)newCustomer(c,true);
  }
  // Chats
- for(const ch of S.chats){if(ch.open&&S.t>=ch.exp){ch.open=false;ch.msgs.push({f:'s',x:'Kunde hat sich anderweitig entschieden.'})}}
+ for(const ch of S.chats){if(ch.open&&ch.quit&&!open&&S.t>=ch.quit){ch.open=false;ch.exp=S.t;ch.msgs.push({f:'s',x:`${ch.name} wollte nicht bis zur Öffnung warten und hat woanders gekauft.`});continue}
+  if(ch.open&&!ch.walk&&!open&&S.t>=ch.exp)ch.exp=nextOpen()+3;
+  if(ch.open&&S.t>=ch.exp){ch.open=false;ch.msgs.push({f:'s',x:'Kunde hat sich anderweitig entschieden.'})}}
  if(open&&staffOf('vk').length)staffSell();
  orderTick(open);
  auctionTick();
@@ -1928,6 +1930,9 @@ const campMul=()=>S.camps.reduce((m,c)=>m*c.f,1);
 
 /* ---------- Kunden ---------- */
 const GREET=['Hallo! Ist der {car} noch zu haben? Ich würde {a} zahlen.','Guten Tag, ich interessiere mich für den {car}. Wäre {a} in Ordnung?','Moin! Der {car} gefällt mir. Mein Angebot: {a}.','Servus, was geht beim Preis noch? Ich biete {a}.','Hi, wir suchen genau so einen {car}. {a} – machen wir das?'];
+/* Antworten nur, wenn du da bist: geöffnet oder eigene Überstunden (Realismus: jederzeit) */
+const canReply=ch=>!!(ch&&ch.walk)||isRT()||isOpen()||isOpenW(S.t,'me');
+const NIGHT=['Kein Stress – melden Sie sich einfach, wenn Sie wieder geöffnet haben.','Ist ja schon zu bei Ihnen, morgen reicht völlig.','Ich weiß, außerhalb der Öffnungszeiten. Antwort hat Zeit.','Sie müssen nicht sofort antworten, ich warte bis zur Öffnung.'];
 function newCustomer(c,walk){
  const v=value(c,true),pers=1+.03*(lv('ue')-1)+(S.perk==='verk'?.04:0);
  let max=v*rnd(.95,1.12)*(1+loc().trust)*pers*(S.stress>70?.96:1);
@@ -1937,6 +1942,7 @@ function newCustomer(c,walk){
  max=r50(Math.min(c.listed*(pk==='eilig'?1:1),max*PB.pmax));const offer2=Math.min(offer,max);
  const ch={id:'C'+(S.nid++),car:c.id,name:nm,walk,max,offer:offer2,pers:pk,mood:pk==='ego'?ri(20,38):ri(5,25),lim:max,pat:ri(2,4),open:true,exp:S.t+(walk?3:30),t:S.t,unread:true,msgs:[{f:'t',x:pick(GREET).replace('{car}',`${c.b} ${c.m}`).replace('{a}',eur(offer2)),a:offer2}]};
  if(walk)ch.msgs.unshift({f:'s',x:'Kunde steht auf deinem Hof'});
+ else if(!isOpen()){const no=nextOpen(),w=no-S.t;ch.night=1;ch.exp=no+ri(8,14);ch.pat++;ch.mood=Math.max(0,ch.mood-5);ch.msgs.push({f:'t',x:pick(NIGHT)});if(Math.random()<clamp(.06+w/24*.04,.06,.14))ch.quit=S.t+ri(1,Math.max(1,w-1))}
  S.chats.unshift(ch);
  note(`${walk?'Laufkunde':'Neue Anfrage'}: ${nm} bietet ${eur(offer)} für ${c.b} ${c.m}`,'g');
 }
@@ -2344,7 +2350,7 @@ function vCars(){
 function vHandy(){
  const t=U.phTab;
  return `<div class="seg"><button class="${t==='msg'?'on':''}" data-a="ph" data-x="msg">💬 Nachrichten</button><button class="${t==='bank'?'on':''}" data-a="ph" data-x="bank">🏦 Bank</button><button class="${t==='log'?'on':''}" data-a="ph" data-x="log">🗒️ Verlauf</button></div>`+
- (t==='msg'?(S.chats.map(ch=>{const c=S.cars.find(x=>x.id===ch.car);const last=ch.msgs[ch.msgs.length-1];return `<button class="lc" style="grid-template-columns:46px minmax(0,1fr) auto" data-a="chat" data-x="${ch.id}"><div style="width:46px;height:46px;border-radius:50%;background:var(--c2);display:grid;place-items:center;font-size:22px">${ch.walk?'🚶':'🙂'}</div><div><div class="tt">${esc(ch.name)}</div><div class="info">${c?`${c.b} ${c.m}`:'Fahrzeug weg'} · ${esc(last.x).slice(0,60)}</div></div><div class="pr">${ch.open?`<span class="tag ac">offen</span><div class="mu xs" style="margin-top:4px">bis ${dshort(ch.exp)}</div>`:ch.sold?`<span class="tag gr">${eur(ch.sold)}</span>`:'<span class="tag mu">beendet</span>'}</div></button>`}).join('')||'<div class="card empty">Keine Nachrichten. Inseriere ein Auto, dann melden sich Kunden.</div>')
+ (t==='msg'?(S.chats.map(ch=>{const c=S.cars.find(x=>x.id===ch.car);const last=ch.msgs[ch.msgs.length-1];return `<button class="lc" style="grid-template-columns:46px minmax(0,1fr) auto" data-a="chat" data-x="${ch.id}"><div style="width:46px;height:46px;border-radius:50%;background:var(--c2);display:grid;place-items:center;font-size:22px">${ch.walk?'🚶':'🙂'}</div><div><div class="tt">${esc(ch.name)}</div><div class="info">${c?`${c.b} ${c.m}`:'Fahrzeug weg'} · ${esc(last.x).slice(0,60)}</div></div><div class="pr">${ch.open?`<span class="tag ${canReply(ch)?'ac':'mu'}">${canReply(ch)?'offen':'🌙 wartet'}</span><div class="mu xs" style="margin-top:4px">${canReply(ch)?'bis '+dshort(ch.exp):'ab '+dshort(nextOpen())}</div>`:ch.sold?`<span class="tag gr">${eur(ch.sold)}</span>`:'<span class="tag mu">beendet</span>'}</div></button>`}).join('')||'<div class="card empty">Keine Nachrichten. Inseriere ein Auto, dann melden sich Kunden.</div>')
  :t==='bank'?vBank():`<div class="card">${S.log.map(l=>`<div class="li sm"><span class="${l.k==='g'?'gr':l.k==='r'?'rd':''}">${esc(l.x)}</span><span class="mu xs nowrap">${dshort(l.t)}</span></div>`).join('')}</div>`);
 }
 function vBank(){
@@ -2619,7 +2625,7 @@ SH.chat=id=>{
  body:`${c?`<div class="card" style="background:var(--acd);border:1px solid var(--ln)"><div class="row"><div class="pic">${pic(c)}</div><div class="f1"><b>${c.year} ${c.b} ${c.m}</b><div class="mu xs">Inseriert: ${eur(c.listed||0)} · investiert ${eur(c.buy+c.costs)}</div></div><div style="text-align:right"><div class="mu xs">Angebot</div><b style="font-size:18px">${eur(ch.offer)}</b></div></div></div>`:''}
  ${ch.open&&ch.mood!=null?moodBox(ch,1):''}
  <div class="msgs">${ch.msgs.map(m=>`<div class="bub ${m.f==='me'?'me':m.f==='s'?'sys':'th'}">${esc(m.x)}${m.a?`<br><span class="am">${eur(m.a)}</span>`:''}</div>`).join('')}</div>`,bottom:1,
- foot:ch.open&&c?`<div style="width:100%">${kpBox('counter',ch.id,c.listed,[[c.listed,'Inseratspreis'],[r100((c.listed+ch.offer)/2),'Mitte'],[r100(c.listed*.97),'−3 %']],'Senden')}<div class="row"><button class="btn r" data-a="decline" data-x="${ch.id}">Ablehnen</button><button class="btn g f1" data-a="acceptoffer" data-x="${ch.id}">${eur(ch.offer)} akzeptieren</button></div></div>`:`<button class="btn o full" data-a="close">Schließen</button>`};
+ foot:ch.open&&c&&!canReply(ch)?`<div style="width:100%"><p class="sm" style="margin:0 0 10px;text-align:center">🌙 <b>Geschlossen</b> – antworten kannst du ab <b>${dshort(nextOpen())}</b>.<br><span class="mu xs">${esc(ch.name.split(' ')[0])} wartet bis ${dshort(Math.max(ch.exp,nextOpen()+3))}.</span></p><div class="row"><button class="btn r" data-a="decline" data-x="${ch.id}">Ablehnen</button><button class="btn p f1" data-a="skip" data-x="open">Bis zur Öffnung vorspulen</button></div></div>`:ch.open&&c?`<div style="width:100%">${kpBox('counter',ch.id,c.listed,[[c.listed,'Inseratspreis'],[r100((c.listed+ch.offer)/2),'Mitte'],[r100(c.listed*.97),'−3 %']],'Senden')}<div class="row"><button class="btn r" data-a="decline" data-x="${ch.id}">Ablehnen</button><button class="btn g f1" data-a="acceptoffer" data-x="${ch.id}">${eur(ch.offer)} akzeptieren</button></div></div>`:`<button class="btn o full" data-a="close">Schließen</button>`};
 };
 SH.stock=sym=>{
  const k=STK.find(x=>x.s===sym),s=S.stocks[sym];const h=s.h.slice(-30);const mn=Math.min(...h),mx=Math.max(...h);
@@ -2895,7 +2901,7 @@ A.thf=x=>{THEME.set('full',+x===1);if(U.sheet)renderSheet();render()};A.ths=x=>{
 A.paym=x=>{U.pay=x;renderSheet()};
 function nextEvT(){const T=[];for(const c of S.cars){if(c.status==='werkstatt'&&c.until&&!(c.job&&c.job.wait))T.push(etaC(c));else if(c.status==='unterwegs'&&c.until)T.push(c.until)}for(const o of S.orders)if(o.st==='work'&&!o.wait)T.push(etaO(o));for(const o of S.orders)if(o.st==='neu'&&o.back)T.push(Math.max(S.t+1,o.exp-3));for(const v of S.pv)if(v.status==='unterwegs'&&v.until)T.push(v.until);const f=T.filter(t=>t>S.t);return f.length?Math.min(...f):0}
 A.autot=()=>{if(isRT()){toast('Im Realismus-Modus läuft die Zeit von selbst – kein Vorspulen.','r');return}const m0=S.money,s0=S.stats.sold,p0=S.stats.profit,t0=S.t,n0=EV.length;let h=0;while(h<72){tick();h++;if(EV.length>n0)break}const e=EV;EV=[];U.sum={h:S.t-t0,dm:S.money-m0,sold:S.stats.sold-s0,profit:S.stats.profit-p0,ev:e,auto:1};save();render();openSheet('sum')};
-A.skip=x=>{if(isRT()){toast('Im Realismus-Modus läuft die Zeit von selbst – kein Vorspulen.','r');return}if(x==='open'){let h=0;while(h<48&&!(hour(S.t+h)===S.wh[0]&&h>0))h++;advance(h||24,1)}else advance(+x,+x>1?1:0)};
+A.skip=x=>{if(isRT()){toast('Im Realismus-Modus läuft die Zeit von selbst – kein Vorspulen.','r');return}if(x==='open'){let h=0;while(h<192&&!(h>0&&hour(S.t+h)===S.wh[0]&&isOpen(S.t+h)))h++;if(h>=192)h=24;advance(h||24,1)}else advance(+x,+x>1?1:0)};
 SH.sum=()=>{const u=U.sum;if(!u)return null;const h=u.h,lab=h===1?'1 Stunde':h<24?h+' Stunden':h===24?'1 Tag':h%24===0?(h/24)+' Tage':Math.floor(h/24)+' Tage, '+(h%24)+' Std.';
  const ev=u.ev||[],arr=ev.filter(x=>/angekommen/.test(x[0])),rest=ev.filter(x=>!/angekommen/.test(x[0]));
  return {title:u.auto?`⏩ ${lab} später`:`⏩ ${lab} vergangen`,body:`<p class="mu sm" style="margin-top:0">${u.auto?(u.ev.length?'Bis zum nächsten Ereignis vorgespult – das ist passiert:':'Bis zum nächsten Ereignis vorgespult – nach 3 Tagen ohne Ereignis angehalten.'):'Das ist passiert:'}</p><div class="card">
@@ -3118,7 +3124,7 @@ A.dealer=id=>{const c=S.cars.find(x=>x.id===id);if(!c||c.listed||c.status!=='hof
 A.ph=x=>{U.phTab=x;render()};
 A.chat=id=>openSheet('chat',id);
 A.counter=id=>{setTimeout(()=>{U.bidv='';U.kp=null;if(U.sheet)renderSheet()},0);
- const ch=S.chats.find(x=>x.id===id);const c=ch&&S.cars.find(x=>x.id===ch.car);if(!ch||!ch.open||!c)return;
+ const ch=S.chats.find(x=>x.id===id);const c=ch&&S.cars.find(x=>x.id===ch.car);if(!ch||!ch.open||!c)return;if(!canReply(ch)){toast(`Geschlossen – antworten kannst du ab ${dshort(nextOpen())}.`,'r');return}
  const x=parseInt(($('#bid').value||'').replace(/\D/g,''),10);if(!x){toast('Gib einen Betrag ein.');return}
  ch.msgs.push({f:'me',x:`Ich kann ihn dir für ${eur(x)} geben.`,a:x});S.stress=clamp(S.stress+1,0,100);
  if(c.kom&&x<c.kom.min){toast(`Unter dem Mindestpreis des Eigentümers (${eur(c.kom.min)}).`,'r');ch.msgs.pop();return}
@@ -3131,7 +3137,7 @@ A.counter=id=>{setTimeout(()=>{U.bidv='';U.kp=null;if(U.sheet)renderSheet()},0);
  if(ch.open&&ch.pat<=0){ch.open=false;ch.msgs.push({f:'s',x:`${ch.name} hat kein Interesse mehr.`})}
  busy(0,0,0);done();
 };
-A.acceptoffer=id=>{const ch=S.chats.find(x=>x.id===id);const c=ch&&S.cars.find(x=>x.id===ch.car);if(!c||!ch.open)return;if(c.kom&&ch.offer<c.kom.min){toast(`Unter dem Mindestpreis des Eigentümers (${eur(c.kom.min)}).`,'r');return}ch.msgs.push({f:'me',x:`Einverstanden: ${eur(ch.offer)}`,a:ch.offer});sell(c,ch.offer,ch);done()};
+A.acceptoffer=id=>{const ch=S.chats.find(x=>x.id===id);const c=ch&&S.cars.find(x=>x.id===ch.car);if(!c||!ch.open)return;if(!canReply(ch)){toast(`Geschlossen – antworten kannst du ab ${dshort(nextOpen())}.`,'r');return}if(c.kom&&ch.offer<c.kom.min){toast(`Unter dem Mindestpreis des Eigentümers (${eur(c.kom.min)}).`,'r');return}ch.msgs.push({f:'me',x:`Einverstanden: ${eur(ch.offer)}`,a:ch.offer});sell(c,ch.offer,ch);done()};
 A.decline=id=>{const ch=S.chats.find(x=>x.id===id);if(!ch)return;ch.open=false;ch.msgs.push({f:'s',x:'Du hast abgelehnt.'});done()};
 A.loanform=bid=>{U.lf=null;openSheet('loan',bid)};
 A.lfamt=d=>{U.lf.amt+= +d;renderSheet()};
@@ -4041,7 +4047,7 @@ S.orders=S.orders||[];S.xp=S.xp||{};if(S.score==null)S.score=60;S.negDays=S.negD
 if(S&&S.cars.concat(S.listings).some(c=>!c.mid)){S.listings=[];}
 if(S){refreshMarket(false)}
 render();warmPics();
-window.__game={get S(){return S},get U(){return U},sell,A,ekTick,eta,tick,value,genListing,genOrder,wsWorkers,wsRun,nextQ,jobLock,wearF,lnRate,towCheck,pickOpts,nextEvT,isOpen,genCar,genDark,genCands,workers,effSk,saList,applySA,get MODELS(){return MODELS},zbList,zbBlock,FELGEN,KITS,colsOf,STDX,trF,finP,dlrP,tMis,chkMin,repHC,xpT,xpAdd,ncDisc,ctOf,gkRate,coopYear,kitH,wsQ,wsFree,wsRun,jqTotal,isOpenW,etaW,dayOff,dt,phTick,phStars,phCost,phMin};
+window.__game={get S(){return S},get U(){return U},sell,A,ekTick,eta,tick,value,genListing,genOrder,wsWorkers,wsRun,nextQ,jobLock,wearF,lnRate,towCheck,pickOpts,nextEvT,isOpen,genCar,genDark,genCands,workers,effSk,saList,applySA,get MODELS(){return MODELS},zbList,zbBlock,FELGEN,KITS,colsOf,STDX,trF,finP,dlrP,tMis,chkMin,repHC,xpT,xpAdd,ncDisc,ctOf,gkRate,coopYear,kitH,wsQ,wsFree,wsRun,jqTotal,isOpenW,etaW,dayOff,dt,phTick,phStars,phCost,phMin,newCustomer,isOpen,nextOpen,canReply};
 }
 </script>
 <script>try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude\.ai|claudeusercontent/.test(location.host))navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}</script>
