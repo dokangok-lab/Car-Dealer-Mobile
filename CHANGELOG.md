@@ -1,5 +1,10 @@
 # Changelog – Autohändler
 
+## 0.50.12 – Konfigurator: A bis Z, Zurück-Knopf, Marken-Design geprüft
+- Hersteller, Modelle und Filter sind alphabetisch sortiert.
+- Neuer Zurück-Knopf oben links: ein Schritt zurück, von der Modellübersicht zur Herstellerliste (an der alten Stelle).
+- Schrift, Farben, Knöpfe, Ecken und Aufbau von 20 Marken an die echten Seiten angeglichen: Audi, BMW, Honda, Hyundai, Jeep, Kia, Land Rover, Lexus, Mazda, Mercedes-Benz (mit Vans), MINI, Nissan, Polestar, Porsche, Tesla, Toyota, Volkswagen (mit Nutzfahrzeugen) und Volvo.
+
 ## 0.50.11 – Fehlende Bilder behoben
 - **Fragezeichen statt Autos** nach einem Update sind weg: Neue Spielseite und alte Bilderpakete können nicht mehr gemischt werden.
 - Updates laden nur noch die Bilderpakete, die sich geändert haben, und machen nach einem Abbruch dort weiter.
