@@ -1,5 +1,14 @@
 # Changelog – Autohändler
 
+## 0.50.15 – VW: Preise und Reihenfolge wie auf volkswagen.de
+- Touareg ist kein Neuwagen mehr, als Gebrauchter bleibt er im Spiel.
+- Ab-Preise von Golf, Golf Variant, ID.3 Neo, Taigo, T-Cross, ID. Cross, T-Roc, T-Roc Cabriolet, Tiguan, ID.4, Tayron und Passat an die echten Preise angeglichen. Gebrauchtpreise bleiben gleich.
+- ID. Cross schon ab 2026 als Trend mit 37 kWh, feste Preise für Life und Style.
+- Fehler behoben: Manche Neuwagen (T-Roc Cabrio, ID.7 Tourer) waren direkt nach dem Kauf mehr wert als ihr Kaufpreis.
+- Fehler behoben: Die Farbwahl konnte heimlich das Getriebe und damit den Preis ändern (alle Marken).
+- Fehler behoben: Beim Modellwechsel blieb die Farbe vom vorherigen Auto hängen.
+- Reihenfolge der Modelle, Namen und das gelbe Schild „Abzgl. ID. Kaufprämie“ wie im Original.
+
 ## 0.50.14 – VW: Modelle nach Preis
 - VW-Startseite ohne Filter, Modelle vom günstigsten bis zum teuersten, wie auf volkswagen.de. Die anderen Marken bleiben alphabetisch mit Filter.
 
