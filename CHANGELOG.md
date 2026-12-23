@@ -1,5 +1,8 @@
 # Changelog – Autohändler
 
+## 0.50.14 – VW: Modelle nach Preis
+- VW-Startseite ohne Filter, Modelle vom günstigsten bis zum teuersten, wie auf volkswagen.de. Die anderen Marken bleiben alphabetisch mit Filter.
+
 ## 0.50.13 – VW-Konfigurator wie auf volkswagen.de
 - Startseite nach Screenshot vom Original: warmer heller Hintergrund, weiße Karten, Modellanzahl als Titel, „Der Polo“, Preis mit „inkl. MwSt.“
 - Lila „Neu“-Schild für Modelle des laufenden Jahres und Stecker-Symbol für Elektroautos.
