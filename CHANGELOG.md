@@ -1,5 +1,11 @@
 # Changelog – Autohändler
 
+## 0.50.13 – VW-Konfigurator wie auf volkswagen.de
+- Startseite nach Screenshot vom Original: warmer heller Hintergrund, weiße Karten, Modellanzahl als Titel, „Der Polo“, Preis mit „inkl. MwSt.“
+- Lila „Neu“-Schild für Modelle des laufenden Jahres und Stecker-Symbol für Elektroautos.
+- Schrift und Farben auch in den weiteren VW-Schritten angepasst.
+- Ab-Preise stimmen jetzt: Startfarbe ist eine Farbe ohne Aufpreis (Polo ab 20.380 € statt 21.070 €).
+
 ## 0.50.12 – Konfigurator: A bis Z, Zurück-Knopf, Marken-Design geprüft
 - Hersteller, Modelle und Filter sind alphabetisch sortiert.
 - Neuer Zurück-Knopf oben links: ein Schritt zurück, von der Modellübersicht zur Herstellerliste (an der alten Stelle).
