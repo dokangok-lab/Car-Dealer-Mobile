@@ -1,5 +1,10 @@
 # Changelog – Autohändler
 
+## 0.50.17 – Klassischer Modus: Durchchecken wartet wirklich
+- Beim Durchchecken wird die Stunde nicht mehr sofort abgezogen. Du siehst zuerst Dauer und Fertig-Uhrzeit und tippst auf „1 Stunde warten“. Die Uhr läuft sichtbar mit, danach geht es zur neuen Uhrzeit weiter.
+- „Später“ lässt den Check offen. Machst du selbst etwas anderes, pausiert er so lange. Mechaniker prüfen nebenbei weiter.
+- Laufende Checks stehen auch klassisch in der Fahrzeugliste.
+
 ## 0.50.16 – Range Rover: neues Foto
 - Range Rover IV Facelift (L405, 2018–2021) hat ein neues, doppelt so scharfes Foto mit den richtigen Facelift-Leuchten.
 
