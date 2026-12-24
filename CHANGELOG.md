@@ -1,5 +1,8 @@
 # Changelog – Autohändler
 
+## 0.50.16 – Range Rover: neues Foto
+- Range Rover IV Facelift (L405, 2018–2021) hat ein neues, doppelt so scharfes Foto mit den richtigen Facelift-Leuchten.
+
 ## 0.50.15 – VW: Preise und Reihenfolge wie auf volkswagen.de
 - Touareg ist kein Neuwagen mehr, als Gebrauchter bleibt er im Spiel.
 - Ab-Preise von Golf, Golf Variant, ID.3 Neo, Taigo, T-Cross, ID. Cross, T-Roc, T-Roc Cabriolet, Tiguan, ID.4, Tayron und Passat an die echten Preise angeglichen. Gebrauchtpreise bleiben gleich.
