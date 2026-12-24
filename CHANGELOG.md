@@ -1,5 +1,11 @@
 # Changelog – Autohändler
 
+## 0.50.19 – Azubis und Praktikanten: keine Überstunden, kürzere Tage
+- Azubis arbeiten höchstens 8 Stunden am Tag, Praktikanten 5 Stunden, jeweils ab Ladenöffnung. Überstunden sind für beide verboten, auch bei langen Öffnungszeiten und an Ruhetagen.
+- Gilt in allen Bereichen. Azubi-Fahrer fahren nur noch in ihrer Arbeitszeit, lange Fahrten gehen am nächsten Tag weiter.
+- Angefangene Arbeiten ruhen bis zum nächsten Arbeitstag oder du gibst sie jemand anderem.
+- Arbeitszeit und Status stehen unter HR, in der Werkstatt und unter Home bei den Arbeitszeiten. Der Hinweis zu den Ruhetagen zeigt jetzt auf die richtige Stelle.
+
 ## 0.50.18 – Klassischer Modus: Marktwertbericht wartet 2 Stunden
 - Marktwert recherchieren zieht die Zeit nicht mehr sofort ab. Du siehst Dauer und Fertig-Uhrzeit, wartest die 2 Stunden ab und bekommst dann das Ergebnis mit Vergleich zum Inseratspreis (ab Marktgefühl Lv. 3 dauert es 1 Stunde).
 - Mehrere Berichte können gleichzeitig laufen und stehen oben im Browser.
