@@ -1,5 +1,10 @@
 # Changelog – Autohändler
 
+## 0.50.18 – Klassischer Modus: Marktwertbericht wartet 2 Stunden
+- Marktwert recherchieren zieht die Zeit nicht mehr sofort ab. Du siehst Dauer und Fertig-Uhrzeit, wartest die 2 Stunden ab und bekommst dann das Ergebnis mit Vergleich zum Inseratspreis (ab Marktgefühl Lv. 3 dauert es 1 Stunde).
+- Mehrere Berichte können gleichzeitig laufen und stehen oben im Browser.
+- Kaufst du ein Auto während der Recherche, läuft der Bericht weiter (auch im Realismus).
+
 ## 0.50.17 – Klassischer Modus: Durchchecken wartet wirklich
 - Beim Durchchecken wird die Stunde nicht mehr sofort abgezogen. Du siehst zuerst Dauer und Fertig-Uhrzeit und tippst auf „1 Stunde warten“. Die Uhr läuft sichtbar mit, danach geht es zur neuen Uhrzeit weiter.
 - „Später“ lässt den Check offen. Machst du selbst etwas anderes, pausiert er so lange. Mechaniker prüfen nebenbei weiter.

@@ -842,7 +842,7 @@ document.addEventListener('error',function(e){var t=e.target;if(!t||t.tagName!==
 <script>Object.assign(window.PSET,{"vw-id-polo":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png"},"vw-idpolo-trend-weiss":{"b":"vw/id-polo/vw-idpolo-trend-weiss.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-rot":{"b":"vw/id-polo/vw-idpolo-trend-rot.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-blau":{"b":"vw/id-polo/vw-idpolo-trend-blau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-schwarz":{"b":"vw/id-polo/vw-idpolo-trend-schwarz.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-grau":{"b":"vw/id-polo/vw-idpolo-trend-grau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-silber":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-gelb":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-foil":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend-foil_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-gti-weiss":{"b":"vw/id-polo/vw-idpolo-gti-weiss.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-rot":{"b":"vw/id-polo/vw-idpolo-gti-rot.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-blau":{"b":"vw/id-polo/vw-idpolo-gti-blau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-schwarz":{"b":"vw/id-polo/vw-idpolo-gti-schwarz.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-grau":{"b":"vw/id-polo/vw-idpolo-gti-grau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-silber":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-foil":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti-foil_m.png"}});</script>
 <script>
 {
-const VERSION='0.50.17';
+const VERSION='0.50.18';
 const KEY0='ohnetitel.autohandel.v1',SLOTK='autohandel.slot';
 const slotKey=n=>n===1?KEY0:KEY0+'.s'+n;
 let SLOT=1;try{SLOT=Math.min(3,Math.max(1,+localStorage.getItem(SLOTK)||1))}catch(e){}
@@ -2723,7 +2723,7 @@ function tick(){
  // Autos
  for(const v of S.pv)if(v.status==='unterwegs'&&v.until&&S.t>=v.until){v.status='hof';v.until=0;v.trI=null;note(v.me?`🚚 Du bist mit dem ${v.b} ${v.m} zurück`:`🚚 Dein Fahrer ist mit dem ${v.b} ${v.m} zurück`,'');v.me=0}
  for(const c of S.cars){if(c.until&&S.t>=c.until&&!(c.job&&c.job.wait))finishJob(c)}
- phTick();chkG();wsRun();
+ phTick();chkG();resG();wsRun();
  // Kunden
  const mk=campMul(),on=[1,1.25,1.5,1.8,2.2][lv('op')-1]*(1+.1*(staffOf('vk').length+trR('vk').reduce((a,x)=>a+x.sk,0)));
  for(const c of S.cars){
@@ -3806,7 +3806,7 @@ function resApply(l){const a=accPct();if(l.eb==null)l.eb=rnd(-1,1);l.estAcc=Math
 const resRun=()=>(S.res||[]).filter(r=>!r.done);
 const resDur=()=>(lv('mg')>=3?3:5)*60e3;
 const mmss=ms=>{const x=Math.max(0,Math.ceil(ms/1000));return Math.floor(x/60)+':'+String(x%60).padStart(2,'0')};
-const resLbl=id=>{if(!isRT())return resH()+' h';const r=resRun().find(x=>x.id===id);return r?`⏳ läuft · <span class="rescd" data-end="${r.end}">${mmss(r.end-Date.now())}</span>`:Math.round(resDur()/60e3)+' Min'};
+const resLbl=id=>{const r=resRun().find(x=>x.id===id);if(!isRT())return r?`⏳ fertig um ${uhr(r.endG)} Uhr`:stdT(resH());return r?`⏳ läuft · <span class="rescd" data-end="${r.end}">${mmss(r.end-Date.now())}</span>`:Math.round(resDur()/60e3)+' Min'};
 const resCost=()=>{const n=resRun().length,f=1+.6*n;return [Math.round(2*f*10)/10,Math.round(6*f)]};
 A.research=id=>{
  const l=resFind(id);if(!l)return;
@@ -3814,16 +3814,30 @@ A.research=id=>{
   const [st,en]=resCost(),n=resRun().length;if(!busy(0,st,en))return;
   S.res.push({id,n:l.b+' '+l.m,end:Date.now()+resDur(),dur:resDur()});
   toast(n?`🔍 Recherche gestartet – ${n+1} laufen parallel (mehr Stress, mehr Energie)`:`🔍 Recherche gestartet – fertig in ${Math.round(resDur()/60e3)} Min. Läuft oben im Browser.`,'g');done();return}
- if(!busy(resH(),2,6))return;
- resApply(l);done();
+ /* Klassisch: Bericht hat eine Fertig-Uhrzeit, die Stunden vergehen erst beim Warten. Läuft nebenbei wie im Realismus. */
+ S.res=S.res||[];if(!resRun().some(r=>r.id===id)){const [st,en]=resCost();if(!busy(0,st,en))return;S.res=S.res.filter(r=>r.id!==id);S.res.push({id,n:l.b+' '+l.m,g0:S.t,endG:S.t+resH()});done()}
+ U.mw={id,step:0};openSheet('mw');
 };
-function resTick(){if(!S||!S.res||!S.res.length)return 0;const now=Date.now();let k=0;for(const r of S.res){if(r.done||now<r.end)continue;r.done=1;k++;const l=resFind(r.id);if(!l){r.gone=1;note(`🔍 Recherche ${r.n}: Das Inserat ist nicht mehr da.`,'r');continue}resApply(l);r.v=estOf(l);note(`🔍 Recherche fertig: ${r.n} ≈ ${eur(r.v)}`,'g')}
+const MWS=[['🌐','Inserate vergleichen'],['📅','Baujahr & Kilometer'],['⚙️','Motor & Ausstattung'],['🔧','Zustand & Unfälle'],['📈','Nachfrage & Marktlage'],['🧮','Marktwert berechnen']];
+const resJob=id=>(S.res||[]).find(r=>r.id===id);
+function resFin(r,quiet){r.done=1;const l=resFind(r.id);if(!l){r.gone=1;if(!quiet)note(`🔍 Recherche ${r.n}: Das Inserat ist nicht mehr da.`,'r');return}resApply(l);r.v=estOf(l);if(!quiet)note(`🔍 Recherche fertig: ${r.n} ≈ ${eur(r.v)}`,'g')}
+function resG(){if(isRT()||!S.res)return;for(const r of S.res)if(!r.done&&S.t>=(r.endG||0))resFin(r,U.mw&&U.mw.end&&U.mw.id===r.id)}
+const mwEnd=u=>waitEnd(u,resJob(u.id),()=>S.res||[]);
+A.mwwait=()=>{const u=U.mw,r=u&&resJob(u.id);if(!r||r.done||u.run||isRT())return;u.run=1;u.step=0;renderSheet();waitStep('mw',u,mwEnd)};
+A.mwskip=()=>{if(U.mw&&U.mw.run)mwEnd(U.mw)};
+A.mwok=id=>{S.res=(S.res||[]).filter(r=>!(r.id===id&&r.done));save();const l=resFind(id);if(!l){closeSheet();render();return}if(S.cars.includes(l))A.car(id);else openSheet((S.auctions||[]).includes(l)?'auction':'listing',id)};
+SH.mw=()=>{const u=U.mw,r=u&&resJob(u.id);if(!r)return null;const l=resFind(u.id),fin=!!r.done,W=Math.max(1,(r.endG||S.t+1)-S.t),pr=l&&S.listings.includes(l)?l.price:0,d=fin&&l&&pr?pr-estOf(l):0;
+ return {title:'Marktwertbericht',body:`<p class="mu sm" style="margin-top:0;text-align:center">${l?l.year+' ':''}${esc(r.n)}</p>${fin?waitDone(u):waitBox(u,W,'Der Bericht läuft nebenbei. Du kannst die Zeit abwarten oder schon etwas anderes machen.','Recherche läuft')}
+ <div class="card">${MWS.map(([ic,n],i)=>{const ok=fin||i<u.step,now_=u.run&&i===u.step;return `<div class="li"><span style="${ok||now_?'':'opacity:.45'}">${ok?'✅':now_?'⏳':'⬜'} ${ic} ${n}</span>${now_?'<span class="mu xs">läuft …</span>':''}</div>`}).join('')}</div>
+ ${fin?l?`<div class="card" style="border:1.5px solid var(--vi)"><div class="mu xs" style="font-weight:800;letter-spacing:.06em">ERGEBNIS</div><div class="vi" style="font-weight:800;font-size:22px;margin-top:4px">≈ ${eur(estOf(l))}</div><div class="mu xs">±${Math.round(l.estAcc*100)} % Unsicherheit</div>${pr?`<div class="li" style="margin-top:8px"><span>Preis im Inserat</span><b>${eur(pr)}</b></div><div class="li" style="border:0"><span>Unterschied</span><b class="${d>0?'rd':'gr'}">${d>0?eur(d)+' darüber':d<0?eur(-d)+' darunter':'genau im Markt'}</b></div>`:''}</div>`:'<div class="card"><p class="rd sm" style="margin:0">Das Inserat ist nicht mehr da. Jemand anderes war schneller.</p></div>':''}`,
+ foot:fin?`<button class="btn p full" data-a="mwok" data-x="${u.id}">Weiter</button>`:waitFoot(u,W,'mw')}};
+function resTick(){if(!S||!S.res||!S.res.length)return 0;const now=Date.now();let k=0;for(const r of S.res){if(r.done||now<r.end)continue;k++;resFin(r)}
  document.querySelectorAll('.rescd').forEach(e=>{e.textContent=mmss(+e.dataset.end-now)});document.querySelectorAll('.resbar').forEach(e=>{const d=+e.dataset.dur,en=+e.dataset.end;e.style.width=Math.min(100,Math.max(0,100-(en-now)/d*100))+'%'});return k}
 function chkBox(){const R=(S.chk||[]).filter(j=>!j.seen&&!j.gone&&S.cars.some(c=>c.id===j.id));if(!R.length)return '';const now=Date.now(),rt=isRT();
  return `<div class="card" style="padding:12px 14px;margin:0 0 12px"><b>🔎 Fahrzeugchecks</b>${R.map(j=>`<div data-a="check" data-x="${j.id}" style="margin-top:8px;cursor:pointer"><div class="row sp sm"><span style="min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(j.n)}</span><b class="${j.done?'gr':'ac'}" style="white-space:nowrap">${j.done?'✓ Befund da':!rt?`fertig um ${uhr(j.endG)} Uhr`:`<span class="chkcd" data-end="${j.end}">${mmss(j.end-now)}</span>`}</b></div>${j.done||!rt?'':`<div class="bar" style="margin-top:4px"><b class="chkbar" data-end="${j.end}" data-dur="${j.dur}" style="width:${Math.min(100,Math.max(0,100-(j.end-now)/j.dur*100))}%"></b></div>`}</div>`).join('')}</div>`}
 function resBox(){const R=S.res||[];if(!R.length)return '';const now=Date.now(),run=resRun().length;
  return `<div class="card" style="padding:12px 14px;margin:0 0 12px"><div class="row sp"><b>🔍 Marktforschung${run?` · ${run} läuft`:''}</b>${R.some(r=>r.done)?'<button class="btn s" style="min-height:30px;padding:4px 10px;font-size:12px" data-a="resclr">Fertige ausblenden</button>':''}</div>
- ${R.map(r=>{const l=resFind(r.id),go=l?(S.cars.includes(l)?'car':(S.auctions||[]).includes(l)?'auction':'listing'):'';return `<div ${go?`data-a="${go}" data-x="${r.id}" `:''}style="margin-top:8px;cursor:pointer"><div class="row sp sm"><span style="min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(r.n)}</span><b class="${r.done?(r.gone?'rd':'gr'):'ac'}" style="white-space:nowrap">${r.done?(r.gone?'Inserat weg':'✓ ≈ '+eur(l&&l.est?estOf(l):r.v||0)):`<span class="rescd" data-end="${r.end}">${mmss(r.end-now)}</span>`}</b></div>${r.done?'':`<div class="bar" style="margin-top:4px"><b class="resbar" data-end="${r.end}" data-dur="${r.dur}" style="width:${Math.min(100,Math.max(0,100-(r.end-now)/r.dur*100))}%"></b></div>`}</div>`}).join('')}
+ ${R.map(r=>{const l=resFind(r.id),go=l?(S.cars.includes(l)?'car':(S.auctions||[]).includes(l)?'auction':'listing'):'';return `<div ${go?`data-a="${!isRT()&&!r.done?'research':go}" data-x="${r.id}" `:''}style="margin-top:8px;cursor:pointer"><div class="row sp sm"><span style="min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(r.n)}</span><b class="${r.done?(r.gone?'rd':'gr'):'ac'}" style="white-space:nowrap">${r.done?(r.gone?'Inserat weg':'✓ ≈ '+eur(l&&l.est?estOf(l):r.v||0)):!isRT()?`fertig um ${uhr(r.endG)} Uhr`:`<span class="rescd" data-end="${r.end}">${mmss(r.end-now)}</span>`}</b></div>${r.done||!isRT()?'':`<div class="bar" style="margin-top:4px"><b class="resbar" data-end="${r.end}" data-dur="${r.dur}" style="width:${Math.min(100,Math.max(0,100-(r.end-now)/r.dur*100))}%"></b></div>`}</div>`}).join('')}
  ${run?`<p class="mu xs" style="margin:8px 0 0">Nächste parallel: −${resCost()[1]} Energie, +${resCost()[0]} Stress</p>`:''}</div>`}
 A.unlock=k=>{const L=SITES[k]&&SITES[k].lock;if(!L||siteOpen(k))return;if(S.rep<L.rep){toast(`Dafür brauchst du mindestens ${L.rep} Ruf (du hast ${S.rep.toFixed(1)}).`,'r');return}if(!pay(L.c))return;book(L.n,-L.c);S.unl=S.unl||{};S.unl[k]=1;log(`${L.n} freigeschaltet (${eur(L.c)}) – ${SITES[k].n}`,'g');toast(`${SITES[k].n} ist freigeschaltet ✓`,'g');refreshMarket();done()};
 A.rad=x=>{S.rad=+x||0;done()};A.wsort=x=>{U.wsort=x;render()};
@@ -3911,7 +3925,7 @@ A.buy=id=>{
  if(l.hot&&l.hot.type==='sting'){S.listings.splice(S.listings.indexOf(l),1);const fine=r50(value(l,true)*rnd(.4,.7)+1500);S.money-=fine;S.rep=Math.max(0,S.rep-10);S.score=Math.max(0,S.score-8);S.crime=(S.crime||0)+1;busy(Math.max(2,Math.round(l.dist/80)),15,15);log(`🚔 Lockangebot der Polizei: ${l.b} ${l.m} – Geld (${eur(price)}) sichergestellt, Strafe ${eur(fine)}, Ruf −10, Bonität −8`,'r');closeSheet();U.tab='home';done();setTimeout(()=>toast(`🚔 Das war eine Polizei-Falle! ${eur(price)} weg + ${eur(fine)} Strafe`,'r'),50);return}
  const c=Object.assign({},l,{id:'A'+(S.nid++),buy:price,costs:o.c,status:'unterwegs',until:0,job:'arrive',listed:0,checked:false,boughtT:S.t,fin:fb?{b:fb.id,amt:price,rate:finRate(fb),int:0}:null});if(fb)log(`Einkaufsfinanzierung über ${bankName(fb)}: ${eur(price)} zu ${finRate(fb)} % p. a.`);U.pay='cash';delete c.neg;delete c.seller;
  if(l.site==='nl'){c.costs+=180;S.money-=180;book('Ummeldung NL → DE',-180)}
- S.listings.splice(S.listings.indexOf(l),1);S.cars.push(c);S.stats.bought++;goal('buy');
+ S.listings.splice(S.listings.indexOf(l),1);S.cars.push(c);for(const r of resRun())if(r.id===l.id)r.id=c.id;S.stats.bought++;goal('buy');
  log(`Gekauft: ${c.b} ${c.m} für ${eur(price)} + ${eur(o.c)} Abholung`);
  closeSheet();
  if(o.risk)c.tpRisk=o.risk;
@@ -3978,24 +3992,29 @@ function chkG(){if(isRT()||!S.chk||!S.chk.length)return;S.chk=S.chk.filter(j=>!j
 /* Machst du selbst etwas anderes, pausiert dein eigener Check. Checks der Mechaniker laufen weiter. */
 function chkHold(h){for(const j of chkRun().slice(staffOf('me').length))if(j.endG)j.endG+=h}
 const chkMine=j=>chkRun().indexOf(j)>=staffOf('me').length;
-A.chkwait=()=>{const u=U.chk,j=u&&chkJob(u.id);if(!j||j.done||u.run||isRT())return;u.run=1;u.step=0;renderSheet();chkStep()};
-function chkEnd(u){if(!u.run)return;u.run=0;u.end=1;const t0=S.t,j=chkJob(u.id);let n=0;while(j&&!j.done&&S.chk.includes(j)&&n++<240)tick();u.wh=S.t-t0;u.step=6;done();renderSheet()}
+const waitBox=(u,W,txt,lab)=>`<div class="card" style="padding:14px"><div class="row sp"><span>⏱️ ${u.run?lab:'Dauert '+stdT(W)}</span><b class="ac">${u.run?uhr(S.t+W*u.step/6)+' Uhr':'fertig um '+uhr(S.t+W)+' Uhr'}</b></div>${u.run?`<div class="bar" style="margin-top:8px"><b style="width:${Math.round(u.step/6*100)}%"></b></div>`:`<p class="mu sm" style="margin:8px 0 0">Jetzt ist es ${uhr(S.t)} Uhr. ${txt}</p>`}</div>`;
+const waitDone=u=>u.wh?`<div class="card row sp" style="padding:12px 14px"><span class="sm">⏱️ ${stdT(u.wh)} gewartet</span><b class="ac">jetzt ${uhr(S.t)} Uhr</b></div>`:'';
+const waitFoot=(u,W,k)=>u.run?`<button class="btn o full" data-a="${k}skip">Überspringen</button>`:`<div style="width:100%"><button class="btn p full" data-a="${k}wait">${stdT(W)} warten · weiter um ${uhr(S.t+W)} Uhr</button><button class="btn o full" style="margin-top:8px" data-a="close">Später</button></div>`;
+/* Animation bis zum Ende, erst dann vergeht die Spielzeit. Fenster zu = nichts passiert. */
+function waitStep(fn,u,end){setTimeout(()=>{if(U[fn]!==u||!u.run||!U.sheet||U.sheet.fn!==fn)return;u.step++;if(u.step>=6)end(u);else{renderSheet();waitStep(fn,u,end)}},450)}
+function waitEnd(u,j,L){if(!u.run)return;u.run=0;u.end=1;const t0=S.t;let n=0;while(j&&!j.done&&L().includes(j)&&n++<240)tick();u.wh=S.t-t0;u.step=6;done();renderSheet()}
+A.chkwait=()=>{const u=U.chk,j=u&&chkJob(u.id);if(!j||j.done||u.run||isRT())return;u.run=1;u.step=0;renderSheet();waitStep('chk',u,chkEnd)};
+function chkEnd(u){waitEnd(u,chkJob(u.id),()=>S.chk||[])}
 function chkTick(){if(!S||!S.chk||!S.chk.length)return 0;const now=Date.now();let k=0;{const n0=S.chk.length;S.chk=S.chk.filter(j=>S.cars.some(c=>c.id===j.id&&!['verkauft','beschlagnahmt'].includes(c.status)));if(S.chk.length!==n0&&U.tab==='cars')k++}
  for(const j of S.chk){if(j.done||now<j.end)continue;k++;chkFin(j)}
  if(U.sheet&&U.sheet.fn==='chk'&&U.chk){const j=(S.chk||[]).find(x=>x.id===U.chk.id&&!x.seen);if(j&&!j.done){const st=Math.min(5,Math.floor((now-j.start)/j.dur*6));if(st!==U.chk.step){U.chk.step=st;renderSheet()}}}
  document.querySelectorAll('.chkcd').forEach(e=>{e.textContent=mmss(+e.dataset.end-now)});document.querySelectorAll('.chkbar').forEach(e=>{const d=+e.dataset.dur,en=+e.dataset.end;e.style.width=Math.min(100,Math.max(0,100-(en-now)/d*100))+'%'});
  return k}
-function chkStep(){const u=U.chk;setTimeout(()=>{if(U.chk!==u||!u.run||!U.sheet||U.sheet.fn!=='chk')return;u.step++;if(u.step>=6)chkEnd(u);else{renderSheet();chkStep()}},450)}
 const CHK=[['🚗','Karosserie & Lack'],['💺','Innenraum & Ausstattung'],['⚙️','Reifen & Bremsen'],['🔧','Motor & Antrieb'],['💡','Elektrik & Licht'],['📄','Papiere & Schlüssel']];
 SH.chk=()=>{const u=U.chk;if(!u)return null;const c=S.cars.find(x=>x.id===u.id);if(!c)return null;
  const J=chkJob(u.id);if(J&&J.done&&J.res){Object.assign(u,J.res);u.step=6}
  const fin=u.step>=6,act=isRT()||u.run;const now=Date.now();
  const cl=!isRT(),W=J&&cl?Math.max(1,(J.endG||S.t+1)-S.t):0,mech=J&&cl&&!J.done&&!chkMine(J);
- const rtHead=J&&!J.done&&cl?`<div class="card" style="padding:14px"><div class="row sp"><span>⏱️ ${u.run?'Prüfung läuft':'Dauert '+stdT(W)}</span><b class="ac">${u.run?uhr(S.t+W*u.step/6)+' Uhr':'fertig um '+uhr(S.t+W)+' Uhr'}</b></div>${u.run?`<div class="bar" style="margin-top:8px"><b style="width:${Math.round(u.step/6*100)}%"></b></div>`:`<p class="mu sm" style="margin:8px 0 0">Jetzt ist es ${uhr(S.t)} Uhr. ${mech?'Dein Mechaniker prüft das Auto. Du kannst die Zeit abwarten oder nebenbei etwas anderes machen.':'Du prüfst das Auto selbst. Machst du vorher etwas anderes, pausiert der Check so lange.'}</p>`}</div>`:fin&&u.wh?`<div class="card row sp" style="padding:12px 14px"><span class="sm">⏱️ ${stdT(u.wh)} gewartet</span><b class="ac">jetzt ${uhr(S.t)} Uhr</b></div>`:J&&!J.done?`<div class="card" style="padding:12px 14px"><div class="row sp sm"><span>⏱️ Prüfung läuft</span><b class="ac chkcd" data-end="${J.end}">${mmss(J.end-now)}</b></div><div class="bar" style="margin-top:6px"><b class="chkbar" data-end="${J.end}" data-dur="${J.dur}" style="width:${Math.min(100,Math.max(0,100-(J.end-now)/J.dur*100))}%"></b></div><p class="mu xs" style="margin:6px 0 0">${Math.round(J.dur/60e3)} Min. echte Zeit · ${chkWhy(c)}. Du kannst das Fenster schließen – du bekommst Bescheid, wenn der Befund da ist.</p></div>`:'';
+ const rtHead=J&&!J.done&&cl?waitBox(u,W,mech?'Dein Mechaniker prüft das Auto. Du kannst die Zeit abwarten oder nebenbei etwas anderes machen.':'Du prüfst das Auto selbst. Machst du vorher etwas anderes, pausiert der Check so lange.','Prüfung läuft'):fin&&u.wh?waitDone(u):J&&!J.done?`<div class="card" style="padding:12px 14px"><div class="row sp sm"><span>⏱️ Prüfung läuft</span><b class="ac chkcd" data-end="${J.end}">${mmss(J.end-now)}</b></div><div class="bar" style="margin-top:6px"><b class="chkbar" data-end="${J.end}" data-dur="${J.dur}" style="width:${Math.min(100,Math.max(0,100-(J.end-now)/J.dur*100))}%"></b></div><p class="mu xs" style="margin:6px 0 0">${Math.round(J.dur/60e3)} Min. echte Zeit · ${chkWhy(c)}. Du kannst das Fenster schließen – du bekommst Bescheid, wenn der Befund da ist.</p></div>`:'';
  return {title:'Fahrzeug durchchecken',body:`<p class="mu sm" style="margin-top:0;text-align:center">${c.year} ${c.b} ${c.m}</p>${rtHead}<div class="card">${CHK.map(([ic,n],i)=>`<div class="li"><span style="${i>u.step||!act&&!fin?'opacity:.45':''}">${i<u.step?'✅':i===u.step&&!fin&&act?'⏳':'⬜'} ${ic} ${n}</span>${i===u.step&&!fin&&act?'<span class="mu xs">prüfe …</span>':''}</div>`).join('')}</div>
  ${fin?`<div class="card"><div class="mu xs" style="font-weight:800;letter-spacing:.06em">BEFUND</div>${u.n?u.hid.map(x=>`<div class="rd sm" style="padding:3px 0">⚠️ ${esc(x)}</div>`).join(''):'<div class="gr sm" style="padding:3px 0">✓ Keine weiteren Mängel gefunden</div>'}<div class="li" style="border:0;margin-top:6px"><span>Marktwert (angepasst)</span><b class="${u.dv<0?'rd':'gr'}">${u.dv<0?'':'±'}${eur(u.dv)}</b></div></div>
  <div class="card row"><span style="font-size:26px">${u.n?'🟠':'🟢'}</span><b class="sm">${u.n?`${u.n} versteckte${u.n>1?' Mängel':'r Mangel'} gefunden – jetzt weißt du, was zu reparieren ist.`:'Das Auto entspricht den Erwartungen.'}</b></div>`:''}`,
- foot:fin?`<button class="btn p full" data-a="chkok" data-x="${c.id}">Weiter</button>`:!cl?`<button class="btn o full" data-a="close">Schließen – läuft weiter</button>`:u.run?`<button class="btn o full" data-a="chkskip">Überspringen</button>`:`<div style="width:100%"><button class="btn p full" data-a="chkwait">${stdT(W)} warten · weiter um ${uhr(S.t+W)} Uhr</button><button class="btn o full" style="margin-top:8px" data-a="close">Später</button></div>`}};
+ foot:fin?`<button class="btn p full" data-a="chkok" data-x="${c.id}">Weiter</button>`:!cl?`<button class="btn o full" data-a="close">Schließen – läuft weiter</button>`:waitFoot(u,W,'chk')}};
 A.chkok=id=>{const j=(S.chk||[]).find(x=>x.id===id&&x.done&&!x.seen);if(j)j.seen=1;A.car(id)};
 A.chkskip=()=>{if(U.chk&&U.chk.run)chkEnd(U.chk)};
 const XP=()=>S.vxp||(S.vxp={b:{},m:{}});
