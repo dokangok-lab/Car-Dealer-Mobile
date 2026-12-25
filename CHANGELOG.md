@@ -1,5 +1,9 @@
 # Changelog – Autohändler
 
+## 0.50.24 – Finanzen nach Bereichen, Pausen verschieben deine Arbeit
+- **Finanzen:** Reparaturen sind ein eigener Posten. Dazu kommen Aufbereitung, TÜV & Gutachten, Tuning & Umbauten, Folierung & Felgen, Akku, Fotoshootings, Skills, Marketing, Aktien, Immobilien, Fuhrpark und weitere. Neuwagen und Auktionsautos zählen jetzt zum Fahrzeugeinkauf statt zu „Sonstiges“.
+- **Pause:** Machst du eine Stunde Pause, verschieben sich dein eigener Check, deine Reparatur und dein Kundenauftrag um diese Stunde. Mechaniker arbeiten weiter. An freien Tagen war das schon so.
+
 ## 0.50.23 – Fold: leere Flächen im Fahrzeugfenster behoben
 - Auf großen Displays blieben beim Eintragen des Preises Teile des Fensters leer, die Navigation schien durch und „Schließen“ fehlte. Ursache waren zu viele Weichzeichner-Effekte auf einmal. Karten brauchen jetzt keinen mehr, das Aussehen bleibt gleich.
 - Der Hintergrund hinter offenen Fenstern ist auf Android einfach abgedunkelt, auf dem iPhone weiter weichgezeichnet.
