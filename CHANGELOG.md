@@ -1,5 +1,10 @@
 # Changelog – Autohändler
 
+## 0.53.1 – Beschleunigter Realismus
+- Marktwertberichte, Fahrzeugchecks und Fotoshootings laufen im beschleunigten Realismus jetzt im gleichen Tempo wie die Spieluhr. Bei „1 Stunde = 10 Minuten“ ist ein 5-Minuten-Bericht nach 50 Sekunden fertig.
+- Das gilt auch für laufende Arbeiten in bestehenden Spielständen und für Handy-Mitteilungen.
+- Beim Fahrzeugcheck steht zusätzlich, wie lange es in echt noch dauert.
+
 ## 0.53.0 – Einkäufer berechnen Marktwerte
 - Deine Einkäufer übernehmen auf Wunsch eine Marktwertanalyse: bei Inseraten, Auktionen und eigenen Autos über „… analysieren lassen“. Das kostet dich keine Energie und keinen Stress.
 - Jeder Einkäufer schafft nur eine Analyse gleichzeitig. Ist er beschäftigt, steht dort, ab wann er wieder frei ist. Mit zwei Einkäufern laufen zwei Analysen.
