@@ -1,5 +1,11 @@
 # Changelog – Autohändler
 
+## 0.50.21 – Werkstatt: immer „Auto“
+- Jede Arbeit steht auf „Auto“, auch wenn sie schon läuft. Daneben siehst du, wer gerade dran ist. Fest eingeteilt ist nur, wen du selbst auswählst, und mit „Auto“ hebst du das wieder auf.
+- Auf „Auto“ geht eine angefangene Arbeit weiter, wenn ein Azubi oder Praktikant Feierabend hat oder du unterwegs bist: Der nächste freie Mechaniker oder du übernimmst.
+- „Auto“ nimmt zuerst jemanden, der gerade arbeitet, zum Beispiel bei Überstunden.
+- **Marktwert eigener Autos** läuft jetzt wie ein Fotoshooting im Hintergrund: lila Anzeige am Auto und im Fahrzeugblatt, dazu die Übersicht „Marktwertberichte“ unter Autos. Im Browser stehen nur noch Inserate und Auktionen.
+
 ## 0.50.20 – Durchchecken nur in der Arbeitszeit
 - Fahrzeugchecks laufen jetzt wie Reparaturen: nur während der Öffnungszeiten oder mit Überstunden, sonst ruhen sie bis zum nächsten Arbeitsbeginn. Gilt klassisch und im Realismus, auch wenn die App zu war.
 - Überstunden beim Check kosten wie bei Reparaturen: bei dir Energie und Stress, beim Mechaniker 25 % Zuschlag.
