@@ -1,5 +1,9 @@
 # Changelog – Autohändler
 
+## 0.50.22 – Tagesanzeige
+- Oben in der Leiste stehen jetzt der Wochentag vor dem Datum und daneben der Spieltag („Tag 9“). Auf Home steht der Tag zusätzlich ausgeschrieben. Klassisch und im Realismus.
+- Der Spieltag wechselt um Mitternacht, auch bei den Spielständen und im Backup (bisher um 8 Uhr).
+
 ## 0.50.21 – Werkstatt: immer „Auto“
 - Jede Arbeit steht auf „Auto“, auch wenn sie schon läuft. Daneben siehst du, wer gerade dran ist. Fest eingeteilt ist nur, wen du selbst auswählst, und mit „Auto“ hebst du das wieder auf.
 - Auf „Auto“ geht eine angefangene Arbeit weiter, wenn ein Azubi oder Praktikant Feierabend hat oder du unterwegs bist: Der nächste freie Mechaniker oder du übernimmst.
