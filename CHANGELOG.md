@@ -1,5 +1,12 @@
 # Changelog – Autohändler
 
+## 0.53.0 – Einkäufer berechnen Marktwerte
+- Deine Einkäufer übernehmen auf Wunsch eine Marktwertanalyse: bei Inseraten, Auktionen und eigenen Autos über „… analysieren lassen“. Das kostet dich keine Energie und keinen Stress.
+- Jeder Einkäufer schafft nur eine Analyse gleichzeitig. Ist er beschäftigt, steht dort, ab wann er wieder frei ist. Mit zwei Einkäufern laufen zwei Analysen.
+- Er arbeitet nur während der Öffnungszeiten, Azubis und Praktikanten nur in ihrer eigenen Arbeitszeit. Je erfahrener, desto genauer: von ±25 % bis ±5 %.
+- „Selbst übernehmen“ holt eine Analyse zurück zu dir.
+- Unter HR siehst du, woran ein Einkäufer gerade arbeitet.
+
 ## 0.52.1 – Ankunft nach einem Stau
 - Im klassischen Modus zeigt ein Fahrer nach einem Stau jetzt genau die Uhrzeit, zu der er auch ankommt.
 
