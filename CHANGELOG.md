@@ -1,5 +1,15 @@
 # Changelog – Autohändler
 
+## 0.52.0 – Stadtteile und echte Fahrten auf der Karte
+- **Stadtteile:** Alle 26 deutschen Städte und 20 Städte im Ausland haben jetzt eigene Stadtteile, zusammen 342. Beim Start wählst du deinen aus, später wechselst du unter Firma → Standort. Beliebte Lagen bringen mehr Kunden und kosten mehr Miete, günstige Lagen umgekehrt. Bestehende Spielstände stehen in einer normalen Lage, die Miete bleibt gleich.
+- **Echte Strecken:** Entfernungen und Wege kommen aus echten Straßen und Bahnlinien, von Stadtteil zu Stadtteil.
+- **Realismus:** Holst du ein Auto selbst ab, fährst du live mit. Die Karte steht unten auf jeder Seite und lässt sich zuklappen. Mit der Bahn geht es per Bus zum Bahnhof, dann im Zug, danach mit dem gekauften Auto zurück. Pausen und die echte Uhrzeit gehören dazu.
+- **Klassisch:** Die ganze Fahrt läuft als kurzer Film ab und lässt sich überspringen.
+- **Fahrer und Speditionen:** Unter Autos → Fahrten steht, was gerade passiert. Antippen öffnet die Karte. CargoFix sammelt erst andere Aufträge, macht lange Pausen und Umwege, der Express fährt direkt. Importautos kommen mit dem Schiff nach Bremerhaven.
+- **Verkehr:** Auf der Straße sind andere Autos unterwegs. Zu Stoßzeiten gibt es Staus, die deine Ankunft verzögern.
+- **3D-Fahrzeuge:** Dein Auto fährt mit passender Karosserie und Lackfarbe, dazu Zug, Bus, Gespann, Autotransporter und Schiff.
+- Alles in fünf Sprachen und ohne Internet nutzbar.
+
 ## 0.51.0 – Mehrere Sprachen
 - **Einstellungen → Sprache:** Deutsch, Englisch, Türkisch, Französisch und Spanisch. Der Wechsel gilt sofort, der Spielstand bleibt gleich.
 - Übersetzt ist das ganze Spiel: Menüs, Hinweise, Gespräche mit Käufern und Verkäufern, Verlauf, Werkstatt, Mitarbeiter, Bank, Auktionen, Hersteller-Portale, Konfiguratoren samt Ausstattung und Zubehör, dazu die Push-Nachrichten.

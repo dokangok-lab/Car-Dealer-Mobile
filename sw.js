@@ -1,10 +1,12 @@
 // Offline-Cache. Bei jedem Update VERSION erhöhen.
 // Alles, was das Spiel braucht, wird beim Installieren lokal gespeichert – danach läuft es komplett ohne Internet.
-const VERSION = 'autohaendler-0.51.0';
+const VERSION = 'autohaendler-0.52.0';
 // Bilderpakete tragen einen Fingerabdruck im Namen (schreibt mk_bilder.py). Gleicher Name = gleicher Inhalt.
 const BILDER = ['./bilder-1-b20d58b4.js', './bilder-2-32d1e888.js', './bilder-3-6ba6da28.js', './bilder-4-627e19f1.js'];
 // Übersetzungen, ebenfalls mit Fingerabdruck im Namen (schreibt i18n/build.py)
-const SPRACHEN = ['./sprache-en-15dd3c17.js', './sprache-tr-ae37781c.js', './sprache-fr-438409b6.js', './sprache-es-09d8c5f3.js'];
+const SPRACHEN = ['./sprache-en-a86c6bd3.js', './sprache-tr-b4a9a52c.js', './sprache-fr-39f74587.js', './sprache-es-6079eeb9.js'];
+// Straßen, Bahnlinien und Orte für die Fahrten (schreibt pack.py)
+const KARTE = ['./karte-c3181a91.js'];
 const FILES = ['./', './index.html', './manrope.ttf', './figtree.ttf', './f-inter.ttf', './f-nunito.ttf', './f-jbmono.ttf', './f-source.ttf', './f-montserrat.woff2', './f-gelasio.ttf', './f-dmsans.ttf', './f-anton.ttf', './f-opensans.ttf', './f-roboto.ttf', './fx-albert.woff2', './fx-dm.woff2', './fx-dmi.woff2', './fx-gelasio.woff2', './fx-gelasioi.woff2', './fx-hanken.woff2', './fx-mont.woff2', './fx-open.woff2', './fx-openi.woff2', './fx-roboto.woff2', './fx-robotoi.woff2', './fx-arch.woff2', './fx-anton.woff2', './fx-antoni.woff2', './f-archivo.woff2', './f-albert.woff2', './f-hanken.woff2', './f-outfit.woff2', './f-outfit-ext.woff2', './manifest.webmanifest', './favicon.svg', './logo.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png', './icon-180.png', './icon-1024.png', './icon-any-192.png', './icon-any-512.png'];
 
 // Unveränderte Bilderpakete werden aus dem alten Speicher übernommen statt neu geladen.
@@ -13,7 +15,7 @@ self.addEventListener('install', e => {
   e.waitUntil((async () => {
     const c = await caches.open(VERSION);
     await c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })));
-    for (const f of BILDER.concat(SPRACHEN)) {
+    for (const f of BILDER.concat(SPRACHEN, KARTE)) {
       if (await c.match(f)) continue;
       const r = await caches.match(f) || await fetch(f);
       if (!r.ok) throw new Error(f);
@@ -45,7 +47,7 @@ self.addEventListener('fetch', e => {
     }));
     return;
   }
-  if (/\/(bilder-\d|sprache-[a-z]{2})-[0-9a-f]+\.js$/.test(url.pathname)) {
+  if (/\/(bilder-\d|sprache-[a-z]{2}|karte)-[0-9a-f]+\.js$/.test(url.pathname)) {
     e.respondWith(caches.match(e.request, { ignoreSearch: true }).then(hit => hit || fetch(e.request).then(r => store(e.request, r))));
     return;
   }

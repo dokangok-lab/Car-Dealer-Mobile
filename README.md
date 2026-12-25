@@ -1,6 +1,6 @@
 <p align="center"><img src="icon-180.png" width="128" alt="Autohändler-Icon"></p>
 
-# Autohändler · v0.51.0
+# Autohändler · v0.52.0
 
 Autohändler-Tycoon im Browser, gemacht fürs Handy. Kauf Gebrauchtwagen, verhandle, schraub, tune und verkauf mit Gewinn – und bau dein Unternehmen vom Hinterhof bis zum Showroom aus. Läuft komplett offline, ohne Anmeldung und ohne Server.
 
@@ -45,8 +45,8 @@ Du brauchst nur ein kostenloses GitHub-Konto. Es gibt zwei Wege:
 
 1. Datei bearbeiten (am Computer mit einem Texteditor oder direkt auf GitHub über das ✏️-Symbol).
 2. **Ganz wichtig – Versionsnummer erhöhen**, sonst zeigen bereits installierte Apps weiter die alte Version (Offline-Cache):
-   - in `index.html` die Zeile `const VERSION='0.51.0';`
-   - in `sw.js` die Zeile `const VERSION = 'autohaendler-0.51.0';`
+   - in `index.html` die Zeile `const VERSION='0.52.0';`
+   - in `sw.js` die Zeile `const VERSION = 'autohaendler-0.52.0';`
    Beide auf dieselbe neue Nummer setzen, z. B. `0.47.3`.
 3. Geänderte Dateien hochladen (**Add file → Upload files**, gleichnamige Dateien werden ersetzt) → **Commit changes**.
 4. Nach 1–2 Minuten ist die neue Version online. Die App holt sie beim nächsten Start (eventuell einmal schließen und neu öffnen).
@@ -96,6 +96,7 @@ Auf dem iPhone funktioniert Push nur, wenn das Spiel vom Home-Bildschirm gestart
 - **Verkauf:** Inserate, Kundenchats, Reklamationen, Kundenaufträge
 - **Unternehmen:** Standorte, Personal, Skills, Marketing, Banken und Kredite, Börse, Immobilien
 - **Designs:** 10 Looks zur Auswahl (Showroom, Neon Limette, Werkstatt, Rennsport, Ozean, Retro 80er, Klar, Elektro, Bordeaux, Schwarz-Weiß) – Menü → Design
+- **Karte und Fahrten:** echte Straßen und Bahnlinien in Mitteleuropa, 342 Stadtteile, Live-Fahrt im Realismus-Modus, Kurzfilm im klassischen Modus
 - **Sprachen:** Deutsch, Englisch, Türkisch, Französisch, Spanisch – Menü → Sprache (auch ohne Internet)
 - **Du selbst:** Stress und Energie, Pausen, freie Tage, Burnout
 
@@ -110,6 +111,7 @@ bilder-2-….js         Fotos der Marken A–H + Felgenbilder
 bilder-3-….js         Fotos der Marken I–O
 bilder-4-….js         Fotos der Marken P–Z (ohne VW)
 sprache-en-….js       Übersetzungen: Englisch, dazu sprache-tr, sprache-fr, sprache-es
+karte-….js            Straßen, Bahnlinien, Grenzen und Orte für die Fahrten
 sw.js                 Offline-Cache + Push
 manifest.webmanifest  App-Installation
 manrope.ttf           Schrift fürs Spiel (lokal, offline)
@@ -151,3 +153,7 @@ Alles liegt im Hauptordner – es gibt keine weiteren Unterordner. Alte Ordner `
 **Verwendung der Bilder:** Ausschließlich in diesem privaten, kostenlosen und nicht-kommerziellen Fan-Spiel zur Darstellung der Fahrzeuge. Die Bilddateien dürfen nicht aus dem Spiel herausgelöst, weiterverbreitet oder kommerziell genutzt werden. Auf Wunsch der Rechteinhaber werden einzelne oder alle Fotos umgehend entfernt und durch neutrale Symbole ersetzt.
 
 **Über das Spiel:** Autohändler ist ein privates Fan-Projekt ohne Verbindung zur Volkswagen AG oder anderen Herstellern.
+
+## Kartendaten
+
+Straßen, Bahnlinien, Grenzen, Flüsse und Siedlungsflächen: Natural Earth (gemeinfrei). Ortsnamen: GeoNames (CC BY 4.0, geonames.org).
