@@ -1,5 +1,8 @@
 # Changelog – Autohändler
 
+## 0.50.25 – Marktwert nur ansprechen, wenn du willst
+- „Mit Marktwert argumentieren“ ist in jedem Verkäufergespräch zuerst aus und gilt nur für das nächste Angebot. Bisher blieb der Haken gesetzt, dadurch stand der Marktwert automatisch in jeder Nachricht, auch bei anderen Verkäufern.
+
 ## 0.50.24 – Finanzen nach Bereichen, Pausen verschieben deine Arbeit
 - **Finanzen:** Reparaturen sind ein eigener Posten. Dazu kommen Aufbereitung, TÜV & Gutachten, Tuning & Umbauten, Folierung & Felgen, Akku, Fotoshootings, Skills, Marketing, Aktien, Immobilien, Fuhrpark und weitere. Neuwagen und Auktionsautos zählen jetzt zum Fahrzeugeinkauf statt zu „Sonstiges“.
 - **Pause:** Machst du eine Stunde Pause, verschieben sich dein eigener Check, deine Reparatur und dein Kundenauftrag um diese Stunde. Mechaniker arbeiten weiter. An freien Tagen war das schon so.
