@@ -1,5 +1,12 @@
 # Changelog – Autohändler
 
+## 0.51.0 – Mehrere Sprachen
+- **Einstellungen → Sprache:** Deutsch, Englisch, Türkisch, Französisch und Spanisch. Der Wechsel gilt sofort, der Spielstand bleibt gleich.
+- Übersetzt ist das ganze Spiel: Menüs, Hinweise, Gespräche mit Käufern und Verkäufern, Verlauf, Werkstatt, Mitarbeiter, Bank, Auktionen, Hersteller-Portale, Konfiguratoren samt Ausstattung und Zubehör, dazu die Push-Nachrichten.
+- Datum, Preise und Zahlen stehen in der Schreibweise der Sprache, zum Beispiel €14,000 auf Englisch oder %5 auf Türkisch.
+- Wer neu anfängt, bekommt die Sprache des Handys und kann sie auf der ersten Seite ändern. Bestehende Spielstände bleiben auf Deutsch.
+- Alle Sprachen funktionieren auch ohne Internet. Die Markenschriften haben jetzt türkische Buchstaben.
+
 ## 0.50.25 – Marktwert nur ansprechen, wenn du willst
 - „Mit Marktwert argumentieren“ ist in jedem Verkäufergespräch zuerst aus und gilt nur für das nächste Angebot. Bisher blieb der Haken gesetzt, dadurch stand der Marktwert automatisch in jeder Nachricht, auch bei anderen Verkäufern.
 
