@@ -1,5 +1,15 @@
 # Changelog – Autohändler
 
+## 0.50.20 – Durchchecken nur in der Arbeitszeit
+- Fahrzeugchecks laufen jetzt wie Reparaturen: nur während der Öffnungszeiten oder mit Überstunden, sonst ruhen sie bis zum nächsten Arbeitsbeginn. Gilt klassisch und im Realismus, auch wenn die App zu war.
+- Überstunden beim Check kosten wie bei Reparaturen: bei dir Energie und Stress, beim Mechaniker 25 % Zuschlag.
+- **Fix:** Arbeiten, die nach Ladenschluss gestartet wurden, bekamen eine Stunde geschenkt. Eine Reparatur von 1 Stunde war so ohne Überstunden noch am selben Abend fertig.
+- **Fix:** Angezeigte Fertig-Zeiten stimmen jetzt auch über Nacht. Bisher stand dort eine Stunde zu viel.
+- „Bis zum nächsten Ereignis“ hält auch bei fertigen Checks und Marktwertberichten an.
+- **TÜV wird eingereiht:** Läuft noch ein Fotoshooting oder ein Check, startet auch die Express-Prüfung erst danach. Die Uhrzeit siehst du vor dem Buchen.
+- Prüfstellen haben von 8 bis 18 Uhr offen. **Fix:** TÜV-Termine bleiben jetzt fest, bisher haben sie sich über Nacht um viele Stunden verschoben.
+- **Marktforschung:** Ist ein recherchiertes Inserat weg, steht dort jetzt „Inserat ist bereits weg“ statt des alten Marktwerts. Läuft die Recherche noch, endet sie sofort.
+
 ## 0.50.19 – Azubis und Praktikanten: keine Überstunden, kürzere Tage
 - Azubis arbeiten höchstens 8 Stunden am Tag, Praktikanten 5 Stunden, jeweils ab Ladenöffnung. Überstunden sind für beide verboten, auch bei langen Öffnungszeiten und an Ruhetagen.
 - Gilt in allen Bereichen. Azubi-Fahrer fahren nur noch in ihrer Arbeitszeit, lange Fahrten gehen am nächsten Tag weiter.
