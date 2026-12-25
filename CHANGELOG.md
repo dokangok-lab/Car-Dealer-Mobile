@@ -1,5 +1,8 @@
 # Changelog – Autohändler
 
+## 0.52.1 – Ankunft nach einem Stau
+- Im klassischen Modus zeigt ein Fahrer nach einem Stau jetzt genau die Uhrzeit, zu der er auch ankommt.
+
 ## 0.52.0 – Stadtteile und echte Fahrten auf der Karte
 - **Stadtteile:** Alle 26 deutschen Städte und 20 Städte im Ausland haben jetzt eigene Stadtteile, zusammen 342. Beim Start wählst du deinen aus, später wechselst du unter Firma → Standort. Beliebte Lagen bringen mehr Kunden und kosten mehr Miete, günstige Lagen umgekehrt. Bestehende Spielstände stehen in einer normalen Lage, die Miete bleibt gleich.
 - **Echte Strecken:** Entfernungen und Wege kommen aus echten Straßen und Bahnlinien, von Stadtteil zu Stadtteil.
