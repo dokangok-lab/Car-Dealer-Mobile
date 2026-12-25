@@ -1,5 +1,9 @@
 # Changelog – Autohändler
 
+## 0.50.23 – Fold: leere Flächen im Fahrzeugfenster behoben
+- Auf großen Displays blieben beim Eintragen des Preises Teile des Fensters leer, die Navigation schien durch und „Schließen“ fehlte. Ursache waren zu viele Weichzeichner-Effekte auf einmal. Karten brauchen jetzt keinen mehr, das Aussehen bleibt gleich.
+- Der Hintergrund hinter offenen Fenstern ist auf Android einfach abgedunkelt, auf dem iPhone weiter weichgezeichnet.
+
 ## 0.50.22 – Tagesanzeige
 - Oben in der Leiste stehen jetzt der Wochentag vor dem Datum und daneben der Spieltag („Tag 9“). Auf Home steht der Tag zusätzlich ausgeschrieben. Klassisch und im Realismus.
 - Der Spieltag wechselt um Mitternacht, auch bei den Spielständen und im Backup (bisher um 8 Uhr).
