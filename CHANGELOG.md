@@ -1,5 +1,15 @@
 # Changelog – Autohändler
 
+## 0.57.0 – Technik-Ahnung und dubiose Kontakte
+- **Laufkunden schauen selten auf die FIN.** Jeder Käufer hat jetzt eine von vier Stufen Technik-Ahnung: Kaum Ahnung, Etwas Ahnung, Kennt sich aus oder Kfz-Profi. Laufkunden haben meist wenig Ahnung, Online-Käufer schauen genauer hin.
+- **Kenner prüfen vorher:** Wer sich auskennt, kann die FIN schon vor der Unterschrift prüfen. Dann springt er ab, und manchmal ruft er die Polizei.
+- **Versteckte Mängel:** Wie oft eine Reklamation kommt, hängt jetzt auch von der Ahnung des Käufers ab.
+- **Neuer Skill „Kundeneinschätzung“ (Verkauf):** erst grob, dann in vier Stufen, dann mit Prozentwerten und zuletzt schon in der Nachrichtenliste.
+- **Neuer Skill „Dubiose Kontakte“ (Business):** erscheint, sobald du das Darkweb kennst. Für jede Stufe brauchst du Käufe auf darkweb.de.
+- **Neue Identität:** Dein Kontakt gibt einem heißen Auto die FIN eines Totalschadens derselben Klasse. Teuer, dauert ein bis drei Tage und kann schiefgehen. Danach steht das Auto als Unfallwagen im Register. Ein eigener Unfallwagen derselben Klasse kann als Spender dienen.
+- **Risiko beim Verkauf:** Im Info-Tab siehst du das Risiko bei Laufkundschaft, Online-Käufern und Händlern nebeneinander.
+- In der Nachrichtenliste waren Vorschautexte in anderen Sprachen teils noch deutsch. Behoben.
+
 ## 0.56.0 – 13 Fahrzeugformen, Parkbuchten und genaues Licht
 - **13 kleine Fahrzeugmodelle** statt 7: Kleinwagen, Kompakt, Limousine, Kombi, Coupé, Cabrio, Sportwagen, SUV, großer SUV, Geländewagen, Van, Transporter und Pickup. Dein gekauftes Auto fährt in seiner eigenen Form über die Karte, im Verkehr sind alle gemischt.
 - **Parkbuchten:** Geparkte Autos stehen in markierten Buchten neben der Fahrbahn, mit Parkschild. Niemand fährt mehr durch sie hindurch.
