@@ -1,5 +1,14 @@
 # Changelog – Autohändler
 
+## 0.55.0 – Wahrzeichen auf der Karte
+- **96 bekannte Bauwerke** stehen als kleine, farbige 3D-Modelle an ihrem echten Ort, in allen 46 Städten. Fährst du nah vorbei, steht der Name daneben.
+- **Köln ausführlich:** Kölner Dom linksrheinisch direkt am Hauptbahnhof, Hohenzollernbrücke, Groß St. Martin, Colonius, Kranhäuser, Hahnentor, Eigelsteintorburg, Severinstorburg, St. Gereon, KölnTriangle, Messeturm Deutz, Arena und Stadion.
+- **Andere Städte:** zum Beispiel Brandenburger Tor, Reichstag und Fernsehturm, Elbphilharmonie und Michel, die Frauenkirchen in München und Dresden, Römer, Rheinturm, Zollverein, Eiffelturm, Stephansdom, Mailänder Dom und Prager Burg.
+- **Nachts angestrahlt**, in der Dämmerung mit erleuchteten Fenstern. Züge fahren zwischen den Bögen der Hohenzollernbrücke hindurch.
+- Verdeckt ein Bauwerk dein Fahrzeug, wird es durchsichtig.
+- Millionenstädte sind jetzt weiter dicht bebaut, rund um den Eiffelturm stehen keine Einfamilienhäuser mehr.
+- Behoben: Züge starten und halten auf dem Gleis statt quer über den Häusern. In Rostock, Kiel und Kopenhagen stehen keine Häuser mehr im Wasser.
+
 ## 0.54.1 – Autos behalten ihre Farbe
 - Andere Autos auf der Straße wechseln nicht mehr mitten in der Fahrt die Farbe oder das Modell. Wird es voller oder leerer, blenden sie sanft ein und aus.
 - Verkehr gibt es jetzt auch bei der Busfahrt, beim Warten und bei der Übergabe.
