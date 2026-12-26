@@ -1,6 +1,6 @@
 <p align="center"><img src="icon-180.png" width="128" alt="Autohändler-Icon"></p>
 
-# Autohändler · v0.53.1
+# Autohändler · v0.54.0
 
 Autohändler-Tycoon im Browser, gemacht fürs Handy. Kauf Gebrauchtwagen, verhandle, schraub, tune und verkauf mit Gewinn – und bau dein Unternehmen vom Hinterhof bis zum Showroom aus. Läuft komplett offline, ohne Anmeldung und ohne Server.
 
@@ -45,8 +45,8 @@ Du brauchst nur ein kostenloses GitHub-Konto. Es gibt zwei Wege:
 
 1. Datei bearbeiten (am Computer mit einem Texteditor oder direkt auf GitHub über das ✏️-Symbol).
 2. **Ganz wichtig – Versionsnummer erhöhen**, sonst zeigen bereits installierte Apps weiter die alte Version (Offline-Cache):
-   - in `index.html` die Zeile `const VERSION='0.53.1';`
-   - in `sw.js` die Zeile `const VERSION = 'autohaendler-0.53.1';`
+   - in `index.html` die Zeile `const VERSION='0.54.0';`
+   - in `sw.js` die Zeile `const VERSION = 'autohaendler-0.54.0';`
    Beide auf dieselbe neue Nummer setzen, z. B. `0.47.3`.
 3. Geänderte Dateien hochladen (**Add file → Upload files**, gleichnamige Dateien werden ersetzt) → **Commit changes**.
 4. Nach 1–2 Minuten ist die neue Version online. Die App holt sie beim nächsten Start (eventuell einmal schließen und neu öffnen).
@@ -96,7 +96,7 @@ Auf dem iPhone funktioniert Push nur, wenn das Spiel vom Home-Bildschirm gestart
 - **Verkauf:** Inserate, Kundenchats, Reklamationen, Kundenaufträge
 - **Unternehmen:** Standorte, Personal, Skills, Marketing, Banken und Kredite, Börse, Immobilien
 - **Designs:** 10 Looks zur Auswahl (Showroom, Neon Limette, Werkstatt, Rennsport, Ozean, Retro 80er, Klar, Elektro, Bordeaux, Schwarz-Weiß) – Menü → Design
-- **Karte und Fahrten:** echte Straßen und Bahnlinien in Mitteleuropa, 342 Stadtteile, Live-Fahrt im Realismus-Modus, Kurzfilm im klassischen Modus
+- **Karte und Fahrten:** echte Straßen, Bahnlinien und echtes Gelände in Mitteleuropa, 342 Stadtteile, simulierte Fahrten mit Tempolimits je Land, Verkehr nach Tageszeit, Live-Fahrt im Realismus-Modus, Kurzfilm im klassischen Modus
 - **Sprachen:** Deutsch, Englisch, Türkisch, Französisch, Spanisch – Menü → Sprache (auch ohne Internet)
 - **Du selbst:** Stress und Energie, Pausen, freie Tage, Burnout
 
@@ -157,3 +157,5 @@ Alles liegt im Hauptordner – es gibt keine weiteren Unterordner. Alte Ordner `
 ## Kartendaten
 
 Straßen, Bahnlinien, Grenzen, Flüsse und Siedlungsflächen: Natural Earth (gemeinfrei). Ortsnamen: GeoNames (CC BY 4.0, geonames.org).
+
+Geländebild und Waldanteil: Natural Earth II (gemeinfrei). Häuser, Felder und Bäume berechnet das Spiel selbst, sie sind nicht vermessen.

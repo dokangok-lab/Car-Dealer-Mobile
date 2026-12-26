@@ -1,5 +1,15 @@
 # Changelog – Autohändler
 
+## 0.54.0 – Karte wie aus der Luft, echt simulierte Fahrten
+- **Neue Karte:** Wälder, Felder, Dörfer, Wohnviertel, Innenstädte und Gewerbegebiete aus der Luft, dazu Flüsse, Brücken und Gleise. In der Übersicht liegt das echte Gelände darunter, mit Harz, Schwarzwald und Alpen. Verlauf von Straßen, Bahnlinien und Flüssen ist echt, einzelne Häuser und Felder sind nachgestellt.
+- **Straßenarten:** Autobahn mit zwei Fahrbahnen, Leitplanken, Standstreifen und Rampen, Bundesstraße mit Randlinien, schmale Landstraße, Stadtstraße mit Gehweg, Zebrastreifen und Ampeln. Schilder zeigen Straßennummer und Tempolimit.
+- **Tag, Dämmerung, Nacht:** richten sich nach der Spieluhr und der Jahreszeit. Nachts leuchten Fenster, Laternen und Scheinwerfer.
+- **Simulierte Fahrten:** Autos beschleunigen, bremsen vor Kurven und Limits und warten an roten Ampeln. Es gelten die Tempolimits des jeweiligen Landes, Lkw fahren höchstens 80. Daraus ergeben sich auch Fahrzeit und Ankunft. Züge sind jetzt schneller unterwegs.
+- **Freie Autobahn:** Unter Einstellungen → Fahrten und Karte oder direkt bei der Abholung wählst du Richttempo 130, Zügig 160 oder Vollgas. Schneller heißt früher da, mehr Sprit und Unfallrisiko. Einen Unfall über 130 km/h zahlt keine Versicherung. Auf Wunsch gilt das auch für deine Fahrer, für Azubis nie.
+- **Verkehr nach Tageszeit:** voll im Berufsverkehr, leer in der Nacht, sonntags fast ohne Lkw, auf der A3 mehr als auf der A20. Auch Staus richten sich danach.
+- **Fahrzeuge auf der Karte:** wählbar als 3D-Modell, echtes Foto oder flach von oben.
+- Die Karte wird im Hintergrund gezeichnet, damit das Spiel flüssig bleibt. Alles läuft weiter ohne Internet.
+
 ## 0.53.1 – Beschleunigter Realismus
 - Marktwertberichte, Fahrzeugchecks und Fotoshootings laufen im beschleunigten Realismus jetzt im gleichen Tempo wie die Spieluhr. Bei „1 Stunde = 10 Minuten“ ist ein 5-Minuten-Bericht nach 50 Sekunden fertig.
 - Das gilt auch für laufende Arbeiten in bestehenden Spielständen und für Handy-Mitteilungen.
