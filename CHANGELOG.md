@@ -1,5 +1,9 @@
 # Changelog – Autohändler
 
+## 0.55.1 – Feinschliff an Küste und Nacht
+- Nachts leuchten keine Laternen mehr mitten im Rhein oder im Meer.
+- Küsten verlaufen auch aus der Nähe genau dort, wo sie in der Übersicht liegen, zum Beispiel in Kopenhagen.
+
 ## 0.55.0 – Wahrzeichen auf der Karte
 - **96 bekannte Bauwerke** stehen als kleine, farbige 3D-Modelle an ihrem echten Ort, in allen 46 Städten. Liegt dort im Spiel eine Straße, rücken sie ein paar hundert Meter zur Seite. Fährst du nah vorbei, steht der Name daneben.
 - **Köln ausführlich:** Kölner Dom linksrheinisch direkt am Hauptbahnhof, Hohenzollernbrücke, Groß St. Martin, Colonius, Kranhäuser, Hahnentor, Eigelsteintorburg, Severinstorburg, St. Gereon, KölnTriangle, Messeturm Deutz, Arena und Stadion.

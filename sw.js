@@ -1,6 +1,6 @@
 // Offline-Cache. Bei jedem Update VERSION erhöhen.
 // Alles, was das Spiel braucht, wird beim Installieren lokal gespeichert – danach läuft es komplett ohne Internet.
-const VERSION = 'autohaendler-0.55.0';
+const VERSION = 'autohaendler-0.55.1';
 // Bilderpakete tragen einen Fingerabdruck im Namen (schreibt mk_bilder.py). Gleicher Name = gleicher Inhalt.
 const BILDER = ['./bilder-1-b20d58b4.js', './bilder-2-32d1e888.js', './bilder-3-6ba6da28.js', './bilder-4-627e19f1.js'];
 // Übersetzungen, ebenfalls mit Fingerabdruck im Namen (schreibt i18n/build.py)
