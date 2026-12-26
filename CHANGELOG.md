@@ -1,5 +1,15 @@
 # Changelog – Autohändler
 
+## 0.56.0 – 13 Fahrzeugformen, Parkbuchten und genaues Licht
+- **13 kleine Fahrzeugmodelle** statt 7: Kleinwagen, Kompakt, Limousine, Kombi, Coupé, Cabrio, Sportwagen, SUV, großer SUV, Geländewagen, Van, Transporter und Pickup. Dein gekauftes Auto fährt in seiner eigenen Form über die Karte, im Verkehr sind alle gemischt.
+- **Parkbuchten:** Geparkte Autos stehen in markierten Buchten neben der Fahrbahn, mit Parkschild. Niemand fährt mehr durch sie hindurch.
+- **Licht:** Scheinwerferkegel beginnen genau an den Lampen, Rücklichter leuchten am Heck, auch bei Bus, Bahn, Lkw und Verkehr. Laternen stehen am Gehweg und beleuchten die Fahrbahn darunter. Autobahnen sind nachts dunkel.
+- **Bahn nicht mehr im Wasser:** Züge nach Kopenhagen fuhren quer über die Ostsee. Sie nehmen jetzt die echte Strecke über die Brücken am Kleinen und Großen Belt. Entlang von Rhein, Mosel und anderen Flüssen liegen die Gleise am Ufer, Autobahnen ebenso.
+- **Echte Brücken:** Wo Gleise oder Straßen Wasser queren, siehst du ein Brückendeck mit Pfeilern.
+- Züge wenden unterwegs fast nirgends mehr in Spitzkehren, an Abzweigen liegen Verbindungsbögen.
+- **Fortschritt in Prozent:** In der geöffneten Fahrtansicht steht im Ablauf neben dem laufenden Schritt, wie weit er ist.
+- Flevoland in den Niederlanden ist wieder Land statt See.
+
 ## 0.55.1 – Feinschliff an Küste und Nacht
 - Nachts leuchten keine Laternen mehr mitten im Rhein oder im Meer.
 - Küsten verlaufen auch aus der Nähe genau dort, wo sie in der Übersicht liegen, zum Beispiel in Kopenhagen.
