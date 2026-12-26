@@ -1,5 +1,10 @@
 # Changelog – Autohändler
 
+## 0.54.1 – Autos behalten ihre Farbe
+- Andere Autos auf der Straße wechseln nicht mehr mitten in der Fahrt die Farbe oder das Modell. Wird es voller oder leerer, blenden sie sanft ein und aus.
+- Verkehr gibt es jetzt auch bei der Busfahrt, beim Warten und bei der Übergabe.
+- Die Raststätte steht auf der Straßenseite, auf der auch dein Auto parkt.
+
 ## 0.54.0 – Karte wie aus der Luft, echt simulierte Fahrten
 - **Neue Karte:** Wälder, Felder, Dörfer, Wohnviertel, Innenstädte und Gewerbegebiete aus der Luft, dazu Flüsse, Brücken und Gleise. In der Übersicht liegt das echte Gelände darunter, mit Harz, Schwarzwald und Alpen. Verlauf von Straßen, Bahnlinien und Flüssen ist echt, einzelne Häuser und Felder sind nachgestellt.
 - **Straßenarten:** Autobahn mit zwei Fahrbahnen, Leitplanken, Standstreifen und Rampen, Bundesstraße mit Randlinien, schmale Landstraße, Stadtstraße mit Gehweg, Zebrastreifen und Ampeln. Schilder zeigen Straßennummer und Tempolimit.
