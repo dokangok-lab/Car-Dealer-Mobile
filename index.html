@@ -847,7 +847,7 @@ body:has(#sh.on) .hd,body:has(#sh.on) .nav{backdrop-filter:none;-webkit-backdrop
 </head>
 <script>(function(){function th(){let t={m:'system',s:'ips'};try{Object.assign(t,JSON.parse(localStorage.getItem('autohandel.theme')||'{}'))}catch(e){}return t}
 function zoneBg(){try{const sh=document.getElementById('sh'),ob=document.getElementById('ob'),nav=document.getElementById('nav');let el=null;if(sh&&sh.classList.contains('on'))el=document.getElementById('sheet');else if(ob&&!ob.hidden)el=ob;else el=nav;let c=el?getComputedStyle(el).backgroundColor:'';if(!c||c==='rgba(0, 0, 0, 0)'||c==='transparent')c=getComputedStyle(document.body).backgroundColor;document.documentElement.style.backgroundColor=c}catch(e){}}
-window.zoneBg=zoneBg;
+window.zoneBg=zoneBg;window.fixVP=()=>{try{fixVP()}catch(e){}};
 let maxH=innerHeight;function reVP(){if(innerHeight>maxH)maxH=innerHeight;if(maxH-innerHeight<=4)return;const a=document.getElementById('app');if(!a)return;const m=document.getElementById('main'),st=m?m.scrollTop:0;a.style.display='none';void a.offsetHeight;a.style.display='';if(m)m.scrollTop=st;fixVP()}
 addEventListener('resize',()=>{if(innerHeight>maxH)maxH=innerHeight});
 document.addEventListener('focusout',e=>{if(/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName))setTimeout(reVP,150)});
@@ -1031,7 +1031,7 @@ return {LANGS,get lang(){return L},T:full,set,start(sk){if(sk)skip=sk;if(L==='de
 <script>Object.assign(window.PSET,{"vw-id-polo":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png"},"vw-idpolo-trend-weiss":{"b":"vw/id-polo/vw-idpolo-trend-weiss.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-rot":{"b":"vw/id-polo/vw-idpolo-trend-rot.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-blau":{"b":"vw/id-polo/vw-idpolo-trend-blau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-schwarz":{"b":"vw/id-polo/vw-idpolo-trend-schwarz.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-grau":{"b":"vw/id-polo/vw-idpolo-trend-grau.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-silber":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-gelb":{"b":"vw/id-polo/vw-idpolo-trend-gelb.webp","m":"vw/id-polo/vw-idpolo-trend_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-trend-foil":{"b":"vw/id-polo/vw-idpolo-trend-silber.webp","m":"vw/id-polo/vw-idpolo-trend-foil_m.png","pt":"autos/vw/id-polo/vw-idpolo-tint.png","iq":"autos/vw/id-polo/vw-idpolo-iqlight.png"},"vw-idpolo-gti-weiss":{"b":"vw/id-polo/vw-idpolo-gti-weiss.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-rot":{"b":"vw/id-polo/vw-idpolo-gti-rot.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-blau":{"b":"vw/id-polo/vw-idpolo-gti-blau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-schwarz":{"b":"vw/id-polo/vw-idpolo-gti-schwarz.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-grau":{"b":"vw/id-polo/vw-idpolo-gti-grau.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-silber":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti_m.png"},"vw-idpolo-gti-foil":{"b":"vw/id-polo/vw-idpolo-gti-silber.webp","m":"vw/id-polo/vw-idpolo-gti-foil_m.png"}});</script>
 <script>
 {
-const VERSION='0.57.0';
+const VERSION='0.57.1';
 const KEY0='ohnetitel.autohandel.v1',SLOTK='autohandel.slot';
 const slotKey=n=>n===1?KEY0:KEY0+'.s'+n;
 let SLOT=1;try{SLOT=Math.min(3,Math.max(1,+localStorage.getItem(SLOTK)||1))}catch(e){}
@@ -5702,7 +5702,17 @@ function rtRun(){
 }
 setInterval(rtRun,1000);
 /* ---------- Tastatur: Sheet bleibt sichtbar ---------- */
-if(window.visualViewport){const vv=window.visualViewport;let kbOpen=false;const fit=()=>{const kb=Math.max(0,Math.round(window.innerHeight-vv.height-vv.offsetTop));const R=document.documentElement;R.style.setProperty('--kb',kb+'px');R.style.setProperty('--vvh',Math.round(vv.height)+'px');R.style.setProperty('--vvt',Math.round(vv.offsetTop)+'px');const o=kb>80;R.classList.toggle('kbd',o);if(o&&!kbOpen){const b=document.querySelector('#sheet .shb');if(b&&U.sheet&&SH[U.sheet.fn]&&U.sheet.fn==='neg')setTimeout(()=>{b.scrollTop=b.scrollHeight},60)}kbOpen=o};vv.addEventListener('resize',fit);vv.addEventListener('scroll',fit)}
+/* iOS meldet das Schließen der Tastatur manchmal nicht. Ohne aktives Textfeld gibt es keine Tastatur, dann gilt immer die volle Höhe. */
+if(window.visualViewport){const vv=window.visualViewport;let kbOpen=false,wd=0;
+ const typing=()=>{const a=document.activeElement;return !!a&&(a.tagName==='TEXTAREA'||(a.tagName==='INPUT'&&!/^(range|checkbox|radio|button|submit|reset|file|hidden|color|image)$/.test(a.type)))};
+ const fit=()=>{const kb=typing()?Math.max(0,Math.round(window.innerHeight-vv.height-vv.offsetTop)):0,R=document.documentElement,o=kb>80;
+  R.style.setProperty('--kb',kb+'px');R.style.setProperty('--vvh',Math.round(vv.height)+'px');R.style.setProperty('--vvt',Math.round(vv.offsetTop)+'px');R.classList.toggle('kbd',o);
+  if(o&&!kbOpen){const b=document.querySelector('#sheet .shb');if(b&&U.sheet&&SH[U.sheet.fn]&&U.sheet.fn==='neg')setTimeout(()=>{b.scrollTop=b.scrollHeight},60)}
+  if(!o&&kbOpen){if(window.scrollY)window.scrollTo(0,0);if(window.fixVP)window.fixVP()}
+  if(o&&!wd)wd=setInterval(fit,300);else if(!o&&wd){clearInterval(wd);wd=0}
+  kbOpen=o};
+ const late=()=>{for(const t of [150,500,1200])setTimeout(fit,t)};
+ vv.addEventListener('resize',fit);vv.addEventListener('scroll',fit);document.addEventListener('focusout',late);document.addEventListener('visibilitychange',late);window.addEventListener('pageshow',late)}
 /* ---------- Backup (JSON-Datei) ---------- */
 const bkKeys=()=>{const k=[];for(let i=0;i<localStorage.length;i++){const x=localStorage.key(i);if(x&&/autohandel/.test(x)&&x!=='autohandel.push')k.push(x)}return k.sort()};
 const bkSlotOf=k=>k===KEY0?1:(+((/\.s(\d)$/.exec(k)||[])[1])||0);
@@ -5787,8 +5797,10 @@ document.addEventListener('click',e=>{const el=e.target.closest('[data-a]');if(!
 $('#sh').addEventListener('click',e=>{if(e.target.id==='sh')A.close()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&U.sheet)A.close();if(e.key==='Enter'&&e.target.id==='bid'){const b=document.querySelector('[data-a="bid"],[data-a="counter"]');b&&b.click()}if(e.key==='Enter'&&e.target.id==='obn')A.obnext()});
 document.addEventListener('input',e=>{if(e.target.id==='price'){const v=parseInt(e.target.value.replace(/\D/g,''),10);if(v)U.price=v}});
-addEventListener('change',e=>{if(e.target.id==='price'&&U.sheet)renderSheet()});
-document.addEventListener('focusout',e=>{if(e.target.id==='price'&&U.sheet&&U.sheet.fn==='car')renderSheet()});
+let prDown=0,prWait=0,prT=0;const prDraw=()=>{clearTimeout(prT);prT=setTimeout(()=>{if(prDown){prWait=1;return}prWait=0;if(U.sheet)renderSheet()},60)};
+addEventListener('pointerdown',()=>{prDown=1},true);for(const k of ['pointerup','pointercancel'])addEventListener(k,()=>{prDown=0;if(prWait)prDraw()},true);
+addEventListener('change',e=>{if(e.target.id==='price'&&U.sheet)prDraw()});
+document.addEventListener('focusout',e=>{if(e.target.id==='price'&&U.sheet&&U.sheet.fn==='car')prDraw()});
 /* ---------- Großes Update 0.14: Geschäfte ---------- */
 const X=()=>S.ext||(S.ext={xsp:0,coop:{},offers:[],ys:null,fx:null,leaseOk:false,lease:[],ev:[]});
 function cap(){return loc().cars+(S.ext?S.ext.xsp:0)}

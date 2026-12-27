@@ -1,5 +1,9 @@
 # Changelog – Autohändler
 
+## 0.57.1 – Fenster blieb halb hoch hängen
+- **Fenster nach der Preiseingabe:** Manchmal blieb ein Fenster in der oberen Hälfte hängen, als wäre die Tastatur noch offen. Das iPhone meldet das Schließen der Tastatur nicht immer. Das Spiel prüft das jetzt selbst und stellt sofort die volle Höhe wieder her, auch nach der Rückkehr aus einer anderen App.
+- **Tipp ging verloren:** Wer direkt nach der Preiseingabe auf „Inserieren“ oder einen Reiter tippte, musste auf manchen Geräten zweimal tippen. Jetzt reicht einmal.
+
 ## 0.57.0 – Technik-Ahnung und dubiose Kontakte
 - **Laufkunden schauen selten auf die FIN.** Jeder Käufer hat jetzt eine von vier Stufen Technik-Ahnung: Kaum Ahnung, Etwas Ahnung, Kennt sich aus oder Kfz-Profi. Laufkunden haben meist wenig Ahnung, Online-Käufer schauen genauer hin.
 - **Kenner prüfen vorher:** Wer sich auskennt, kann die FIN schon vor der Unterschrift prüfen. Dann springt er ab, und manchmal ruft er die Polizei.
