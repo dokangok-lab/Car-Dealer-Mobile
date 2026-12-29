@@ -1,5 +1,10 @@
 # Changelog – Autohändler
 
+## 0.58.2 – Carsharing-Preise mit Inflation
+- Die Richtpreise fürs Carsharing sind Preise von 2026. Für andere Jahre rechnet das Spiel sie mit der echten Inflation in Deutschland um. In 2025 kostet Klasse S zum Beispiel 0,96 €/km statt 0,99 €.
+- Jedes neue Jahr steigen die Richtpreise. Du bekommst dann eine Meldung. Deine eigenen Preise bleiben, bis du sie änderst.
+- Ab 2027 rechnet das Spiel mit 2 % im Jahr.
+
 ## 0.58.1 – Reparaturen und TÜV-Termine abbrechen
 - **Arbeiten abbrechen:** Reparatur, Aufbereitung, Nachrüstung, Tuning, Folierung, Felgen, Scheibentönung und Akku-Arbeiten lassen sich im Auto unter Service oder Verkauf und in der Werkstatt-Übersicht abbrechen. Vorher siehst du, wie viel Geld zurückkommt.
 - **Geld zurück:** Hat die Arbeit noch nicht oder gerade erst angefangen, bekommst du alles zurück. Läuft sie schon, bezahlst du Teile und bisherige Arbeitszeit.
