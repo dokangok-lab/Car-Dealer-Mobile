@@ -1,5 +1,13 @@
 # Changelog – Autohändler
 
+## 0.58.1 – Reparaturen und TÜV-Termine abbrechen
+- **Arbeiten abbrechen:** Reparatur, Aufbereitung, Nachrüstung, Tuning, Folierung, Felgen, Scheibentönung und Akku-Arbeiten lassen sich im Auto unter Service oder Verkauf und in der Werkstatt-Übersicht abbrechen. Vorher siehst du, wie viel Geld zurückkommt.
+- **Geld zurück:** Hat die Arbeit noch nicht oder gerade erst angefangen, bekommst du alles zurück. Läuft sie schon, bezahlst du Teile und bisherige Arbeitszeit.
+- **TÜV-Termin absagen:** bis zum Beginn kostenlos. Läuft die Prüfung schon, ist die Gebühr weg.
+- **Warteschlange:** Einzelne Einträge lassen sich entfernen. Beim Abbrechen kannst du mit dem Rest weitermachen oder alles stoppen.
+- **Carsharing-Klassen:** Richtpreise jetzt nach S (0,99 €/km), M (1,09 €), Premium (1,39 €), L (1,19 €) und XL (1,39 €), dazu Luxus für Porsche und Co. Viel oder wenig PS, Marke und Baujahr verändern den Preis leicht. Deine eingestellten Preise bleiben, mit „Alle auf Richtpreis“ übernimmst du die neuen.
+- In der Werkstatt-Übersicht waren Akku-Tausch, Akku-Zertifikat und TÜV-Eintragung falsch benannt. Behoben.
+
 ## 0.58.0 – Carsharing: eigener Preis für jedes Auto
 - **Jedes Auto bei YouShare hat jetzt seinen eigenen Preis.** Du schaltest direkt zwischen Kilometer und Minuten um, für ein Auto oder für alle auf einmal.
 - **Richtpreis mit Begründung:** Größe, Leistung, Marke, Wert und Alter bestimmen, was ein Auto kosten darf. Ein Polo ist günstiger, ein Porsche deutlich teurer.
