@@ -1,5 +1,16 @@
 # Changelog – Autohändler
 
+## 0.58.0 – Carsharing: eigener Preis für jedes Auto
+- **Jedes Auto bei YouShare hat jetzt seinen eigenen Preis.** Du schaltest direkt zwischen Kilometer und Minuten um, für ein Auto oder für alle auf einmal.
+- **Richtpreis mit Begründung:** Größe, Leistung, Marke, Wert und Alter bestimmen, was ein Auto kosten darf. Ein Polo ist günstiger, ein Porsche deutlich teurer.
+- **Startgebühr:** pro Auto einstellbar, üblich sind 1 bis 2 €.
+- **Zusatzschutz:** Mieter können Plus- oder Max-Schutz dazubuchen. Aufpreis und Schadenssumme legst du fest, zum Beispiel 5 € für Schäden bis 2.500 €. Mit Schutz zahlst du den Schaden bis zu dieser Summe, ohne Schutz zahlt der Mieter bis zu seiner Selbstbeteiligung.
+- **Acht Mietertypen:** Pendler, Einkaufen, Ausflug, Geschäftskunde, Tourist, Fahranfänger, Nachtschwärmer und Umzug. Sie fahren unterschiedlich weit, achten unterschiedlich auf den Preis, buchen unterschiedlich oft Schutz und machen unterschiedlich oft Schäden.
+- **Realistische Auslastung:** Zum Richtpreis wird ein Auto rund 80-mal im Monat vermietet, so wie bei echten Anbietern. Vorher war der Umsatz pro Auto viel zu hoch.
+- **Vermietungen einzeln sichtbar:** wer, wann, wie weit, wie lange, wie viel. Dazu, ob ein Auto gerade vermietet oder in Reparatur ist.
+- Bestehende YouShare-Autos behalten ihren Minutenpreis.
+- Im hellen Design war das Wort „Share“ im Logo unsichtbar. Behoben.
+
 ## 0.57.1 – Fenster blieb halb hoch hängen
 - **Fenster nach der Preiseingabe:** Manchmal blieb ein Fenster in der oberen Hälfte hängen, als wäre die Tastatur noch offen. Das iPhone meldet das Schließen der Tastatur nicht immer. Das Spiel prüft das jetzt selbst und stellt sofort die volle Höhe wieder her, auch nach der Rückkehr aus einer anderen App.
 - **Tipp ging verloren:** Wer direkt nach der Preiseingabe auf „Inserieren“ oder einen Reiter tippte, musste auf manchen Geräten zweimal tippen. Jetzt reicht einmal.
