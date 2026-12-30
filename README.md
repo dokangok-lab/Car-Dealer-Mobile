@@ -1,6 +1,6 @@
 <p align="center"><img src="icon-180.png" width="128" alt="Autohändler-Icon"></p>
 
-# Autohändler · v0.59.0
+# Autohändler · v0.60.0
 
 Autohändler-Tycoon im Browser, gemacht fürs Handy. Kauf Gebrauchtwagen, verhandle, schraub, tune und verkauf mit Gewinn – und bau dein Unternehmen vom Hinterhof bis zum Showroom aus. Läuft komplett offline, ohne Anmeldung und ohne Server.
 
@@ -45,8 +45,8 @@ Du brauchst nur ein kostenloses GitHub-Konto. Es gibt zwei Wege:
 
 1. Datei bearbeiten (am Computer mit einem Texteditor oder direkt auf GitHub über das ✏️-Symbol).
 2. **Ganz wichtig – Versionsnummer erhöhen**, sonst zeigen bereits installierte Apps weiter die alte Version (Offline-Cache):
-   - in `index.html` die Zeile `const VERSION='0.59.0';`
-   - in `sw.js` die Zeile `const VERSION = 'autohaendler-0.59.0';`
+   - in `index.html` die Zeile `const VERSION='0.60.0';`
+   - in `sw.js` die Zeile `const VERSION = 'autohaendler-0.60.0';`
    Beide auf dieselbe neue Nummer setzen, z. B. `0.47.3`.
 3. Geänderte Dateien hochladen (**Add file → Upload files**, gleichnamige Dateien werden ersetzt) → **Commit changes**.
 4. Nach 1–2 Minuten ist die neue Version online. Die App holt sie beim nächsten Start (eventuell einmal schließen und neu öffnen).
@@ -95,7 +95,7 @@ Auf dem iPhone funktioniert Push nur, wenn das Spiel vom Home-Bildschirm gestart
 - **Carsharing:** eigener Preis je Auto (Kilometer oder Minuten), Startgebühr, Zusatzschutz, acht Mietertypen
 - **Abholung:** Bahn, eigenes Gespann mit Anhänger, Fahrer, drei Speditionen (Express ohne Risiko, Standard, Billig mit Schadensrisiko) oder Container-Seefracht
 - **Werkstatt:** Durchchecken, Reparieren, Aufbereiten, TÜV, Folierung, Felgen, Nachrüstungen (z. B. IQ.LIGHT, Kameras, Einparkhilfe), Tuning mit Prüfstand
-- **Verkauf:** Inserate, Kundenchats, Reklamationen, Kundenaufträge
+- **Verkauf:** Inserate, Kundenchats, Online-Verkauf mit Lieferung gegen Aufpreis (selbst, Fahrer, Anhänger oder Spedition), Reklamationen, Kundenaufträge
 - **Unternehmen:** Standorte, Personal, Skills, Marketing, Banken und Kredite, Börse, Immobilien
 - **Designs:** 10 Looks zur Auswahl (Showroom, Neon Limette, Werkstatt, Rennsport, Ozean, Retro 80er, Klar, Elektro, Bordeaux, Schwarz-Weiß) – Menü → Design
 - **Karte und Fahrten:** echte Straßen, Bahnlinien und echtes Gelände in Mitteleuropa, 342 Stadtteile, simulierte Fahrten mit Tempolimits je Land, Verkehr nach Tageszeit, Live-Fahrt im Realismus-Modus, Kurzfilm im klassischen Modus

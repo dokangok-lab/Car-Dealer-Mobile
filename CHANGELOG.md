@@ -1,5 +1,14 @@
 # Changelog – Autohändler
 
+## 0.60.0 – Online-Verkauf mit Lieferung
+- **Käufer aus ganz Deutschland**: Bei online inserierten Autos fragen jetzt auch Leute von weiter weg an. Sie kaufen online und zahlen die Lieferung extra. Manche kaufen nur mit Lieferung, andere holen das Auto zur Not selbst ab.
+- **Lieferpreis**: Im Reiter „Verkauf“ stellst du Gratis, Günstig, Normal oder Teuer ein und siehst die Preise für 100, 300 und 600 km. Im Chat kannst du ihn für jeden Käufer ändern. Ist er zu hoch, nennt der Käufer sein Limit. Für einzelne Autos kannst du die Lieferung ausschalten.
+- **Lieferung planen**: Nach dem Abschluss wählst du den Weg: selbst hinfahren und mit der Bahn zurück, Fahrer oder Azubi schicken, eigener Anhänger oder eine der drei Speditionen. Mit Karte, Kosten, Dauer und Gewinn.
+- **Bezahlt wird bei der Übergabe.** Bis dahin bleibt das Auto reserviert. Der Käufer gibt dir ein paar Tage Zeit. Wer zu spät liefert, verliert Ruf und am Ende den Verkauf.
+- Die Lieferfahrt läuft auf der Karte mit, auch die Rückreise. Bei Transportschäden bekommt der Käufer Nachlass, nach einem Unfall tritt er zurück.
+- Schließt dein Verkäufer mit Lieferung ab, beauftragt er auf Wunsch gleich den Transport.
+- Wie viele Käufer das wollen, hängt vom Spieljahr ab: 2005 fast niemand, 2021 etwa 14 %, ab 2023 etwa 22 %.
+
 ## 0.59.0 – Echte Sprit- und Strompreise, Ladestopps
 - **Durchschnittspreise je Jahr**: Super, Diesel, Strom zu Hause und Laden unterwegs haben für jedes Spieljahr ab 2005 einen eigenen Preis. 2012 kostet Super zum Beispiel 1,65 €/l, 2020 nur 1,29 €. Damit rechnen Abholungen, Privatfahrten und das Carsharing.
 - Beim Abholen steht der Durchschnittspreis für das Auto. Im Menü unter „Fahrten und Karte“ gibt es eine Liste mit allen Jahren. Zum Jahreswechsel kommt ein Eintrag in die Ereignisse.
