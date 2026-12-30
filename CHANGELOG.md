@@ -1,5 +1,14 @@
 # Changelog – Autohändler
 
+## 0.59.0 – Echte Sprit- und Strompreise, Ladestopps
+- **Durchschnittspreise je Jahr**: Super, Diesel, Strom zu Hause und Laden unterwegs haben für jedes Spieljahr ab 2005 einen eigenen Preis. 2012 kostet Super zum Beispiel 1,65 €/l, 2020 nur 1,29 €. Damit rechnen Abholungen, Privatfahrten und das Carsharing.
+- Beim Abholen steht der Durchschnittspreis für das Auto. Im Menü unter „Fahrten und Karte“ gibt es eine Liste mit allen Jahren. Zum Jahreswechsel kommt ein Eintrag in die Ereignisse.
+- **Ladestopps beim Abholen**: E-Autos halten zum Laden an, wenn der Akku nicht reicht. Wie oft und wie lange, hängt von Akku, Akku-Zustand, Tempo, Ladeleistung des Autos und den Säulen im Spieljahr ab: bis 2010 fast nur Steckdosen, bis 2014 höchstens 22 kW, bis 2018 meist 50 kW, danach 150 und 300 kW.
+- Die Ladestopps stehen in der Auswahl und im Ablauf der Fahrt. Der Strom unterwegs kostet den Preis für Laden unterwegs, der Rest den Preis für zu Hause.
+- „Sparsam“ kann bei E-Autos schneller sein als 130, weil weniger geladen werden muss. Das zeigt dir das Spiel an.
+- In der Akku-Karte steht, wie lange das Auto unterwegs von 10 auf 80 % braucht. Die Akkugröße passt jetzt bei allen E-Autos zur Motorisierung.
+- Laden unterwegs ist bis 2020 und für 2022 geschätzt. Ab 2027 steigen alle Preise um 2 % im Jahr.
+
 ## 0.58.3 – Sparsam abholen
 - **Neuer Fahrstil „Sparsam“** beim Abholen und im Menü unter „Fahrten und Karte“: überall höchstens 100 km/h. Am wenigsten Verbrauch, dafür dauert die Fahrt länger und es gibt kein Unfallrisiko durch hohes Tempo.
 - Beim Abholen siehst du, wie viel Sprit oder Strom du sparst und wie viel länger es dauert als mit Richttempo 130.
