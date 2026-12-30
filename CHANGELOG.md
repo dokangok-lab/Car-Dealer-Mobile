@@ -1,5 +1,11 @@
 # Changelog – Autohändler
 
+## 0.58.3 – Sparsam abholen
+- **Neuer Fahrstil „Sparsam“** beim Abholen und im Menü unter „Fahrten und Karte“: überall höchstens 100 km/h. Am wenigsten Verbrauch, dafür dauert die Fahrt länger und es gibt kein Unfallrisiko durch hohes Tempo.
+- Beim Abholen siehst du, wie viel Sprit oder Strom du sparst und wie viel länger es dauert als mit Richttempo 130.
+- Wenn die Einstellung auch für deine Fahrer gilt, fahren auch Azubis sparsam.
+- Viele E-Autos hatten viel zu niedrige Stromkosten (2,50 € auf 100 km). Jetzt sind es je nach Größe etwa 5 bis 9 €.
+
 ## 0.58.2 – Carsharing-Preise mit Inflation
 - Die Richtpreise fürs Carsharing sind Preise von 2026. Für andere Jahre rechnet das Spiel sie mit der echten Inflation in Deutschland um. In 2025 kostet Klasse S zum Beispiel 0,96 €/km statt 0,99 €.
 - Jedes neue Jahr steigen die Richtpreise. Du bekommst dann eine Meldung. Deine eigenen Preise bleiben, bis du sie änderst.

@@ -1,10 +1,10 @@
 // Offline-Cache. Bei jedem Update VERSION erhöhen.
 // Alles, was das Spiel braucht, wird beim Installieren lokal gespeichert – danach läuft es komplett ohne Internet.
-const VERSION = 'autohaendler-0.58.2';
+const VERSION = 'autohaendler-0.58.3';
 // Bilderpakete tragen einen Fingerabdruck im Namen (schreibt mk_bilder.py). Gleicher Name = gleicher Inhalt.
 const BILDER = ['./bilder-1-b20d58b4.js', './bilder-2-32d1e888.js', './bilder-3-6ba6da28.js', './bilder-4-627e19f1.js'];
 // Übersetzungen, ebenfalls mit Fingerabdruck im Namen (schreibt i18n/build.py)
-const SPRACHEN = ['./sprache-en-7f838a1a.js', './sprache-tr-f1705b00.js', './sprache-fr-a9a5fd99.js', './sprache-es-4c239062.js'];
+const SPRACHEN = ['./sprache-en-28d9dde6.js', './sprache-tr-76060c23.js', './sprache-fr-938412ff.js', './sprache-es-38ae6ae6.js'];
 // Straßen, Bahnlinien und Orte für die Fahrten (schreibt pack.py)
 const KARTE = ['./karte-a1bef967.js'];
 const FILES = ['./', './index.html', './manrope.ttf', './figtree.ttf', './f-inter.ttf', './f-nunito.ttf', './f-jbmono.ttf', './f-source.ttf', './f-montserrat.woff2', './f-gelasio.ttf', './f-dmsans.ttf', './f-anton.ttf', './f-opensans.ttf', './f-roboto.ttf', './fx-albert.woff2', './fx-dm.woff2', './fx-dmi.woff2', './fx-gelasio.woff2', './fx-gelasioi.woff2', './fx-hanken.woff2', './fx-mont.woff2', './fx-open.woff2', './fx-openi.woff2', './fx-roboto.woff2', './fx-robotoi.woff2', './fx-arch.woff2', './fx-anton.woff2', './fx-antoni.woff2', './f-archivo.woff2', './f-albert.woff2', './f-hanken.woff2', './f-outfit.woff2', './f-outfit-ext.woff2', './manifest.webmanifest', './favicon.svg', './logo.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png', './icon-180.png', './icon-1024.png', './icon-any-192.png', './icon-any-512.png'];
